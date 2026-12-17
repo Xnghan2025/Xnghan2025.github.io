@@ -32,6 +32,23 @@ a{color:var(--accent)}
 .small{font-size:.85rem;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.8rem;margin:.6rem 0}.grid figure{margin:0}.grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;background:#fff}.grid figcaption{font-size:.82rem;margin-top:.3rem}.wide{width:100%;border-radius:16px;margin:.5rem 0}.era{width:100%;max-height:420px;object-fit:cover;border-radius:16px;margin:.4rem 0}.jacket{width:110px;height:110px;object-fit:cover;border-radius:14px;vertical-align:middle;margin-right:.6rem}footer{text-align:center;padding:1.5rem 1rem 2.5rem;font-size:.9rem}
 html[data-theme="ignite"] footer{color:#fff}
+
+.ddays{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem}
+.dday{background:var(--chip);border-radius:16px;padding:.8rem;text-align:center}
+.dday .n{font-family:"Baloo 2",sans-serif;font-size:1.7rem;color:var(--accent)}
+.dday .t{font-weight:700;font-size:.9rem}
+.calhead{display:flex;align-items:center;justify-content:space-between;margin:.4rem 0}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{text-align:center;font-weight:700;color:var(--muted);font-size:.8rem;padding:.2rem 0}
+.cal .day{min-height:58px;border-radius:10px;background:var(--chip);padding:4px;font-size:.78rem;cursor:pointer;border:2px solid transparent;overflow:hidden}
+.cal .day.out{opacity:.35}
+.cal .day.today{border-color:var(--accent)}
+.cal .day.sel{background:var(--accent2)}
+.cal .day .num{font-weight:700}
+.cal .dot{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:6px;padding:0 4px;margin-top:2px;background:var(--card);font-size:.68rem}
+.actions{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.actions a,.actions button{font-size:.82rem;padding:.25rem .8rem;border:2px solid var(--accent);border-radius:999px;background:var(--card);color:var(--text);text-decoration:none;font-weight:700}
+@media(max-width:520px){.cal .day{min-height:46px;font-size:.7rem}.cal .dot{font-size:.6rem}}
 </style>
 </head>
 <body>
@@ -46,12 +63,22 @@ html[data-theme="ignite"] footer{color:#fff}
 </header>
 <main>
 <section>
-<h2>📅 予定</h2>
-<input type="search" id="q" placeholder="検索（タイトル・会場）">
+<h2>🍀 D-day</h2>
+<div class="ddays" id="ddays"></div>
+</section>
+<section>
+<h2>📅 カレンダー</h2>
+<input type="search" id="q" placeholder="検索（タイトル・会場・内容）">
 <div class="filters" id="filters"></div>
+<div class="calhead"><button id="prev">‹ 前の月</button><b id="calTitle"></b><button id="next">次の月 ›</button></div>
+<div class="cal" id="cal"></div>
+<div id="dayDetail"></div>
+<p class="small" id="updated"></p>
+</section>
+<section>
+<h2>🔜 今後の予定</h2>
 <div id="upcoming"></div>
 <details><summary><b>過去の予定・WeverseライブVODも見る</b></summary><div id="past"></div></details>
-<p class="small" id="updated"></p>
 </section>
 <section>
 <h2>🌱 JOURNEY / デビューからの軌跡</h2>
@@ -112,35 +139,110 @@ html[data-theme="ignite"] footer{color:#fff}
 <p>このページは<b>非公式のファンメイド</b>です。公式情報は各予定の出典リンクと公式サイト・Weverseでご確認ください。</p>
 <p>毎日8時と20時に更新します。</p>
 </footer>
+
 <script>
-function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('xnghan-theme',t);
+function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('xnghan-theme',t)}catch(e){}
 document.getElementById('t-clover').classList.toggle('on',t==='clover');
 document.getElementById('t-ignite').classList.toggle('on',t==='ignite');}
-setTheme(localStorage.getItem('xnghan-theme')||'clover');
+setTheme((function(){try{return localStorage.getItem('xnghan-theme')}catch(e){return null}})()||'clover');
 const debut=new Date('2025-07-31T00:00:00+09:00');
 const days=Math.floor((Date.now()-debut)/86400000)+1;
 document.getElementById('dday').textContent='デビューから'+days+'日目 🍀';
 const CATS={schedule:'公演・イベント',content:'放送・配信',music:'リリース',deadline:'締切',md:'MD・雑誌',birthday:'誕生日・記念日'};
 let EVENTS=[],cat='all';
+const todayStr=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});
+let viewY=+todayStr.slice(0,4),viewM=+todayStr.slice(5,7)-1,selDate=todayStr;
 const filters=document.getElementById('filters');
 [['all','すべて'],...Object.entries(CATS)].forEach(([k,v])=>{
  const b=document.createElement('button');b.textContent=v;if(k==='all')b.classList.add('on');
  b.onclick=()=>{cat=k;[...filters.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render();};
  filters.appendChild(b);});
 document.getElementById('q').addEventListener('input',render);
+document.getElementById('prev').onclick=()=>{viewM--;if(viewM<0){viewM=11;viewY--}renderCal();};
+document.getElementById('next').onclick=()=>{viewM++;if(viewM>11){viewM=0;viewY++}renderCal();};
 function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
-function card(e){return '<div class="event"><div class="d">'+esc(e.date)+(e.timeText?' '+esc(e.timeText):'')+' ・ '+esc(CATS[e.category]||e.category)+'</div><b>'+esc(e.title)+'</b>'+(e.venue?'<div>'+esc(e.venue)+'</div>':'')+(e.detail?'<div>'+esc(e.detail)+'</div>':'')+(e.sourceUrl?'<div><a href="'+esc(e.sourceUrl)+'" target="_blank" rel="noopener">出典：'+esc(e.sourceLabel||'リンク')+'</a></div>':'')+'</div>';}
+function filtered(){const q=document.getElementById('q').value.trim();
+ return EVENTS.filter(e=>(cat==='all'||e.category===cat)&&(!q||(e.title+' '+(e.venue||'')+' '+(e.detail||'')).includes(q)));}
+function pad(n){return String(n).padStart(2,'0')}
+function gcalUrl(e){const d=e.date.replace(/-/g,'');const end=new Date(e.date+'T00:00:00+09:00');end.setDate(end.getDate()+1);
+ const d2=end.getFullYear()+pad(end.getMonth()+1)+pad(end.getDate());
+ return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('XngHan&Xoul '+e.title)
+ +'&dates='+d+'/'+d2+'&details='+encodeURIComponent((e.timeText?e.timeText+' ':'')+(e.detail||'')+(e.sourceUrl?' '+e.sourceUrl:''))
+ +(e.venue?'&location='+encodeURIComponent(e.venue):'');}
+function ics(e){const d=e.date.replace(/-/g,'');
+ const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//xnghan-fan-calendar//JA','BEGIN:VEVENT',
+ 'UID:'+e.slug+'@xnghan2025.github.io','DTSTART;VALUE=DATE:'+d,
+ 'SUMMARY:XngHan&Xoul '+e.title,
+ 'DESCRIPTION:'+((e.timeText?e.timeText+' ':'')+(e.detail||'')+(e.sourceUrl?' '+e.sourceUrl:'')).replace(/\n/g,' '),
+ e.venue?'LOCATION:'+e.venue:'','END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));
+ a.download=e.slug+'.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
+function xUrl(e){return 'https://twitter.com/intent/tweet?text='+encodeURIComponent(e.date+' '+e.title+' #XngHan #XngHanAndXoul')
+ +'&url='+encodeURIComponent('https://xnghan2025.github.io/');}
+function card(e){return '<div class="event"><div class="d">'+esc(e.date)+(e.timeText?' '+esc(e.timeText):'')+' ・ '+esc(CATS[e.category]||e.category)+'</div><b>'+esc(e.title)+'</b>'
+ +(e.venue?'<div>'+esc(e.venue)+'</div>':'')+(e.detail?'<div>'+esc(e.detail)+'</div>':'')
+ +(e.sourceUrl?'<div><a href="'+esc(e.sourceUrl)+'" target="_blank" rel="noopener">出典：'+esc(e.sourceLabel||'リンク')+'</a></div>':'')
+ +'<div class="actions"><a href="'+gcalUrl(e)+'" target="_blank" rel="noopener">Googleカレンダーに追加</a>'
+ +'<button onclick="icsBySlug(\''+esc(e.slug)+'\')">ICS保存</button>'
+ +'<a href="'+xUrl(e)+'" target="_blank" rel="noopener">Xで共有</a></div></div>';}
+function icsBySlug(slug){const e=EVENTS.find(x=>x.slug===slug);if(e)ics(e);}
+function diffDays(dateStr){return Math.round((new Date(dateStr+'T00:00:00+09:00')-new Date(todayStr+'T00:00:00+09:00'))/86400000);}
+function nextAnnual(m,d){let y=+todayStr.slice(0,4);let s=y+'-'+pad(m)+'-'+pad(d);if(s<todayStr)s=(y+1)+'-'+pad(m)+'-'+pad(d);return s;}
+function renderDdays(){
+ const up=EVENTS.filter(e=>e.date>=todayStr);
+ const next=up.find(e=>e.category!=='deadline');
+ const dl=up.find(e=>e.category==='deadline');
+ const items=[
+  ['次の予定',next?next.date:null,next?next.title:''],
+  ['次の締切',dl?dl.date:null,dl?dl.title:''],
+  ['スンハンの誕生日',nextAnnual(9,3),'9月3日'],
+  ['デビュー記念日',nextAnnual(7,31),'7月31日']];
+ document.getElementById('ddays').innerHTML=items.map(([label,date,title])=>{
+  if(!date)return '<div class="dday"><div class="t">'+label+'</div><div class="n">-</div><div class="small">予定なし</div></div>';
+  const n=diffDays(date);
+  return '<div class="dday"><div class="t">'+label+'</div><div class="n">'+(n===0?'今日！':'D-'+n)+'</div><div class="small">'+date+'</div><div class="small">'+esc(title)+'</div></div>';
+ }).join('');
+}
+function renderCal(){
+ const list=filtered();
+ const byDate={};list.forEach(e=>{(byDate[e.date]=byDate[e.date]||[]).push(e)});
+ document.getElementById('calTitle').textContent=viewY+'年'+(viewM+1)+'月';
+ const first=new Date(viewY,viewM,1),startDow=first.getDay();
+ const dim=new Date(viewY,viewM+1,0).getDate(),prevDim=new Date(viewY,viewM,0).getDate();
+ let html=['日','月','火','水','木','金','土'].map(d=>'<div class="dow">'+d+'</div>').join('');
+ for(let i=0;i<42;i++){
+  let dnum,mm=viewM,yy=viewY,out=false;
+  if(i<startDow){dnum=prevDim-startDow+1+i;mm--;out=true;}
+  else if(i>=startDow+dim){dnum=i-startDow-dim+1;mm++;out=true;}
+  else dnum=i-startDow+1;
+  if(mm<0){mm=11;yy--} if(mm>11){mm=0;yy++}
+  const ds=yy+'-'+pad(mm+1)+'-'+pad(dnum);
+  const evs=byDate[ds]||[];
+  html+='<div class="day'+(out?' out':'')+(ds===todayStr?' today':'')+(ds===selDate?' sel':'')+'" onclick="selectDay(\''+ds+'\')">'
+   +'<span class="num">'+dnum+'</span>'
+   +evs.slice(0,2).map(e=>'<span class="dot">'+esc(e.title)+'</span>').join('')
+   +(evs.length>2?'<span class="dot">+'+(evs.length-2)+'件</span>':'')+'</div>';
+  if(i>=startDow+dim&& (i+1)%7===0) break;
+ }
+ document.getElementById('cal').innerHTML=html;
+ renderDay();
+}
+function selectDay(ds){selDate=ds;const p=ds.split('-');viewY=+p[0];viewM=+p[1]-1;renderCal();}
+function renderDay(){
+ const evs=filtered().filter(e=>e.date===selDate);
+ document.getElementById('dayDetail').innerHTML='<h3>'+selDate+' の予定</h3>'
+  +(evs.length?evs.map(card).join(''):'<p class="small">この日の予定はありません</p>');
+}
 function render(){
- const q=document.getElementById('q').value.trim();
- const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});
- const list=EVENTS.filter(e=>(cat==='all'||e.category===cat)&&(!q||(e.title+e.venue+e.detail).includes(q)));
- document.getElementById('upcoming').innerHTML='<h3>今後の予定</h3>'+(list.filter(e=>e.date>=today).map(card).join('')||'<p>予定はありません</p>');
- document.getElementById('past').innerHTML=list.filter(e=>e.date<today).reverse().map(card).join('');
+ const list=filtered();
+ document.getElementById('upcoming').innerHTML=list.filter(e=>e.date>=todayStr).map(card).join('')||'<p>予定はありません</p>';
+ document.getElementById('past').innerHTML=list.filter(e=>e.date<todayStr).reverse().map(card).join('');
+ renderCal();
 }
 fetch('events.json').then(r=>r.json()).then(d=>{
- EVENTS=d.events.sort((a,b)=>a.date.localeCompare(b.date));
+ EVENTS=d.events.slice().sort((a,b)=>a.date.localeCompare(b.date));
  document.getElementById('updated').textContent='最終更新：'+d.updatedAt;
- render();
+ renderDdays();render();
 }).catch(()=>{document.getElementById('upcoming').textContent='予定データの読み込みに失敗しました。';});
 </script>
 </body>
