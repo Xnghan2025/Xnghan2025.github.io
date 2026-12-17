@@ -40,15 +40,20 @@ html[data-theme="ignite"] footer{color:#fff}
 .calhead{display:flex;align-items:center;justify-content:space-between;margin:.4rem 0}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
 .cal .dow{text-align:center;font-weight:700;color:var(--muted);font-size:.8rem;padding:.2rem 0}
-.cal .day{min-height:58px;border-radius:10px;background:var(--chip);padding:4px;font-size:.78rem;cursor:pointer;border:2px solid transparent;overflow:hidden}
+.cal .day{min-height:64px;-webkit-tap-highlight-color:transparent;touch-action:manipulation;border-radius:10px;background:var(--chip);padding:4px;font-size:.78rem;cursor:pointer;border:2px solid transparent;overflow:hidden}
 .cal .day.out{opacity:.35}
 .cal .day.today{border-color:var(--accent)}
-.cal .day.sel{background:var(--accent2)}
+.cal .day.sel{background:var(--accent2);border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset}
+.cal .day:active{transform:scale(.97)}
+#dayDetail{margin-top:1rem;background:var(--chip);border:2px solid var(--accent2);border-radius:16px;padding:.8rem .9rem}
+#dayDetail h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+#dayDetail .event{background:var(--card)}
+.cal-hint{font-size:.85rem;color:var(--muted);margin:.3rem 0}
 .cal .day .num{font-weight:700}
 .cal .dot{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:6px;padding:0 4px;margin-top:2px;background:var(--card);font-size:.68rem}
 .actions{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
 .actions a,.actions button{font-size:.82rem;padding:.25rem .8rem;border:2px solid var(--accent);border-radius:999px;background:var(--card);color:var(--text);text-decoration:none;font-weight:700}
-@media(max-width:520px){.cal .day{min-height:46px;font-size:.7rem}.cal .dot{font-size:.6rem}}
+@media(max-width:520px){.cal .day{min-height:56px;font-size:.7rem}.cal .dot{font-size:.6rem}}
 </style>
 </head>
 <body>
@@ -71,6 +76,7 @@ html[data-theme="ignite"] footer{color:#fff}
 <input type="search" id="q" placeholder="検索（タイトル・会場・内容）">
 <div class="filters" id="filters"></div>
 <div class="calhead"><button id="prev">‹ 前の月</button><b id="calTitle"></b><button id="next">次の月 ›</button></div>
+<p class="cal-hint">👆 日付をタップすると、その日のスケジュールが下に表示されます</p>
 <div class="cal" id="cal"></div>
 <div id="dayDetail"></div>
 <p class="small" id="updated"></p>
@@ -82,10 +88,26 @@ html[data-theme="ignite"] footer{color:#fff}
 </section>
 <section>
 <h2>🌱 JOURNEY / デビューからの軌跡</h2>
+<h3>Waste No Time期（2025）</h3>
 <ul>
-<li><b>Waste No Time期（2025）</b>：6/9 ソロデビュー発表 → 7/31 デビュー「Waste No Time」→ 音楽番組デビュー週 → 東京ドームSMTOWN → 10月 初の日本ショーケース → Kstyle AWARDS受賞</li>
-<li><b>Glow期（2026）</b>：FC「XngHan&amp;Mate」誕生 → 4/26 初単独ファンミ [Let's Glow] → 4/27 1stミニアルバム『Glow』→ 7/31 デビュー1周年</li>
-<li><b>HIGH BEAM期（2026）</b>：9/30 日本デビューシングル『HIGH BEAM』→ 10/4 豊洲PITショーケース -IGNITE- → ニューヨーク・バンコク公演 → 12/24 SBS歌謡大典</li>
+<li><b>2025-06-09</b>（デビュー52日前）ソロデビュー発表 <a href="https://kstyle.com/article.ksn?articleNo=2262602" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-07-31</b>（デビュー当日）デビューシングル『Waste No Time』 <a href="https://kstyle.com/article.ksn?articleNo=2265585" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-08-09</b>（デビューから9日目）東京ドーム SMTOWN LIVE 2025 in TOKYO <a href="https://www.oricon.co.jp/news/2400448/full/" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-10-09</b>（デビューから70日目）初の日本ショーケース（Zepp Namba／Zepp DiverCity） <a href="https://www.oricon.co.jp/news/2412086/" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-12-25</b>（デビューから147日目）Kstyle AWARDS NEXT STAR部門受賞 <a href="https://kstyle.com/article.ksn?articleNo=2273051" target="_blank" rel="noopener">出典</a></li>
+</ul>
+<h3>Glow期（2026）</h3>
+<ul>
+<li><b>2026-03-25</b>（デビューから237日目）公式FC「XngHan&amp;Mate」誕生 <a href="https://weverse.io/xnghanandxoul/notice/34377?hl=ja" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-04-26</b>（デビューから269日目）初単独ファンミ [Let's Glow] <a href="https://weverse.io/xnghanandxoul/notice/34461" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-04-27</b>（デビューから270日目）1stミニアルバム『Glow』 <a href="https://www.soompi.com/article/1829918wpp/xnghanxoul-announces-april-comeback-with-1st-mini-album-glow" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-07-31</b>（デビューから365日目）デビュー1周年</li>
+</ul>
+<h3>HIGH BEAM期（2026）</h3>
+<ul>
+<li><b>2026-09-30</b>（デビューから426日目）日本デビューシングル『HIGH BEAM』 <a href="https://www.xnghan-official.jp/" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-10-04</b>（デビューから430日目）豊洲PITショーケース -IGNITE- <a href="https://kstyle.com/article.ksn?articleNo=2284857" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-12-24</b>（デビューから511日目）SBS歌謡大典</li>
 </ul>
 </section>
 <section>
@@ -95,8 +117,18 @@ html[data-theme="ignite"] footer{color:#fff}
 <li><img class="jacket" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c6/61/94c6610b-9785-06db-b068-985f2e55edc7/888735955303.png/800x800cc.jpg" alt="Glow ジャケット">『Glow』（2026.04.27）Dancing Anyway / Glow / Light The Fire / Wishlist / Lovin' On Me</li>
 <li><img class="jacket" loading="lazy" src="https://linkstorage.linkfire.com/medialinks/images/7ff2cfa4-56cb-494f-af08-3dcf0d2e51f8/artwork-440x440.jpg" alt="HIGH BEAM ジャケット">『HIGH BEAM』（2026.09.30）HIGH BEAM / Who Knew? / Endless Journey</li>
 </ul>
-<p>MV・歌番組ステージは公式YouTube <a href="https://www.youtube.com/@XngHan">@XngHan</a> で。WeverseライブのVODは上の予定一覧（放送・配信）にリンクしています。</p>
-<p class="small">注記：人気歌謡2026-05-03とM COUNTDOWN2026-04-30のフルステージ公式動画は未確認です。</p>
+<h3>▶️ MV・公式動画（YouTube）</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=n1bzcMrjZtk" target="_blank" rel="noopener">Waste No Time MV</a>／<a href="https://www.youtube.com/watch?v=oX7AqV__lEY" target="_blank" rel="noopener">Heavenly Blue Intro Video</a>／<a href="https://www.youtube.com/watch?v=GaFG9I9No48" target="_blank" rel="noopener">Heavenly Blue Choreography</a></li>
+<li><a href="https://www.youtube.com/watch?v=9VH0hLImWjY" target="_blank" rel="noopener">Glow MV</a>／<a href="https://www.youtube.com/watch?v=RMC0ed00T9w" target="_blank" rel="noopener">Glow Dance Practice</a></li>
+<li><a href="https://www.youtube.com/watch?v=axQ6fqFE9ZA" target="_blank" rel="noopener">HIGH BEAM MV</a>／<a href="https://www.youtube.com/watch?v=KtXwggwkXUE" target="_blank" rel="noopener">Who Knew? Lyric Video</a>／<a href="https://www.youtube.com/watch?v=LkyKaft_f0M" target="_blank" rel="noopener">HIGH BEAM @ IGNITEショーケース</a></li>
+</ul>
+<h3>📺 歌番組ステージ（YouTube）</h3>
+<ul>
+<li><b>Waste No Time</b>：<a href="https://www.youtube.com/embed/_AjJrhRkZy4" target="_blank" rel="noopener">Music Bank 2025-08-01（1）</a>・<a href="https://www.youtube.com/embed/_Ebk1l2cL6c" target="_blank" rel="noopener">同（2・Heavenly Blue含む）</a>／<a href="https://www.youtube.com/watch?v=vtitEY2F3hc" target="_blank" rel="noopener">Show! Music Core 2025-08-02</a>／<a href="https://www.youtube.com/watch?v=IDoALJSvbtQ" target="_blank" rel="noopener">人気歌謡 2025-08-03</a>／<a href="https://www.youtube.com/watch?v=TBFODNhYQ0w" target="_blank" rel="noopener">M COUNTDOWN 2025-08-07</a></li>
+<li><b>Glow</b>：<a href="https://www.youtube.com/watch?v=8KJJ6l1hHpI" target="_blank" rel="noopener">Music Bank 2026-05-01</a>／<a href="https://www.youtube.com/embed/8RkREldb-Ro" target="_blank" rel="noopener">人気歌謡 2026-05-03</a>／<a href="https://www.youtube.com/watch?v=36eLli4BwU8" target="_blank" rel="noopener">Show! Music Core 2026-05-16</a>／<a href="https://www.youtube.com/watch?v=jw3KHahwnRo" target="_blank" rel="noopener">M COUNTDOWN 2026-05-14</a></li>
+</ul>
+<p class="small">注記：M COUNTDOWN 2026-04-30「Glow」は公式フルステージのYouTube動画が未確認のため、<a href="https://www.youtube.com/watch?v=Z-3bxdxtxXQ" target="_blank" rel="noopener">MPDチッケム</a>にリンクしています。WeverseライブのVODは上の予定一覧（放送・配信）にリンクしています。公式YouTubeは <a href="https://www.youtube.com/@XngHan">@XngHan</a>。</p>
 </section>
 <section>
 <h2>👥 歴代Xoul</h2>
@@ -120,9 +152,9 @@ html[data-theme="ignite"] footer{color:#fff}
 <section>
 <h2>📣 応援法・掛け声</h2>
 <ul>
-<li><b>HIGH BEAM</b>：公式応援法動画に準拠</li>
-<li><b>Heavenly Blue</b>：Weverse公式お知らせに準拠</li>
-<li><b>Waste No Time</b>：公式応援法が未確認のため、ファン制作の練習動画に準拠</li>
+<li><b>HIGH BEAM</b>（公式）：<a href="https://www.youtube.com/watch?v=WtvNTt6zkGI" target="_blank" rel="noopener">▶️ 公式応援法動画（YouTube）</a>で練習できます</li>
+<li><b>Heavenly Blue</b>（公式）：<a href="https://weverse.io/xnghanandxoul/notice/29079?hl=ko" target="_blank" rel="noopener">Weverse公式応援法のお知らせ</a>（太字の部分を叫ぶ形式）</li>
+<li><b>Waste No Time</b>：公式応援法が未確認のため、<a href="http://www.youtube.com/playlist?list=PLUeyjT5ZBACDom2nO2_dPWc9sfREnq1GB" target="_blank" rel="noopener">ファン制作の掛け声練習プレイリスト（YouTube）</a>に準拠（47番目がWaste No Time、48番目がHeavenly Blue）</li>
 <li>『Glow』収録曲は公式・ファン動画とも未確認のため未掲載</li>
 </ul>
 </section>
@@ -227,10 +259,12 @@ function renderCal(){
  document.getElementById('cal').innerHTML=html;
  renderDay();
 }
-function selectDay(ds){selDate=ds;const p=ds.split('-');viewY=+p[0];viewM=+p[1]-1;renderCal();}
+function selectDay(ds){selDate=ds;const p=ds.split('-');viewY=+p[0];viewM=+p[1]-1;renderCal();document.getElementById('dayDetail').scrollIntoView({behavior:'smooth',block:'nearest'});}
 function renderDay(){
- const evs=filtered().filter(e=>e.date===selDate);
- document.getElementById('dayDetail').innerHTML='<h3>'+selDate+' の予定</h3>'
+ const evs=EVENTS.filter(e=>e.date===selDate);
+ const p=selDate.split('-');const dow='日月火水木金土'[new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()];
+ const label=+p[0]+'年'+(+p[1])+'月'+(+p[2])+'日（'+dow+'）'+(selDate===todayStr?' ・今日':'');
+ document.getElementById('dayDetail').innerHTML='<h3>📌 '+label+' のスケジュール'+(evs.length?'（'+evs.length+'件）':'')+'</h3>'
   +(evs.length?evs.map(card).join(''):'<p class="small">この日の予定はありません</p>');
 }
 function render(){
