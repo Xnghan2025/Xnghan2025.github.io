@@ -54,6 +54,12 @@ html[data-theme="ignite"] footer{color:#fff}
 .actions{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
 .actions a,.actions button{font-size:.82rem;padding:.25rem .8rem;border:2px solid var(--accent);border-radius:999px;background:var(--card);color:var(--text);text-decoration:none;font-weight:700}
 @media(max-width:520px){.cal .day{min-height:56px;font-size:.7rem}.cal .dot{font-size:.6rem}}
+
+details.fold>summary{cursor:pointer;list-style:none;padding:.55rem .2rem;min-height:48px;display:flex;align-items:center;gap:.4rem;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary h2{margin:0;flex:1}
+details.fold>summary::after{content:"▸ 開く";font-weight:700;color:var(--accent);font-size:.9rem;white-space:nowrap}
+details.fold[open]>summary::after{content:"▾ 閉じる"}
 </style>
 </head>
 <body>
@@ -81,13 +87,12 @@ html[data-theme="ignite"] footer{color:#fff}
 <div id="dayDetail"></div>
 <p class="small" id="updated"></p>
 </section>
-<section>
-<h2>🔜 今後の予定</h2>
+<section><details class="fold" open><summary><h2>🔜 今後の予定</h2></summary>
 <div id="upcoming"></div>
 <details><summary><b>過去の予定・WeverseライブVODも見る</b></summary><div id="past"></div></details>
+</details>
 </section>
-<section>
-<h2>🌱 JOURNEY / デビューからの軌跡</h2>
+<section><details class="fold"><summary><h2>🌱 JOURNEY / デビューからの軌跡</h2></summary>
 <h3>Waste No Time期（2025）</h3>
 <ul>
 <li><b>2025-06-09</b>（デビュー52日前）ソロデビュー発表 <a href="https://kstyle.com/article.ksn?articleNo=2262602" target="_blank" rel="noopener">出典</a></li>
@@ -109,9 +114,9 @@ html[data-theme="ignite"] footer{color:#fff}
 <li><b>2026-10-04</b>（デビューから430日目）豊洲PITショーケース -IGNITE- <a href="https://kstyle.com/article.ksn?articleNo=2284857" target="_blank" rel="noopener">出典</a></li>
 <li><b>2026-12-24</b>（デビューから511日目）SBS歌謡大典</li>
 </ul>
+</details>
 </section>
-<section>
-<h2>🎵 MUSIC / VIDEO</h2>
+<section><details class="fold"><summary><h2>🎵 MUSIC / VIDEO</h2></summary>
 <ul>
 <li><img class="jacket" loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2732ae8f6118d83b79bbee33fed" alt="Waste No Time ジャケット">『Waste No Time』（2025.07.31）Waste No Time / Heavenly Blue</li>
 <li><img class="jacket" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c6/61/94c6610b-9785-06db-b068-985f2e55edc7/888735955303.png/800x800cc.jpg" alt="Glow ジャケット">『Glow』（2026.04.27）Dancing Anyway / Glow / Light The Fire / Wishlist / Lovin' On Me</li>
@@ -129,9 +134,9 @@ html[data-theme="ignite"] footer{color:#fff}
 <li><b>Glow</b>：<a href="https://www.youtube.com/watch?v=8KJJ6l1hHpI" target="_blank" rel="noopener">Music Bank 2026-05-01</a>／<a href="https://www.youtube.com/embed/8RkREldb-Ro" target="_blank" rel="noopener">人気歌謡 2026-05-03</a>／<a href="https://www.youtube.com/watch?v=36eLli4BwU8" target="_blank" rel="noopener">Show! Music Core 2026-05-16</a>／<a href="https://www.youtube.com/watch?v=jw3KHahwnRo" target="_blank" rel="noopener">M COUNTDOWN 2026-05-14</a></li>
 </ul>
 <p class="small">注記：M COUNTDOWN 2026-04-30「Glow」は公式フルステージのYouTube動画が未確認のため、<a href="https://www.youtube.com/watch?v=Z-3bxdxtxXQ" target="_blank" rel="noopener">MPDチッケム</a>にリンクしています。WeverseライブのVODは上の予定一覧（放送・配信）にリンクしています。公式YouTubeは <a href="https://www.youtube.com/@XngHan">@XngHan</a>。</p>
+</details>
 </section>
-<section>
-<h2>👥 PROFILE / スンハンと歴代Xoul</h2>
+<section><details class="fold"><summary><h2>👥 PROFILE / スンハンと歴代Xoul</h2></summary>
 <h3>🍀 スンハン（XngHan）</h3>
 <p>2003年10月2日生まれ、韓国・高陽市出身の歌手。SMROOKIESを経て2023年にRIIZEとしてデビューし、2024年に同グループを離れた後、2025年『Waste No Time』でアーティストブランド「XngHan&amp;Xoul」としてソロデビューした。作品ごとに異なるクリエイター「Xoul」とクルーを組むスタイルで、歌とダンスパフォーマンスの両面から新たな表現を切り開いている。</p>
 <p class="small">出典：<a href="https://www.smentertainment.com/en/artist/seunghan/" target="_blank" rel="noopener">SM Entertainment公式</a>／<a href="https://www.xnghan-official.jp/" target="_blank" rel="noopener">日本公式サイト</a>／<a href="https://www.oricon.co.jp/prof/945058/" target="_blank" rel="noopener">ORICONプロフィール</a>　Instagram <a href="https://www.instagram.com/xnghan.xoul/">@xnghan.xoul</a>・X <a href="https://x.com/xnghan_official">@xnghan_official</a>・日本公式X <a href="https://x.com/xnghan_jp">@xnghan_jp</a></p>
@@ -150,21 +155,21 @@ html[data-theme="ignite"] footer{color:#fff}
 <p><b>SYOGO CHILLL</b>：東京都出身のダンサー・振付師。ダンスチーム「J.R.B.Y.」などに所属し、ATEEZやZICO、ちゃんみな、HANAなど国内外のアーティストのステージやMVで活躍してきた。HIP HOPを軸にした力強いダンスと、柔らかな雰囲気とのギャップが魅力。Instagram <a href="https://www.instagram.com/syogo_chilll/">@syogo_chilll</a></p>
 <p><b>Taku Ito</b>：日本のダンサー。NOAダンスアカデミーでR&amp;Bヒップホップの講師を務め、TWICEや&amp;TEAM、浜崎あゆみなどのライブステージ、数々のMVに出演してきた。柔らかく繊細でありながらパワーもあるスタイルで、5人のパフォーマンスに独自の色を加えている。Instagram <a href="https://www.instagram.com/_taku916_/">@_taku916_</a></p>
 <p class="small">出典：<a href="https://ja.wikipedia.org/wiki/XngHan%26Xoul" target="_blank" rel="noopener">XngHan&amp;Xoul（参加クリエイター総覧）</a>／<a href="https://qetic.jp/music/xnghan-xoul/479332/" target="_blank" rel="noopener">Qeticインタビュー</a>／<a href="https://www.dazeddigital.com/music/article/68359/1/xnghanxoul-the-remaking-of-a-k-pop-idol-interview-2025" target="_blank" rel="noopener">Dazedインタビュー</a></p>
+</details>
 </section>
-<section>
-<h2>🛍️ MD / トレカ</h2>
+<section><details class="fold"><summary><h2>🛍️ MD / トレカ</h2></summary>
 <h3>OXOL-ING MD（2026年10月）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/10/6ad578dccc61b.jpg" alt="10CM DOLL KEYRING ¥3,300"><figcaption>10CM DOLL KEYRING ¥3,300</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/10/6ad577c7787d5.jpg" alt="PHOTO CARD HOLDER SET ¥3,800"><figcaption>PHOTO CARD HOLDER SET ¥3,800</figcaption></figure></div>
 <h3>IGNITEショーケースグッズ（2026年10月・豊洲PIT）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab606318e96.jpg" alt="バングルライト ¥2,500"><figcaption>バングルライト ¥2,500</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab6082cd945.jpg" alt="T-shirt (FREE) ¥4,500"><figcaption>T-shirt (FREE) ¥4,500</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60a697903.jpg" alt="BIGうちわ ¥900"><figcaption>BIGうちわ ¥900</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60bd1e2d0.jpg" alt="缶バッジセット ¥1,200"><figcaption>缶バッジセット ¥1,200</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60da1ae55.jpg" alt="バンダナ（ホルダー付き） ¥2,100"><figcaption>バンダナ（ホルダー付き） ¥2,100</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60f9520c2.jpg" alt="トートバッグ ¥3,000"><figcaption>トートバッグ ¥3,000</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab6113e4763.jpg" alt="ランダム自筆イラストマスコットキーホルダー ¥2,500"><figcaption>ランダム自筆イラストマスコットキーホルダー ¥2,500</figcaption></figure></div>
 <figure><img class="wide" loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab612c395ae.jpg" alt="ランダムフォトカード（全10種）"><figcaption>ランダムフォトカード（全10種）¥300</figcaption></figure>
 <h3>Let's GlowファンミーティングMD（2026年4月・ソウル）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b4e2a5b2.jpg" alt="T-SHIRT SET ¥7,800"><figcaption>T-SHIRT SET ¥7,800</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b6e9d9d3.jpg" alt="STRESS BALL ¥3,100"><figcaption>STRESS BALL ¥3,100</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b80376b0.jpg" alt="BRACELET ¥2,400"><figcaption>BRACELET ¥2,400</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b93ef716.jpg" alt="TINCASE SET ¥3,300"><figcaption>TINCASE SET ¥3,300</figcaption></figure></div>
 <h3>2025年JAPAN SHOWCASEグッズ 全8点</h3>
 <figure><img class="wide" loading="lazy" src="https://fcdn2.smtown-official.jp/files/images/2003_bbe9a5557e9adc2b4bb0377c495b9767.jpg" alt="2025 JAPAN SHOWCASEグッズ一覧"><figcaption>グッズ一覧（出典：<a href="https://smtown-official.jp/event/detail.php?nid=9pGNSyUCH2w=" target="_blank" rel="noopener">SMTOWN OFFICIAL JAPAN</a>）</figcaption></figure>
-<div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/09/68d0d6e9a75c2.jpg" alt="アクリルキーホルダー ¥1,500"><figcaption>アクリルキーホルダー ¥1,500（<a href="https://shop-smtown.jp/product/detail/SMEJXH-250003" target="_blank" rel="noopener">公式ストア</a>）</figcaption></figure></div>
 <p class="small">T-shirt、アクリルキーホルダー、ナップサック、メッシュキャップ、バンダナ、ステッカー、缶バッジセット、ランダムフォトカード（全10種）。会場限定特典：6,000円以上購入でランダムフォトカード（全3種）1枚。</p>
 <h3>🎂 誕生日MD（BIRTHDAY MD）</h3>
 <p class="small">スンハンの誕生日（10月2日）に合わせた「BIRTHDAY PARTY CARD」「POUCH PACK」等の誕生日MDが発売されています。公式ストアでの商品ページ・公式画像は確認できなかったため、画像は未掲載です。最新情報は<a href="https://x.com/xnghan_official" target="_blank" rel="noopener">公式X</a>と<a href="https://weverse.io/xnghanandxoul" target="_blank" rel="noopener">Weverse</a>でご確認ください。</p>
 <h3>Waste No Time MD（2025年8月）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7c871f618.jpg" alt="4X6 PHOTO SET ¥1,700"><figcaption>4X6 PHOTO SET ¥1,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7cc347897.jpg" alt="POSTER SET ¥1,800"><figcaption>POSTER SET ¥1,800</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d06d547d.jpg" alt="RANDOM TRADING CARD ¥1,000"><figcaption>RANDOM TRADING CARD ¥1,000</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d4657559.jpg" alt="T-SHIRT SET [A ver.] ¥7,700"><figcaption>T-SHIRT SET [A ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d5f92068.jpg" alt="T-SHIRT SET [B ver.] ¥7,700"><figcaption>T-SHIRT SET [B ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d980dd59.jpg" alt="ACRYLIC KEY RING ¥2,700"><figcaption>ACRYLIC KEY RING ¥2,700</figcaption></figure></div>
 <p class="small">価格・在庫は公式ストアでご確認ください。</p>
+</details>
 </section>
 <section>
 <h2>📣 応援法・掛け声</h2>
