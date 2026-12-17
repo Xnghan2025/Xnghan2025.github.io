@@ -177,8 +177,8 @@ details.fold[open]>summary::after{content:"▾ 閉じる"}
 <figure><img class="wide" loading="lazy" src="https://fcdn2.smtown-official.jp/files/images/2003_bbe9a5557e9adc2b4bb0377c495b9767.jpg" alt="2025 JAPAN SHOWCASEグッズ一覧"><figcaption>グッズ一覧（出典：<a href="https://smtown-official.jp/event/detail.php?nid=9pGNSyUCH2w=" target="_blank" rel="noopener">SMTOWN OFFICIAL JAPAN</a>）</figcaption></figure>
 <p class="small">T-shirt、アクリルキーホルダー、ナップサック、メッシュキャップ、バンダナ、ステッカー、缶バッジセット、ランダムフォトカード（全10種）。会場限定特典：6,000円以上購入でランダムフォトカード（全3種）1枚。</p>
 <h3>🎉 1周年グッズ（XngHan 1st ANNIVERSARY MD・2026年7〜8月）</h3>
-<div class="grid"><figure><img loading="lazy" src="https://en.smtownandstore.com/web/product/medium/202608/3a70d2bb0f9ec503ee67a50e02b670fc.jpg" alt="PIN BUTTON SET ₩9,000"><figcaption>PIN BUTTON SET ₩9,000</figcaption></figure></div>
-<p class="small">デビュー1周年記念MD全4点：REEL HOLDER SET ₩25,000／PIN BUTTON SET ₩9,000／ACRYLIC STAND CALENDAR SET ₩28,000／MAGNETIC SMART TOK ₩18,000。オフライン販売2026年7月31日〜、オンライン販売2026年8月7日10:00〜（SMTOWN &amp;STORE）。ピンバッジ以外の公式商品画像は確認できなかったため未掲載です。出典：<a href="https://x.com/xnghan_official/status/2082994798886371805" target="_blank" rel="noopener">公式X投稿</a>／<a href="https://www.instagram.com/p/DbuDwGejDlO/" target="_blank" rel="noopener">SMTOWN &amp;STORE Instagram</a></p>
+<figure><img class="chant-img" data-md="anniversary-1st" alt="XngHan 1st ANNIVERSARY MD全4点の一覧画像" loading="lazy"><figcaption>1周年グッズ全4点（タップで拡大）</figcaption></figure>
+<p class="small">デビュー1周年記念MD全4点：REEL HOLDER SET ₩25,000／PIN BUTTON SET ₩9,000／ACRYLIC STAND CALENDAR SET ₩28,000／MAGNETIC SMART TOK ₩18,000。オフライン販売2026年7月31日〜、オンライン販売2026年8月7日10:00〜（SMTOWN &amp;STORE）。出典：<a href="https://x.com/xnghan_official/status/2082994798886371805" target="_blank" rel="noopener">公式X投稿</a>／<a href="https://www.instagram.com/p/DbuDwGejDlO/" target="_blank" rel="noopener">SMTOWN &amp;STORE Instagram</a></p>
 <h3>🎂 誕生日MD（BIRTHDAY MD）</h3>
 <p class="small">スンハンの誕生日（10月2日）に合わせた「BIRTHDAY PARTY CARD」「POUCH PACK」等の誕生日MDが発売されています。公式ストアでの商品ページ・公式画像は確認できなかったため、画像は未掲載です。最新情報は<a href="https://x.com/xnghan_official" target="_blank" rel="noopener">公式X</a>と<a href="https://weverse.io/xnghanandxoul" target="_blank" rel="noopener">Weverse</a>でご確認ください。</p>
 <h3>Waste No Time MD（2025年8月）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7c871f618.jpg" alt="4X6 PHOTO SET ¥1,700"><figcaption>4X6 PHOTO SET ¥1,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7cc347897.jpg" alt="POSTER SET ¥1,800"><figcaption>POSTER SET ¥1,800</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d06d547d.jpg" alt="RANDOM TRADING CARD ¥1,000"><figcaption>RANDOM TRADING CARD ¥1,000</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d4657559.jpg" alt="T-SHIRT SET [A ver.] ¥7,700"><figcaption>T-SHIRT SET [A ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d5f92068.jpg" alt="T-SHIRT SET [B ver.] ¥7,700"><figcaption>T-SHIRT SET [B ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d980dd59.jpg" alt="ACRYLIC KEY RING ¥2,700"><figcaption>ACRYLIC KEY RING ¥2,700</figcaption></figure></div>
@@ -367,6 +367,31 @@ Promise.all([
   }
   document.querySelectorAll('details.fold').forEach(function(d){
     if(d.querySelector('img[data-fanchant]')){
+      d.addEventListener('toggle',function(){if(d.open)load();});
+      if(d.open)load();
+    }
+  });
+})();
+</script>
+<script>
+(function(){
+  var loaded=false;
+  function apply(){
+    document.querySelectorAll('img[data-md]').forEach(function(img){
+      var src=(window.MD_IMAGES||{})[img.getAttribute('data-md')];
+      if(src&&!img.src)img.src=src;
+      img.addEventListener('click',function(){
+        if(img.classList.contains('zoom')){img.classList.remove('zoom');img.style.width='100%';}
+        else{img.classList.add('zoom');img.style.width='200%';img.style.maxWidth='none';}
+      });
+    });
+  }
+  function load(){
+    if(loaded)return;loaded=true;
+    var sc=document.createElement('script');sc.src='anniversary-md-image.js';sc.onload=apply;document.head.appendChild(sc);
+  }
+  document.querySelectorAll('details.fold').forEach(function(d){
+    if(d.querySelector('img[data-md]')){
       d.addEventListener('toggle',function(){if(d.open)load();});
       if(d.open)load();
     }
