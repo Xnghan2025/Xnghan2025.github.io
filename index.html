@@ -204,7 +204,7 @@ setTheme((function(){try{return localStorage.getItem('xnghan-theme')}catch(e){re
 const debut=new Date('2025-07-31T00:00:00+09:00');
 const days=Math.floor((Date.now()-debut)/86400000)+1;
 document.getElementById('dday').textContent='デビューから'+days+'日目 🍀';
-const CATS={schedule:'公演・イベント',content:'放送・配信',music:'リリース',deadline:'締切',md:'MD・雑誌',birthday:'誕生日・記念日'};
+const CATS={schedule:'公演・イベント',content:'放送・配信',music:'リリース',deadline:'締切',md:'MD・雑誌',birthday:'誕生日・記念日',xpost:'公式X'};
 let EVENTS=[],cat='all';
 const todayStr=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});
 let viewY=+todayStr.slice(0,4),viewM=+todayStr.slice(5,7)-1,selDate=todayStr;
@@ -245,7 +245,7 @@ function icsBySlug(slug){const e=EVENTS.find(x=>x.slug===slug);if(e)ics(e);}
 function diffDays(dateStr){return Math.round((new Date(dateStr+'T00:00:00+09:00')-new Date(todayStr+'T00:00:00+09:00'))/86400000);}
 function nextAnnual(m,d){let y=+todayStr.slice(0,4);let s=y+'-'+pad(m)+'-'+pad(d);if(s<todayStr)s=(y+1)+'-'+pad(m)+'-'+pad(d);return s;}
 function renderDdays(){
- const up=EVENTS.filter(e=>e.date>=todayStr);
+ const up=EVENTS.filter(e=>e.date>=todayStr&&e.category!=='xpost');
  const next=up.find(e=>e.category!=='deadline');
  const dl=up.find(e=>e.category==='deadline');
  const items=[
@@ -297,8 +297,11 @@ function render(){
  document.getElementById('past').innerHTML=list.filter(e=>e.date<todayStr).reverse().map(card).join('');
  renderCal();
 }
-fetch('events.json').then(r=>r.json()).then(d=>{
- EVENTS=d.events.slice().sort((a,b)=>a.date.localeCompare(b.date));
+Promise.all([
+ fetch('events.json').then(r=>r.json()),
+ fetch('x-posts.json').then(r=>r.ok?r.json():{posts:[]}).catch(()=>({posts:[]}))
+]).then(([d,x])=>{
+ EVENTS=d.events.concat(x.posts||[]).sort((a,b)=>a.date.localeCompare(b.date));
  document.getElementById('updated').textContent='最終更新：'+d.updatedAt;
  renderDdays();render();
 }).catch(()=>{document.getElementById('upcoming').textContent='予定データの読み込みに失敗しました。';});
