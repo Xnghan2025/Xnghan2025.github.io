@@ -65,6 +65,10 @@ details.fold>summary h2{margin:0;flex:1}
 .echo{color:#2b7cd3;font-weight:700}
 .sing{color:var(--accent);font-weight:800}
 .legend{font-size:.9rem}
+.chant-img{width:100%;height:auto;border-radius:14px;margin:.5rem 0;cursor:zoom-in;display:block;background:#fff}
+.chant-img.zoom{cursor:zoom-out}
+.chant figure{margin:.4rem 0;overflow-x:auto}
+.chant figcaption{font-size:.82rem;color:var(--muted);text-align:center}
 details.fold>summary::after{content:"▸ 開く";font-weight:700;color:var(--accent);font-size:.9rem;white-space:nowrap}
 details.fold[open]>summary::after{content:"▾ 閉じる"}
 </style>
@@ -190,17 +194,23 @@ details.fold[open]>summary::after{content:"▾ 閉じる"}
 </div>
 <div class="chant">
 <h3>Heavenly Blue（公式応援法）</h3>
+<figure><img class="chant-img" data-fanchant="heavenly-blue" alt="Heavenly Blue公式応援法画像" loading="lazy"><figcaption>Heavenly Blue 公式応援法（タップで拡大）</figcaption></figure>
 <p class="cue">サビで <span class="sing">「Blue」</span>・<span class="sing">「New」</span> と歌った直後に <span class="call">「ホン・スンハン！（홍승한）」</span> とコールします（各サビ共通）。</p>
 <p class="cue">2番冒頭は語尾のエコー：<span class="echo">「느낌（ヌッキム）」</span>／<span class="echo">「울림（ウリム）」</span>／<span class="echo">「흐림（フリム）」</span> を繰り返します。</p>
 <p class="cue">サビ終わりの <span class="sing">「Heavenly feeling so blue」</span> は一緒に歌います。</p>
 <p><a href="https://weverse.io/xnghanandxoul/notice/29079?hl=ko" target="_blank" rel="noopener">Weverse公式応援法のお知らせ</a>（太字の部分を叫ぶ形式）</p>
 </div>
 <div class="chant">
-<h3>Waste No Time（ファンメイド応援法）</h3>
-<p class="cue">公式応援法が未確認のため、ファン制作の練習動画に準拠しています。イントロ〜サビ前の <span class="sing">「Go, let's get it」</span>、サビの <span class="sing">「I don't wanna waste no time」</span>、ポストサビの <span class="sing">「Sun is up risin'」</span> などを一緒に歌い、合間に <span class="call">「ホン・スンハン！」</span> とコールします。</p>
+<h3>Waste No Time（公式応援法）</h3>
+<figure><img class="chant-img" data-fanchant="waste-no-time" alt="Waste No Time公式応援法画像" loading="lazy"><figcaption>Waste No Time 公式応援法（タップで拡大）</figcaption></figure>
+<p class="cue">公式応援法画像に準拠しています。イントロ〜サビ前の <span class="sing">「Go, let's get it」</span>、サビの <span class="sing">「I don't wanna waste no time」</span>、ポストサビの <span class="sing">「Sun is up risin'」</span> などを一緒に歌い、合間に <span class="call">「ホン・スンハン！」</span> とコールします。</p>
 <p><a href="http://www.youtube.com/playlist?list=PLUeyjT5ZBACDom2nO2_dPWc9sfREnq1GB" target="_blank" rel="noopener">ファン制作の掛け声練習プレイリスト（YouTube）</a>（47番目がWaste No Time、48番目がHeavenly Blue）</p>
 </div>
-<p class="small">『Glow』収録曲は公式・ファン動画とも未確認のため未掲載です。</p>
+<div class="chant">
+<h3>Glow（公式応援法）</h3>
+<figure><img class="chant-img" data-fanchant="glow" alt="Glow公式応援法画像" loading="lazy"><figcaption>Glow 公式応援法（タップで拡大）</figcaption></figure>
+<p class="cue">冒頭は <span class="call">「1・2・3 スンハン＆ソウル グル／ロ／ウ（글/로/우）」</span> の名前コールから始まります。サビの <span class="sing">「Look at you got your glow back」</span> などは一緒に歌い、合間に <span class="call">「ホン・スンハン！」</span>／<span class="call">「スンハン＆ソウル！」</span> とコールします。</p>
+</div>
 </details>
 </section>
 <section><details class="fold"><summary><h2>🐦 公式Xアーカイブ</h2></summary>
@@ -337,6 +347,31 @@ Promise.all([
  document.getElementById('updated').textContent='最終更新：'+d.updatedAt;
  renderDdays();render();
 }).catch(()=>{document.getElementById('upcoming').textContent='予定データの読み込みに失敗しました。';});
+</script>
+<script>
+(function(){
+  var loaded=false;
+  function apply(){
+    document.querySelectorAll('img[data-fanchant]').forEach(function(img){
+      var src=(window.FANCHANT_IMAGES||{})[img.getAttribute('data-fanchant')];
+      if(src&&!img.src)img.src=src;
+      img.addEventListener('click',function(){
+        if(img.classList.contains('zoom')){img.classList.remove('zoom');img.style.width='100%';}
+        else{img.classList.add('zoom');img.style.width='200%';img.style.maxWidth='none';}
+      });
+    });
+  }
+  function load(){
+    if(loaded)return;loaded=true;
+    var sc=document.createElement('script');sc.src='fanchant-images.js';sc.onload=apply;document.head.appendChild(sc);
+  }
+  document.querySelectorAll('details.fold').forEach(function(d){
+    if(d.querySelector('img[data-fanchant]')){
+      d.addEventListener('toggle',function(){if(d.open)load();});
+      if(d.open)load();
+    }
+  });
+})();
 </script>
 </body>
 </html>
