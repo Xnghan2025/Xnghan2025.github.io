@@ -1,7 +1,7 @@
-# XngHan&Xoul Calendar (Unofficial Fan-Made)
+# XngHan&Xoul Calendar（非公式ファンメイド）
 
-Shows, streams, releases, deadlines and anniversaries — all of XngHan&Xoul’s schedule in one calendar.
-Updated daily at 08:00 and 20:00 (JST).
+公演・配信・リリース・締切・記念日まで、XngHan&Xoulの予定をまとめたカレンダーです。
+毎日8時と20時に更新します。
 
-This repository is unofficial and fan-made. Please check the official site and Weverse for official information.
-Event data lives in `events.json`, which the page loads and displays.
+このリポジトリは非公式のファンメイドです。公式情報は公式サイト・Weverseでご確認ください。
+予定データは `events.json` にあり、ページが読み込んで表示します。

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="clover">
+<html lang="ja" data-theme="clover">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>XngHan&Xoul Calendar (Unofficial Fan-Made)</title>
-<meta name="description" content="An unofficial fan-made calendar of XngHan&Xoul shows, streams, releases, deadlines and anniversaries.">
+<title>XngHan&Xoul Calendar（非公式ファンメイド）</title>
+<meta name="description" content="公演・配信・リリース・締切・記念日まで、XngHan&Xoulの予定をまとめた非公式ファンメイドカレンダーです。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -87,15 +87,15 @@ details.fold>summary h2{margin:0;flex:1}
 .chant figure,details.fold>figure{margin:.4rem 0;overflow-x:auto}
 details.fold>figure figcaption{font-size:.82rem;color:var(--muted);text-align:center}
 .chant figcaption{font-size:.82rem;color:var(--muted);text-align:center}
-details.fold>summary::after{content:"▸ Open";font-weight:700;color:var(--chip-text);background:var(--chip);border-radius:999px;padding:.3rem .8rem;font-size:.85rem;white-space:nowrap}
-details.fold[open]>summary::after{content:"▾ Close";background:var(--accent);color:#fff}
+details.fold>summary::after{content:"▸ 開く";font-weight:700;color:var(--chip-text);background:var(--chip);border-radius:999px;padding:.3rem .8rem;font-size:.85rem;white-space:nowrap}
+details.fold[open]>summary::after{content:"▾ 閉じる";background:var(--accent);color:#fff}
 html[data-theme="ignite"] details.fold[open]>summary::after{background:#073b63;color:#ffd400}
 </style>
 </head>
 <body>
 <header>
 <h1>XngHan&amp;Xoul<br>Calendar</h1>
-<p class="intro">Shows, streams, releases, deadlines and anniversaries — all of XngHan&amp;Xoul’s schedule in one calendar.</p>
+<p class="intro">公演・配信・リリース・締切・記念日まで、XngHan&amp;Xoulの予定をまとめたカレンダーです。</p>
 <p class="small" id="dday"></p>
 <div class="themebar">
 <button id="t-clover" class="on" onclick="setTheme('clover')">🍀 Clover</button>
@@ -108,159 +108,159 @@ html[data-theme="ignite"] details.fold[open]>summary::after{background:#073b63;c
 <div class="ddays" id="ddays"></div>
 </section>
 <section>
-<h2>📅 Calendar</h2>
-<input type="search" id="q" placeholder="Search (title, venue, details)">
+<h2>📅 カレンダー</h2>
+<input type="search" id="q" placeholder="検索（タイトル・会場・内容）">
 <div class="filters" id="filters"></div>
-<div class="calhead"><button id="prev">‹ Prev</button><b id="calTitle"></b><button id="next">Next ›</button></div>
-<p class="cal-hint">👆 Tap a date to see that day’s schedule below</p>
+<div class="calhead"><button id="prev">‹ 前の月</button><b id="calTitle"></b><button id="next">次の月 ›</button></div>
+<p class="cal-hint">👆 日付をタップすると、その日のスケジュールが下に表示されます</p>
 <div class="cal" id="cal"></div>
 <div id="dayDetail"></div>
 <p class="small" id="updated"></p>
 </section>
-<section><details class="fold" open><summary><h2>🔜 Upcoming</h2></summary>
+<section><details class="fold" open><summary><h2>🔜 今後の予定</h2></summary>
 <div id="upcoming"></div>
-<details><summary><b>Past events &amp; Weverse LIVE VODs</b></summary><div id="past"></div></details>
+<details><summary><b>過去の予定・WeverseライブVODも見る</b></summary><div id="past"></div></details>
 </details>
 </section>
-<section><details class="fold"><summary><h2>🌱 JOURNEY</h2></summary>
-<h3>Waste No Time era (2025)</h3>
+<section><details class="fold"><summary><h2>🌱 JOURNEY / デビューからの軌跡</h2></summary>
+<h3>Waste No Time期（2025）</h3>
 <ul>
-<li><b>Jun 9, 2025 (Mon)</b>(52 days before debut) Solo debut announced <a href="https://kstyle.com/article.ksn?articleNo=2262602" target="_blank" rel="noopener">Source</a></li>
-<li><b>Jul 31, 2025 (Thu)</b>(debut day) Debut single “Waste No Time” <a href="https://kstyle.com/article.ksn?articleNo=2265585" target="_blank" rel="noopener">Source</a></li>
-<li><b>Aug 9, 2025 (Sat)</b>(Day 9 since debut) Tokyo Dome — SMTOWN LIVE 2025 in TOKYO <a href="https://www.oricon.co.jp/news/2400448/full/" target="_blank" rel="noopener">Source</a></li>
-<li><b>Oct 9, 2025 (Thu)</b>(Day 70 since debut) First Japan showcase (Zepp Namba / Zepp DiverCity) <a href="https://www.oricon.co.jp/news/2412086/" target="_blank" rel="noopener">Source</a></li>
-<li><b>Dec 25, 2025 (Thu)</b>(Day 147 since debut) Won NEXT STAR at the Kstyle AWARDS <a href="https://kstyle.com/article.ksn?articleNo=2273051" target="_blank" rel="noopener">Source</a></li>
+<li><b>2025-06-09</b>（デビュー52日前）ソロデビュー発表 <a href="https://kstyle.com/article.ksn?articleNo=2262602" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-07-31</b>（デビュー当日）デビューシングル『Waste No Time』 <a href="https://kstyle.com/article.ksn?articleNo=2265585" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-08-09</b>（デビューから9日目）東京ドーム SMTOWN LIVE 2025 in TOKYO <a href="https://www.oricon.co.jp/news/2400448/full/" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-10-09</b>（デビューから70日目）初の日本ショーケース（Zepp Namba／Zepp DiverCity） <a href="https://www.oricon.co.jp/news/2412086/" target="_blank" rel="noopener">出典</a></li>
+<li><b>2025-12-25</b>（デビューから147日目）Kstyle AWARDS NEXT STAR部門受賞 <a href="https://kstyle.com/article.ksn?articleNo=2273051" target="_blank" rel="noopener">出典</a></li>
 </ul>
-<h3>Glow era (2026)</h3>
+<h3>Glow期（2026）</h3>
 <ul>
-<li><b>Mar 25, 2026 (Wed)</b>(Day 237 since debut) Official fan club “XngHan&amp;Mate” launched <a href="https://weverse.io/xnghanandxoul/notice/34377?hl=ja" target="_blank" rel="noopener">Source</a></li>
-<li><b>Apr 26, 2026 (Sun)</b>(Day 269 since debut) First solo fan meeting [Let’s Glow] <a href="https://weverse.io/xnghanandxoul/notice/34461" target="_blank" rel="noopener">Source</a></li>
-<li><b>Apr 27, 2026 (Mon)</b>(Day 270 since debut) 1st mini album “Glow” <a href="https://www.soompi.com/article/1829918wpp/xnghanxoul-announces-april-comeback-with-1st-mini-album-glow" target="_blank" rel="noopener">Source</a></li>
-<li><b>Jul 31, 2026 (Fri)</b>(Day 365 since debut) 1st debut anniversary</li>
+<li><b>2026-03-25</b>（デビューから237日目）公式FC「XngHan&amp;Mate」誕生 <a href="https://weverse.io/xnghanandxoul/notice/34377?hl=ja" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-04-26</b>（デビューから269日目）初単独ファンミ [Let's Glow] <a href="https://weverse.io/xnghanandxoul/notice/34461" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-04-27</b>（デビューから270日目）1stミニアルバム『Glow』 <a href="https://www.soompi.com/article/1829918wpp/xnghanxoul-announces-april-comeback-with-1st-mini-album-glow" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-07-31</b>（デビューから365日目）デビュー1周年</li>
 </ul>
-<h3>HIGH BEAM era (2026)</h3>
+<h3>HIGH BEAM期（2026）</h3>
 <ul>
-<li><b>Sep 30, 2026 (Wed)</b>(Day 426 since debut) Japan debut single “HIGH BEAM” <a href="https://www.xnghan-official.jp/" target="_blank" rel="noopener">Source</a></li>
-<li><b>Oct 4, 2026 (Sun)</b>(Day 430 since debut) Toyosu PIT showcase -IGNITE- <a href="https://kstyle.com/article.ksn?articleNo=2284857" target="_blank" rel="noopener">Source</a></li>
-<li><b>Dec 24, 2026 (Thu)</b>(Day 511 since debut) SBS Gayo Daejeon</li>
+<li><b>2026-09-30</b>（デビューから426日目）日本デビューシングル『HIGH BEAM』 <a href="https://www.xnghan-official.jp/" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-10-04</b>（デビューから430日目）豊洲PITショーケース -IGNITE- <a href="https://kstyle.com/article.ksn?articleNo=2284857" target="_blank" rel="noopener">出典</a></li>
+<li><b>2026-12-24</b>（デビューから511日目）SBS歌謡大典</li>
 </ul>
 </details>
 </section>
 <section><details class="fold"><summary><h2>🎵 MUSIC / VIDEO</h2></summary>
 <ul>
-<li><img class="jacket" loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2732ae8f6118d83b79bbee33fed" alt="Waste No Time cover">“Waste No Time” (Jul 31, 2025) Waste No Time / Heavenly Blue</li>
-<li><img class="jacket" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c6/61/94c6610b-9785-06db-b068-985f2e55edc7/888735955303.png/800x800cc.jpg" alt="Glow cover">“Glow” (Apr 27, 2026) Dancing Anyway / Glow / Light The Fire / Wishlist / Lovin' On Me</li>
-<li><img class="jacket" loading="lazy" src="https://linkstorage.linkfire.com/medialinks/images/7ff2cfa4-56cb-494f-af08-3dcf0d2e51f8/artwork-440x440.jpg" alt="HIGH BEAM cover">“HIGH BEAM” (Sep 30, 2026) HIGH BEAM / Who Knew? / Endless Journey</li>
+<li><img class="jacket" loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2732ae8f6118d83b79bbee33fed" alt="Waste No Time ジャケット">『Waste No Time』（2025.07.31）Waste No Time / Heavenly Blue</li>
+<li><img class="jacket" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/c6/61/94c6610b-9785-06db-b068-985f2e55edc7/888735955303.png/800x800cc.jpg" alt="Glow ジャケット">『Glow』（2026.04.27）Dancing Anyway / Glow / Light The Fire / Wishlist / Lovin' On Me</li>
+<li><img class="jacket" loading="lazy" src="https://linkstorage.linkfire.com/medialinks/images/7ff2cfa4-56cb-494f-af08-3dcf0d2e51f8/artwork-440x440.jpg" alt="HIGH BEAM ジャケット">『HIGH BEAM』（2026.09.30）HIGH BEAM / Who Knew? / Endless Journey</li>
 </ul>
-<h3>▶️ MVs &amp; Official Videos (YouTube)</h3>
+<h3>▶️ MV・公式動画（YouTube）</h3>
 <ul>
 <li><a href="https://www.youtube.com/watch?v=n1bzcMrjZtk" target="_blank" rel="noopener">Waste No Time MV</a>／<a href="https://www.youtube.com/watch?v=oX7AqV__lEY" target="_blank" rel="noopener">Heavenly Blue Intro Video</a>／<a href="https://www.youtube.com/watch?v=GaFG9I9No48" target="_blank" rel="noopener">Heavenly Blue Choreography</a></li>
 <li><a href="https://www.youtube.com/watch?v=9VH0hLImWjY" target="_blank" rel="noopener">Glow MV</a>／<a href="https://www.youtube.com/watch?v=RMC0ed00T9w" target="_blank" rel="noopener">Glow Dance Practice</a></li>
-<li><a href="https://www.youtube.com/watch?v=axQ6fqFE9ZA" target="_blank" rel="noopener">HIGH BEAM MV</a>／<a href="https://www.youtube.com/watch?v=KtXwggwkXUE" target="_blank" rel="noopener">Who Knew? Lyric Video</a>／<a href="https://www.youtube.com/watch?v=LkyKaft_f0M" target="_blank" rel="noopener">HIGH BEAM @ IGNITE Showcase</a></li>
+<li><a href="https://www.youtube.com/watch?v=axQ6fqFE9ZA" target="_blank" rel="noopener">HIGH BEAM MV</a>／<a href="https://www.youtube.com/watch?v=KtXwggwkXUE" target="_blank" rel="noopener">Who Knew? Lyric Video</a>／<a href="https://www.youtube.com/watch?v=LkyKaft_f0M" target="_blank" rel="noopener">HIGH BEAM @ IGNITEショーケース</a></li>
 </ul>
-<h3>📺 Music Show Stages (YouTube)</h3>
+<h3>📺 歌番組ステージ（YouTube）</h3>
 <ul>
-<li><b>Waste No Time</b>：<a href="https://www.youtube.com/embed/_AjJrhRkZy4" target="_blank" rel="noopener">Music Bank Aug 1, 2025 (Fri) (1)</a> / <a href="https://www.youtube.com/embed/_Ebk1l2cL6c" target="_blank" rel="noopener">(2, incl. Heavenly Blue)</a>／<a href="https://www.youtube.com/watch?v=vtitEY2F3hc" target="_blank" rel="noopener">Show! Music Core Aug 2, 2025 (Sat)</a>／<a href="https://www.youtube.com/watch?v=IDoALJSvbtQ" target="_blank" rel="noopener">Inkigayo Aug 3, 2025 (Sun)</a>／<a href="https://www.youtube.com/watch?v=TBFODNhYQ0w" target="_blank" rel="noopener">M COUNTDOWN Aug 7, 2025 (Thu)</a></li>
-<li><b>Glow</b>：<a href="https://www.youtube.com/watch?v=8KJJ6l1hHpI" target="_blank" rel="noopener">Music Bank May 1, 2026 (Fri)</a>／<a href="https://www.youtube.com/embed/8RkREldb-Ro" target="_blank" rel="noopener">Inkigayo May 3, 2026 (Sun)</a>／<a href="https://www.youtube.com/watch?v=36eLli4BwU8" target="_blank" rel="noopener">Show! Music Core May 16, 2026 (Sat)</a>／<a href="https://www.youtube.com/watch?v=jw3KHahwnRo" target="_blank" rel="noopener">M COUNTDOWN May 14, 2026 (Thu)</a></li>
+<li><b>Waste No Time</b>：<a href="https://www.youtube.com/embed/_AjJrhRkZy4" target="_blank" rel="noopener">Music Bank 2025-08-01（1）</a>・<a href="https://www.youtube.com/embed/_Ebk1l2cL6c" target="_blank" rel="noopener">同（2・Heavenly Blue含む）</a>／<a href="https://www.youtube.com/watch?v=vtitEY2F3hc" target="_blank" rel="noopener">Show! Music Core 2025-08-02</a>／<a href="https://www.youtube.com/watch?v=IDoALJSvbtQ" target="_blank" rel="noopener">人気歌謡 2025-08-03</a>／<a href="https://www.youtube.com/watch?v=TBFODNhYQ0w" target="_blank" rel="noopener">M COUNTDOWN 2025-08-07</a></li>
+<li><b>Glow</b>：<a href="https://www.youtube.com/watch?v=8KJJ6l1hHpI" target="_blank" rel="noopener">Music Bank 2026-05-01</a>／<a href="https://www.youtube.com/embed/8RkREldb-Ro" target="_blank" rel="noopener">人気歌謡 2026-05-03</a>／<a href="https://www.youtube.com/watch?v=36eLli4BwU8" target="_blank" rel="noopener">Show! Music Core 2026-05-16</a>／<a href="https://www.youtube.com/watch?v=jw3KHahwnRo" target="_blank" rel="noopener">M COUNTDOWN 2026-05-14</a></li>
 </ul>
-<p class="small">Note: No official full-stage YouTube video has been confirmed for the M COUNTDOWN “Glow” stage on Apr 30, 2026, so this links to the <a href="https://www.youtube.com/watch?v=Z-3bxdxtxXQ" target="_blank" rel="noopener">MPD fancam</a>. Weverse LIVE VODs are linked in the event list above (Broadcasts &amp; Streams). Official YouTube:  <a href="https://www.youtube.com/@XngHan">@XngHan</a>。</p>
+<p class="small">注記：M COUNTDOWN 2026-04-30「Glow」は公式フルステージのYouTube動画が未確認のため、<a href="https://www.youtube.com/watch?v=Z-3bxdxtxXQ" target="_blank" rel="noopener">MPDチッケム</a>にリンクしています。WeverseライブのVODは上の予定一覧（放送・配信）にリンクしています。公式YouTubeは <a href="https://www.youtube.com/@XngHan">@XngHan</a>。</p>
 </details>
 </section>
-<section><details class="fold"><summary><h2>👥 PROFILE / XngHan &amp; Past Xoul</h2></summary>
-<h3>🍀 XngHan (Seunghan)</h3>
-<p>Born October 2, 2003, a singer from Goyang, South Korea. After SMROOKIES, he debuted with RIIZE in 2023 and left the group in 2024, then made his solo debut in 2025 with “Waste No Time” under the artist brand “XngHan&amp;Xoul.” For each release he forms a crew with different creators called “Xoul,” exploring new expression through both vocals and dance performance.</p>
-<p class="small">Sources: <a href="https://www.smentertainment.com/en/artist/seunghan/" target="_blank" rel="noopener">SM Entertainment (official)</a> / <a href="https://www.xnghan-official.jp/" target="_blank" rel="noopener">Japan official site</a> / <a href="https://www.oricon.co.jp/prof/945058/" target="_blank" rel="noopener">ORICON profile</a>　Instagram <a href="https://www.instagram.com/xnghan.xoul/">@xnghan.xoul</a> · X <a href="https://x.com/xnghan_official">@xnghan_official</a> · Japan official X <a href="https://x.com/xnghan_jp">@xnghan_jp</a></p>
-<h3>Waste No Time era (2025)</h3>
-<img class="era" loading="lazy" src="https://0.soompi.io/wp-content/uploads/2025/07/08090044/XngHan-Xoul-23.jpeg" alt="Waste No Time era XngHan&Xoul">
-<p><b>Kyohong</b>: One of the first Xoul, a Korean dancer and choreographer who has performed at the forefront of the K-pop scene, including as a dancer at NCT DREAM and NCT 127 shows. Together with XngHan and Yul, he co-choreographed “Heavenly Blue,” creating the performance that launched XngHan&amp;Xoul. Instagram <a href="https://www.instagram.com/kyo_hong__/">@kyo_hong__</a></p>
-<p><b>Yul</b>: One of the first Xoul, a Korean dancer and choreographer with experience including NCT 127 shows, who also drew attention on music-show stages and in individual fancams. He was deeply involved in the “Heavenly Blue” choreography, supporting the trio’s unified performance. Instagram <a href="https://www.instagram.com/zkoyul/">@zkoyul</a></p>
-<h3>Glow era (2026)</h3>
-<img class="era" loading="lazy" src="https://0.soompi.io/wp-content/uploads/2026/04/21094013/XngHanXoul-13.jpeg" alt="Glow era XngHan&Xoul">
-<p><b>Dakyeom</b>: A Korean dancer and choreographer who joined as part of “Xoul Season 2.” Born in Daegu, he worked in Busan before moving to Seoul, with choreography works under the name “Gyeom” and experience performing at NCT 127 shows. Instagram <a href="https://www.instagram.com/gyeommms/">@gyeommms</a></p>
-<p><b>Taehyun</b>: A Korean dancer and choreographer who joined as part of “Xoul Season 2.” Born in Seoul, he started K-pop dance in his high-school dance club, which inspired him to become a dancer. He already knew Yul and Kyohong before joining and strongly hoped to become part of Xoul. Instagram <a href="https://www.instagram.com/teddyzaddy__/">@teddyzaddy__</a></p>
-<h3>HIGH BEAM era (2026)</h3>
-<img class="era" loading="lazy" src="https://img.kpopdata.com/upload/content/187/893/41026abb0dda073a6253.jpeg" alt="HIGH BEAM era XngHan&Xoul">
-<p><b>Fumiya</b> (Fumiya Miura): A Japanese dancer, choreographer and singer. He has worked as a backup dancer for BTS, Daichi Miura and w-inds., and was a member of the Japan–Korea group NIK; alongside his solo work he choreographs for acts such as Da-iCE and M!LK. As a Korean speaker, he is a key person XngHan relies on to lead rehearsals. Instagram <a href="https://www.instagram.com/fumiyamiura_0821/">@fumiyamiura_0821</a></p>
-<p><b>kooouya</b>: A Japanese dancer and choreographer. As a member of dance crew GANMI he has won world championships, and has worked on choreography and stages for many artists including w-inds., Da-iCE and TOMORROW X TOGETHER. Beyond dance, he also creates art under the name “POOOL.” Instagram <a href="https://www.instagram.com/kooouya_ganmi/">@kooouya_ganmi</a></p>
-<p><b>SYOGO CHILLL</b>: A dancer and choreographer from Tokyo. He belongs to dance teams including “J.R.B.Y.” and has performed on stages and in MVs for artists in Japan and abroad such as ATEEZ, ZICO, Chanmina and HANA. His appeal is the contrast between powerful HIP HOP-based dance and a soft presence. Instagram <a href="https://www.instagram.com/syogo_chilll/">@syogo_chilll</a></p>
-<p><b>Taku Ito</b>: A Japanese dancer. He teaches R&amp;B hip-hop at NOA Dance Academy and has appeared on live stages for TWICE, &amp;TEAM and Ayumi Hamasaki, as well as in numerous MVs. His soft, delicate yet powerful style adds a distinctive color to the five-member performance. Instagram <a href="https://www.instagram.com/_taku916_/">@_taku916_</a></p>
-<p class="small">Sources: <a href="https://ja.wikipedia.org/wiki/XngHan%26Xoul" target="_blank" rel="noopener">XngHan&amp;Xoul (overview of participating creators)</a> / <a href="https://qetic.jp/music/xnghan-xoul/479332/" target="_blank" rel="noopener">Qetic interview</a> / <a href="https://www.dazeddigital.com/music/article/68359/1/xnghanxoul-the-remaking-of-a-k-pop-idol-interview-2025" target="_blank" rel="noopener">Dazed interview</a></p>
+<section><details class="fold"><summary><h2>👥 PROFILE / スンハンと歴代Xoul</h2></summary>
+<h3>🍀 スンハン（XngHan）</h3>
+<p>2003年10月2日生まれ、韓国・高陽市出身の歌手。SMROOKIESを経て2023年にRIIZEとしてデビューし、2024年に同グループを離れた後、2025年『Waste No Time』でアーティストブランド「XngHan&amp;Xoul」としてソロデビューした。作品ごとに異なるクリエイター「Xoul」とクルーを組むスタイルで、歌とダンスパフォーマンスの両面から新たな表現を切り開いている。</p>
+<p class="small">出典：<a href="https://www.smentertainment.com/en/artist/seunghan/" target="_blank" rel="noopener">SM Entertainment公式</a>／<a href="https://www.xnghan-official.jp/" target="_blank" rel="noopener">日本公式サイト</a>／<a href="https://www.oricon.co.jp/prof/945058/" target="_blank" rel="noopener">ORICONプロフィール</a>　Instagram <a href="https://www.instagram.com/xnghan.xoul/">@xnghan.xoul</a>・X <a href="https://x.com/xnghan_official">@xnghan_official</a>・日本公式X <a href="https://x.com/xnghan_jp">@xnghan_jp</a></p>
+<h3>Waste No Time期（2025）</h3>
+<img class="era" loading="lazy" src="https://0.soompi.io/wp-content/uploads/2025/07/08090044/XngHan-Xoul-23.jpeg" alt="Waste No Time期 XngHan&Xoul">
+<p><b>Kyohong</b>：最初のXoulの一人である、韓国のダンサー・振付師。NCT DREAMやNCT 127の公演にダンサーとして参加するなど、K-POPシーンの第一線で活動してきた。スンハン、Yulとともに「Heavenly Blue」の振付を共同制作し、XngHan&amp;Xoulの出発点となるパフォーマンスを作り上げた。Instagram <a href="https://www.instagram.com/kyo_hong__/">@kyo_hong__</a></p>
+<p><b>Yul</b>：最初のXoulの一人である、韓国のダンサー・振付師。NCT 127の公演参加などの経験を持ち、音楽番組のステージや個別ファンカムでも注目を集めた。「Heavenly Blue」では振付制作にも深く関わり、3人で作る一体感のあるパフォーマンスを支えた。Instagram <a href="https://www.instagram.com/zkoyul/">@zkoyul</a></p>
+<h3>Glow期（2026）</h3>
+<img class="era" loading="lazy" src="https://0.soompi.io/wp-content/uploads/2026/04/21094013/XngHanXoul-13.jpeg" alt="Glow期 XngHan&Xoul">
+<p><b>Dakyeom</b>：「Xoul 2期」として参加した韓国のダンサー・振付師。大邱に生まれ、釜山を経てソウルで活動し、「Gyeom」名義での振付作品やNCT 127公演への参加経験を持つ。Instagram <a href="https://www.instagram.com/gyeommms/">@gyeommms</a></p>
+<p><b>Taehyun</b>：「Xoul 2期」として参加した韓国のダンサー・振付師。ソウルに生まれ、高校時代にダンス部でK-POPダンスを始めたことがきっかけでダンサーを志した。参加前からYulやKyohongと面識があり、Xoulへの参加を強く希望して臨んだ。Instagram <a href="https://www.instagram.com/teddyzaddy__/">@teddyzaddy__</a></p>
+<h3>HIGH BEAM期（2026）</h3>
+<img class="era" loading="lazy" src="https://img.kpopdata.com/upload/content/187/893/41026abb0dda073a6253.jpeg" alt="HIGH BEAM期 XngHan&Xoul">
+<p><b>Fumiya</b>（三浦史也）：日本のダンサー・振付師・歌手。BTSや三浦大知、w-inds.などのバックダンサー、日韓合同グループNIKのメンバーとしての経験を持ち、現在はソロ活動と並行してDa-iCEやM!LKなどの振付も手掛ける。韓国語ができることから、練習を率いるキーパーソンとしてスンハンからも頼りにされている。Instagram <a href="https://www.instagram.com/fumiyamiura_0821/">@fumiyamiura_0821</a></p>
+<p><b>kooouya</b>：日本のダンサー・振付師。ダンスクルーGANMIのメンバーとして世界大会優勝を経験し、w-inds.やDa-iCE、TOMORROW X TOGETHERなど多くのアーティストの振付・ステージに関わってきた。ダンスにとどまらず「POOOL」名義でアート活動も行う。Instagram <a href="https://www.instagram.com/kooouya_ganmi/">@kooouya_ganmi</a></p>
+<p><b>SYOGO CHILLL</b>：東京都出身のダンサー・振付師。ダンスチーム「J.R.B.Y.」などに所属し、ATEEZやZICO、ちゃんみな、HANAなど国内外のアーティストのステージやMVで活躍してきた。HIP HOPを軸にした力強いダンスと、柔らかな雰囲気とのギャップが魅力。Instagram <a href="https://www.instagram.com/syogo_chilll/">@syogo_chilll</a></p>
+<p><b>Taku Ito</b>：日本のダンサー。NOAダンスアカデミーでR&amp;Bヒップホップの講師を務め、TWICEや&amp;TEAM、浜崎あゆみなどのライブステージ、数々のMVに出演してきた。柔らかく繊細でありながらパワーもあるスタイルで、5人のパフォーマンスに独自の色を加えている。Instagram <a href="https://www.instagram.com/_taku916_/">@_taku916_</a></p>
+<p class="small">出典：<a href="https://ja.wikipedia.org/wiki/XngHan%26Xoul" target="_blank" rel="noopener">XngHan&amp;Xoul（参加クリエイター総覧）</a>／<a href="https://qetic.jp/music/xnghan-xoul/479332/" target="_blank" rel="noopener">Qeticインタビュー</a>／<a href="https://www.dazeddigital.com/music/article/68359/1/xnghanxoul-the-remaking-of-a-k-pop-idol-interview-2025" target="_blank" rel="noopener">Dazedインタビュー</a></p>
 </details>
 </section>
-<section><details class="fold"><summary><h2>🛍️ MD / Photocards</h2></summary>
-<h3>💿 CD Photocards (Official Preview)</h3>
-<p class="small">Official pack shots showing each CD’s contents. In the official previews, the photocard designs are shown only from the back or blurred, so no official image of the actual photocard artwork could be confirmed. The same applies to the Waste No Time Photo Book / Xoul Ver. and both HIGH BEAM editions — their photocard artwork images are also unconfirmed.</p>
-<figure><img class="chant-img" data-packshot="waste-no-time-adventure" alt="Waste No Time (Adventure Ver.) official pack shot" loading="lazy"><figcaption>Waste No Time (Adventure Ver.) — 1 random photocard of 3 types (tap to enlarge) · Source: <a href="https://tower.jp/article/feature_item/2025/07/31/1001" target="_blank" rel="noopener">TOWER RECORDS</a></figcaption></figure>
-<figure><img class="chant-img" data-packshot="glow-glow-ver" alt="Glow (Glow Ver.) official pack shot" loading="lazy"><figcaption>Glow (Glow Ver.) — 1 random photocard of 3 types + 1 random Polaroid of 5 types (tap to enlarge) · Source: <a href="https://tower.jp/article/feature_item/2026/04/15/1001" target="_blank" rel="noopener">TOWER RECORDS</a></figcaption></figure>
-<figure><img class="chant-img" data-packshot="glow-adventure-part2-japan" alt="Glow (Adventure Part 2 Ver. Japan Exclusive) official pack shot" loading="lazy"><figcaption>Glow (Adventure Part 2 Ver. Japan Exclusive) — 1 random photocard of 3 types (tap to enlarge) · Source: <a href="https://tower.jp/article/feature_item/2026/04/15/1001" target="_blank" rel="noopener">TOWER RECORDS</a></figcaption></figure>
-<figure><img class="chant-img" data-packshot="glow-xnghan-ver" alt="Glow (XngHan Ver. SMART ALBUM) official pack shot" loading="lazy"><figcaption>Glow (XngHan Ver. SMART ALBUM) — 1 random photocard of 3 types (tap to enlarge) · Sources: <a href="https://tower.jp/article/feature_item/2026/04/15/1001" target="_blank" rel="noopener">TOWER RECORDS</a> / <a href="https://shop.weverse.io/en/shop/USD/artists/247/sales/56770" target="_blank" rel="noopener">Weverse Shop</a></figcaption></figure>
-<h3>OXOL-ING MD (October 2026)</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/10/6ad578dccc61b.jpg" alt="10CM DOLL KEYRING ¥3,300"><figcaption>10CM DOLL KEYRING ¥3,300</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/10/6ad577c7787d5.jpg" alt="PHOTO CARD HOLDER SET ¥3,800"><figcaption>PHOTO CARD HOLDER SET ¥3,800</figcaption></figure></div>
-<h3>IGNITE Showcase Goods (October 2026, Toyosu PIT)</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab606318e96.jpg" alt="Bangle light ¥2,500"><figcaption>Bangle light ¥2,500</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab6082cd945.jpg" alt="T-shirt (FREE) ¥4,500"><figcaption>T-shirt (FREE) ¥4,500</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60a697903.jpg" alt="BIG fan (uchiwa) ¥900"><figcaption>BIG fan (uchiwa) ¥900</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60bd1e2d0.jpg" alt="Can badge set ¥1,200"><figcaption>Can badge set ¥1,200</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60da1ae55.jpg" alt="Bandana (with holder) ¥2,100"><figcaption>Bandana (with holder) ¥2,100</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60f9520c2.jpg" alt="Tote bag ¥3,000"><figcaption>Tote bag ¥3,000</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab6113e4763.jpg" alt="Random hand-drawn mascot keyring ¥2,500"><figcaption>Random hand-drawn mascot keyring ¥2,500</figcaption></figure></div>
-<figure><img class="wide" loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab612c395ae.jpg" alt="Random photocard (10 types)"><figcaption>Random photocard (10 types)¥300</figcaption></figure>
-<h3>Let's Glow Fan Meeting MD (April 2026, Seoul)</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b4e2a5b2.jpg" alt="T-SHIRT SET ¥7,800"><figcaption>T-SHIRT SET ¥7,800</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b6e9d9d3.jpg" alt="STRESS BALL ¥3,100"><figcaption>STRESS BALL ¥3,100</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b80376b0.jpg" alt="BRACELET ¥2,400"><figcaption>BRACELET ¥2,400</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b93ef716.jpg" alt="TINCASE SET ¥3,300"><figcaption>TINCASE SET ¥3,300</figcaption></figure></div>
-<h3>2025 JAPAN SHOWCASE Goods (8 items)</h3>
-<figure><img class="wide" loading="lazy" src="https://fcdn2.smtown-official.jp/files/images/2003_bbe9a5557e9adc2b4bb0377c495b9767.jpg" alt="2025 JAPAN SHOWCASE goods lineup"><figcaption>Goods lineup (Source: <a href="https://smtown-official.jp/event/detail.php?nid=9pGNSyUCH2w=" target="_blank" rel="noopener">SMTOWN OFFICIAL JAPAN</a>）</figcaption></figure>
-<p class="small">T-shirt, acrylic keyring, knapsack, mesh cap, bandana, stickers, can badge set, and random photocard (10 types). Venue-only bonus: 1 random photocard (3 types) with purchases of ¥6,000 or more.</p>
-<h3>🎉 1st Anniversary Goods (XngHan 1st ANNIVERSARY MD, July–August 2026)</h3>
-<figure><img class="chant-img" data-md="anniversary-1st" alt="XngHan 1st ANNIVERSARY MD lineup (4 items)" loading="lazy"><figcaption>1st anniversary goods, 4 items (tap to enlarge)</figcaption></figure>
-<p class="small">1st debut anniversary MD, 4 items: REEL HOLDER SET ₩25,000／PIN BUTTON SET ₩9,000／ACRYLIC STAND CALENDAR SET ₩28,000／MAGNETIC SMART TOK ₩18,000 Offline sales from Jul 31, 2026; online sales from Aug 7, 2026, 10:00 (SMTOWN &amp;STORE). Sources: <a href="https://x.com/xnghan_official/status/2082994798886371805" target="_blank" rel="noopener">Official X post</a> / <a href="https://www.instagram.com/p/DbuDwGejDlO/" target="_blank" rel="noopener">SMTOWN &amp;STORE Instagram</a></p>
-<h3>🎂 2026 Birthday MD (ARTIST BIRTHDAY MD)</h3>
-<figure><img class="chant-img" data-birthday-md="birthday-2026-key" alt="2026 Birthday MD key visual — Happy Birthday 2026 XngHan" loading="lazy"><figcaption>2026 Birthday MD key visual (tap to enlarge)</figcaption></figure>
-<p class="small"><b>ARTIST BIRTHDAY ACRYLIC CAKE BOX</b> ₩32,000 (with photocard)／<b>ARTIST BIRTHDAY CROCHET MINI CAKE KEYRING</b> ₩18,000 (with photocard) No official images of the individual products could be confirmed, so only the key visual is shown.</p>
-<p class="small">On sale: Berriz X SMTOWN &amp;STORE, Oct 2, 2026, 10:00 – Oct 4, 23:59 (KST); KWANGYA@SEOUL from opening on Oct 2, 2026. Sources: <a href="https://x.com/smtown_andstore/status/2105825098653651018" target="_blank" rel="noopener">SMTOWN &amp;STORE official X post</a> / <a href="https://www.instagram.com/p/Dd-QPvKnwpi/" target="_blank" rel="noopener">SMTOWN &amp;STORE official Instagram</a></p>
-<h3>🎂 2025 Birthday MD (THE “HBD PARTY HOUSE” FOR XngHan)</h3>
-<figure><img class="chant-img" data-birthday-md="birthday-2025-key" alt="2025 Birthday MD HBD PARTY HOUSE key visual" loading="lazy"><figcaption>HBD PARTY HOUSE key visual (tap to enlarge)</figcaption></figure>
-<figure><img class="chant-img" data-birthday-md="birthday-2025-pouch" alt="BIRTHDAY POUCH PACK official image" loading="lazy"><figcaption>BIRTHDAY POUCH PACK ₩38,000 (tap to enlarge)</figcaption></figure>
-<p class="small"><b>BIRTHDAY POUCH PACK</b> ₩38,000. Set contents: POUCH 1ea＋POP-UP CARD 1ea＋DRAWING STICKER 1ea＋ACRYLIC KEYRING 1ea＋PHOTO CARD 1ea。</p>
-<figure><img class="chant-img" data-birthday-md="birthday-2025-card" alt="BIRTHDAY PARTY CARD official image" loading="lazy"><figcaption>BIRTHDAY PARTY CARD ₩9,000 (tap to enlarge)</figcaption></figure>
-<p class="small"><b>BIRTHDAY PARTY CARD</b> ₩9,000. Set contents: PAPER PHOTO SLEEVE 1ea＋INVITATION CARD 1ea＋PHOTO CARD 1ea。</p>
-<p class="small">2025 birthday MD released for XngHan’s birthday (October 2). Source: <a href="https://x.com/smtown_andstore/status/1973311935300227300" target="_blank" rel="noopener">SMTOWN &amp;STORE official X post</a></p>
-<h3>Waste No Time MD (August 2025)</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7c871f618.jpg" alt="4X6 PHOTO SET ¥1,700"><figcaption>4X6 PHOTO SET ¥1,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7cc347897.jpg" alt="POSTER SET ¥1,800"><figcaption>POSTER SET ¥1,800</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d06d547d.jpg" alt="RANDOM TRADING CARD ¥1,000"><figcaption>RANDOM TRADING CARD ¥1,000</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d4657559.jpg" alt="T-SHIRT SET [A ver.] ¥7,700"><figcaption>T-SHIRT SET [A ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d5f92068.jpg" alt="T-SHIRT SET [B ver.] ¥7,700"><figcaption>T-SHIRT SET [B ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d980dd59.jpg" alt="ACRYLIC KEY RING ¥2,700"><figcaption>ACRYLIC KEY RING ¥2,700</figcaption></figure></div>
-<p class="small">Please check the official store for prices and availability.</p>
+<section><details class="fold"><summary><h2>🛍️ MD / トレカ</h2></summary>
+<h3>💿 CD封入トレカ（公式プレビュー）</h3>
+<p class="small">各CDの封入内容が分かる公式パックショットです。公式プレビューではトレカの絵柄が裏面のみ、またはぼかして表示されているため、トレカ絵柄そのものの公式画像は確認できませんでした。Waste No TimeのPhoto Book／Xoul Ver.とHIGH BEAMの両形態も同様に、トレカ絵柄の画像は未確認です。</p>
+<figure><img class="chant-img" data-packshot="waste-no-time-adventure" alt="Waste No Time (Adventure Ver.) 公式パックショット" loading="lazy"><figcaption>Waste No Time (Adventure Ver.) — ランダムトレカ全3種から1枚（タップで拡大）・出典：<a href="https://tower.jp/article/feature_item/2025/07/31/1001" target="_blank" rel="noopener">TOWER RECORDS</a></figcaption></figure>
+<figure><img class="chant-img" data-packshot="glow-glow-ver" alt="Glow (Glow Ver.) 公式パックショット" loading="lazy"><figcaption>Glow (Glow Ver.) — ランダムトレカ全3種から1枚＋ランダムポラロイド全5種から1枚（タップで拡大）・出典：<a href="https://tower.jp/article/feature_item/2026/04/15/1001" target="_blank" rel="noopener">TOWER RECORDS</a></figcaption></figure>
+<figure><img class="chant-img" data-packshot="glow-adventure-part2-japan" alt="Glow (Adventure Part 2 Ver. 日本限定) 公式パックショット" loading="lazy"><figcaption>Glow (Adventure Part 2 Ver. 日本限定) — ランダムトレカ全3種から1枚（タップで拡大）・出典：<a href="https://tower.jp/article/feature_item/2026/04/15/1001" target="_blank" rel="noopener">TOWER RECORDS</a></figcaption></figure>
+<figure><img class="chant-img" data-packshot="glow-xnghan-ver" alt="Glow (XngHan Ver. SMART ALBUM) 公式パックショット" loading="lazy"><figcaption>Glow (XngHan Ver. SMART ALBUM) — ランダムトレカ全3種から1枚（タップで拡大）・出典：<a href="https://tower.jp/article/feature_item/2026/04/15/1001" target="_blank" rel="noopener">TOWER RECORDS</a>／<a href="https://shop.weverse.io/en/shop/USD/artists/247/sales/56770" target="_blank" rel="noopener">Weverse Shop</a></figcaption></figure>
+<h3>OXOL-ING MD（2026年10月）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/10/6ad578dccc61b.jpg" alt="10CM DOLL KEYRING ¥3,300"><figcaption>10CM DOLL KEYRING ¥3,300</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/10/6ad577c7787d5.jpg" alt="PHOTO CARD HOLDER SET ¥3,800"><figcaption>PHOTO CARD HOLDER SET ¥3,800</figcaption></figure></div>
+<h3>IGNITEショーケースグッズ（2026年10月・豊洲PIT）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab606318e96.jpg" alt="バングルライト ¥2,500"><figcaption>バングルライト ¥2,500</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab6082cd945.jpg" alt="T-shirt (FREE) ¥4,500"><figcaption>T-shirt (FREE) ¥4,500</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60a697903.jpg" alt="BIGうちわ ¥900"><figcaption>BIGうちわ ¥900</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60bd1e2d0.jpg" alt="缶バッジセット ¥1,200"><figcaption>缶バッジセット ¥1,200</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60da1ae55.jpg" alt="バンダナ（ホルダー付き） ¥2,100"><figcaption>バンダナ（ホルダー付き） ¥2,100</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab60f9520c2.jpg" alt="トートバッグ ¥3,000"><figcaption>トートバッグ ¥3,000</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab6113e4763.jpg" alt="ランダム自筆イラストマスコットキーホルダー ¥2,500"><figcaption>ランダム自筆イラストマスコットキーホルダー ¥2,500</figcaption></figure></div>
+<figure><img class="wide" loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/09/6aab612c395ae.jpg" alt="ランダムフォトカード（全10種）"><figcaption>ランダムフォトカード（全10種）¥300</figcaption></figure>
+<h3>Let's GlowファンミーティングMD（2026年4月・ソウル）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b4e2a5b2.jpg" alt="T-SHIRT SET ¥7,800"><figcaption>T-SHIRT SET ¥7,800</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b6e9d9d3.jpg" alt="STRESS BALL ¥3,100"><figcaption>STRESS BALL ¥3,100</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b80376b0.jpg" alt="BRACELET ¥2,400"><figcaption>BRACELET ¥2,400</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2026/04/69e82b93ef716.jpg" alt="TINCASE SET ¥3,300"><figcaption>TINCASE SET ¥3,300</figcaption></figure></div>
+<h3>2025年JAPAN SHOWCASEグッズ 全8点</h3>
+<figure><img class="wide" loading="lazy" src="https://fcdn2.smtown-official.jp/files/images/2003_bbe9a5557e9adc2b4bb0377c495b9767.jpg" alt="2025 JAPAN SHOWCASEグッズ一覧"><figcaption>グッズ一覧（出典：<a href="https://smtown-official.jp/event/detail.php?nid=9pGNSyUCH2w=" target="_blank" rel="noopener">SMTOWN OFFICIAL JAPAN</a>）</figcaption></figure>
+<p class="small">T-shirt、アクリルキーホルダー、ナップサック、メッシュキャップ、バンダナ、ステッカー、缶バッジセット、ランダムフォトカード（全10種）。会場限定特典：6,000円以上購入でランダムフォトカード（全3種）1枚。</p>
+<h3>🎉 1周年グッズ（XngHan 1st ANNIVERSARY MD・2026年7〜8月）</h3>
+<figure><img class="chant-img" data-md="anniversary-1st" alt="XngHan 1st ANNIVERSARY MD全4点の一覧画像" loading="lazy"><figcaption>1周年グッズ全4点（タップで拡大）</figcaption></figure>
+<p class="small">デビュー1周年記念MD全4点：REEL HOLDER SET ₩25,000／PIN BUTTON SET ₩9,000／ACRYLIC STAND CALENDAR SET ₩28,000／MAGNETIC SMART TOK ₩18,000。オフライン販売2026年7月31日〜、オンライン販売2026年8月7日10:00〜（SMTOWN &amp;STORE）。出典：<a href="https://x.com/xnghan_official/status/2082994798886371805" target="_blank" rel="noopener">公式X投稿</a>／<a href="https://www.instagram.com/p/DbuDwGejDlO/" target="_blank" rel="noopener">SMTOWN &amp;STORE Instagram</a></p>
+<h3>🎂 2026年誕生日MD（ARTIST BIRTHDAY MD）</h3>
+<figure><img class="chant-img" data-birthday-md="birthday-2026-key" alt="2026年誕生日MDキービジュアル Happy Birthday 2026 XngHan" loading="lazy"><figcaption>2026年誕生日MD キービジュアル（タップで拡大）</figcaption></figure>
+<p class="small"><b>ARTIST BIRTHDAY ACRYLIC CAKE BOX</b> ₩32,000（フォトカード付き）／<b>ARTIST BIRTHDAY CROCHET MINI CAKE KEYRING</b> ₩18,000（フォトカード付き）。商品単体の公式画像は確認できなかったため、キービジュアルのみ掲載しています。</p>
+<p class="small">販売：Berriz X SMTOWN &amp;STORE 2026年10月2日10:00〜10月4日23:59（KST）、KWANGYA@SEOUL 2026年10月2日開店時〜。出典：<a href="https://x.com/smtown_andstore/status/2105825098653651018" target="_blank" rel="noopener">SMTOWN &amp;STORE公式X投稿</a>／<a href="https://www.instagram.com/p/Dd-QPvKnwpi/" target="_blank" rel="noopener">SMTOWN &amp;STORE公式Instagram</a></p>
+<h3>🎂 2025年誕生日MD（THE “HBD PARTY HOUSE” FOR XngHan）</h3>
+<figure><img class="chant-img" data-birthday-md="birthday-2025-key" alt="2025年誕生日MD HBD PARTY HOUSEキービジュアル" loading="lazy"><figcaption>HBD PARTY HOUSE キービジュアル（タップで拡大）</figcaption></figure>
+<figure><img class="chant-img" data-birthday-md="birthday-2025-pouch" alt="BIRTHDAY POUCH PACK公式画像" loading="lazy"><figcaption>BIRTHDAY POUCH PACK ₩38,000（タップで拡大）</figcaption></figure>
+<p class="small"><b>BIRTHDAY POUCH PACK</b> ₩38,000。セット内容：POUCH 1ea＋POP-UP CARD 1ea＋DRAWING STICKER 1ea＋ACRYLIC KEYRING 1ea＋PHOTO CARD 1ea。</p>
+<figure><img class="chant-img" data-birthday-md="birthday-2025-card" alt="BIRTHDAY PARTY CARD公式画像" loading="lazy"><figcaption>BIRTHDAY PARTY CARD ₩9,000（タップで拡大）</figcaption></figure>
+<p class="small"><b>BIRTHDAY PARTY CARD</b> ₩9,000。セット内容：PAPER PHOTO SLEEVE 1ea＋INVITATION CARD 1ea＋PHOTO CARD 1ea。</p>
+<p class="small">スンハンの誕生日（10月2日）に合わせた2025年誕生日MD。出典：<a href="https://x.com/smtown_andstore/status/1973311935300227300" target="_blank" rel="noopener">SMTOWN &amp;STORE公式X投稿</a></p>
+<h3>Waste No Time MD（2025年8月）</h3><div class="grid"><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7c871f618.jpg" alt="4X6 PHOTO SET ¥1,700"><figcaption>4X6 PHOTO SET ¥1,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7cc347897.jpg" alt="POSTER SET ¥1,800"><figcaption>POSTER SET ¥1,800</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d06d547d.jpg" alt="RANDOM TRADING CARD ¥1,000"><figcaption>RANDOM TRADING CARD ¥1,000</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d4657559.jpg" alt="T-SHIRT SET [A ver.] ¥7,700"><figcaption>T-SHIRT SET [A ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d5f92068.jpg" alt="T-SHIRT SET [B ver.] ¥7,700"><figcaption>T-SHIRT SET [B ver.] ¥7,700</figcaption></figure><figure><img loading="lazy" src="https://d2wdctd2w9qvot.cloudfront.net/upload/800x800/2025/08/68ae7d980dd59.jpg" alt="ACRYLIC KEY RING ¥2,700"><figcaption>ACRYLIC KEY RING ¥2,700</figcaption></figure></div>
+<p class="small">価格・在庫は公式ストアでご確認ください。</p>
 </details>
 </section>
-<section><details class="fold"><summary><h2>📣 Fanchant</h2></summary>
-<p class="legend">Color guide: <span class="call">pink = name call</span> / <span class="echo">blue = echo (repeat the line ending)</span> / <span class="sing">green = sing-along parts</span>. Please see each official link for the full lyrics.</p>
+<section><details class="fold"><summary><h2>📣 応援法・掛け声</h2></summary>
+<p class="legend">色の見方：<span class="call">ピンク＝名前コール</span>／<span class="echo">青＝エコー（語尾を繰り返す）</span>／<span class="sing">緑＝一緒に歌うパート</span>。歌詞全文は各公式リンク先で確認してください。</p>
 <div class="chant">
-<h3>HIGH BEAM (official fanchant)</h3>
-<p class="cue">Sing along with the repeated <span class="sing">“High beam”</span> in the chorus. Between lines, cheer with the name call <span class="call">“Seunghan!”</span>.</p>
-<p><a href="https://www.youtube.com/watch?v=WtvNTt6zkGI" target="_blank" rel="noopener">▶️ Official fanchant video (YouTube)</a> to practice the timing.</p>
+<h3>HIGH BEAM（公式応援法）</h3>
+<p class="cue">サビの <span class="sing">「High beam」</span> の繰り返しは一緒に歌います。曲の合間には <span class="call">「スンハン！」</span> の名前コールで応援します。</p>
+<p><a href="https://www.youtube.com/watch?v=WtvNTt6zkGI" target="_blank" rel="noopener">▶️ 公式応援法動画（YouTube）</a>でタイミングを練習できます。</p>
 </div>
 <div class="chant">
-<h3>Heavenly Blue (official fanchant)</h3>
-<figure><img class="chant-img" data-fanchant="heavenly-blue" alt="Heavenly Blue official fanchant image" loading="lazy"><figcaption>Heavenly Blue official fanchant (tap to enlarge)</figcaption></figure>
-<p class="cue">In the chorus, right after singing <span class="sing">“Blue”</span> and <span class="sing">“New,”</span> call out <span class="call">“Hong Seunghan! (홍승한)”</span> (same in every chorus).</p>
-<p class="cue">At the start of verse 2, echo the line endings: repeat <span class="echo">“느낌 (neukkim)”</span> / <span class="echo">“울림 (ullim)”</span> / <span class="echo">“흐림 (heurim)”</span>.</p>
-<p class="cue">Sing along with <span class="sing">“Heavenly feeling so blue”</span> at the end of the chorus.</p>
-<p><a href="https://weverse.io/xnghanandxoul/notice/29079?hl=ko" target="_blank" rel="noopener">Weverse official fanchant notice</a> (shout the bold parts)</p>
+<h3>Heavenly Blue（公式応援法）</h3>
+<figure><img class="chant-img" data-fanchant="heavenly-blue" alt="Heavenly Blue公式応援法画像" loading="lazy"><figcaption>Heavenly Blue 公式応援法（タップで拡大）</figcaption></figure>
+<p class="cue">サビで <span class="sing">「Blue」</span>・<span class="sing">「New」</span> と歌った直後に <span class="call">「ホン・スンハン！（홍승한）」</span> とコールします（各サビ共通）。</p>
+<p class="cue">2番冒頭は語尾のエコー：<span class="echo">「느낌（ヌッキム）」</span>／<span class="echo">「울림（ウリム）」</span>／<span class="echo">「흐림（フリム）」</span> を繰り返します。</p>
+<p class="cue">サビ終わりの <span class="sing">「Heavenly feeling so blue」</span> は一緒に歌います。</p>
+<p><a href="https://weverse.io/xnghanandxoul/notice/29079?hl=ko" target="_blank" rel="noopener">Weverse公式応援法のお知らせ</a>（太字の部分を叫ぶ形式）</p>
 </div>
 <div class="chant">
-<h3>Waste No Time (official fanchant)</h3>
-<figure><img class="chant-img" data-fanchant="waste-no-time" alt="Waste No Time official fanchant image" loading="lazy"><figcaption>Waste No Time official fanchant (tap to enlarge)</figcaption></figure>
-<p class="cue">Based on the official fanchant image. Sing along with parts such as <span class="sing">“Go, let’s get it”</span> from the intro to the pre-chorus, <span class="sing">“I don’t wanna waste no time”</span> in the chorus, and <span class="sing">“Sun is up risin’”</span> in the post-chorus, calling <span class="call">“Hong Seunghan!”</span> in between.</p>
-<p><a href="http://www.youtube.com/playlist?list=PLUeyjT5ZBACDom2nO2_dPWc9sfREnq1GB" target="_blank" rel="noopener">Fan-made fanchant practice playlist (YouTube)</a> (No. 47 is Waste No Time, No. 48 is Heavenly Blue)</p>
+<h3>Waste No Time（公式応援法）</h3>
+<figure><img class="chant-img" data-fanchant="waste-no-time" alt="Waste No Time公式応援法画像" loading="lazy"><figcaption>Waste No Time 公式応援法（タップで拡大）</figcaption></figure>
+<p class="cue">公式応援法画像に準拠しています。イントロ〜サビ前の <span class="sing">「Go, let's get it」</span>、サビの <span class="sing">「I don't wanna waste no time」</span>、ポストサビの <span class="sing">「Sun is up risin'」</span> などを一緒に歌い、合間に <span class="call">「ホン・スンハン！」</span> とコールします。</p>
+<p><a href="http://www.youtube.com/playlist?list=PLUeyjT5ZBACDom2nO2_dPWc9sfREnq1GB" target="_blank" rel="noopener">ファン制作の掛け声練習プレイリスト（YouTube）</a>（47番目がWaste No Time、48番目がHeavenly Blue）</p>
 </div>
 <div class="chant">
-<h3>Glow (official fanchant)</h3>
-<figure><img class="chant-img" data-fanchant="glow" alt="Glow official fanchant image" loading="lazy"><figcaption>Glow official fanchant (tap to enlarge)</figcaption></figure>
-<p class="cue">It starts with the name call <span class="call">“1, 2, 3 — Seunghan &amp; Xoul, Geul / Lo / Woo (글/로/우)”</span>. Sing along with parts such as <span class="sing">“Look at you got your glow back”</span> in the chorus, calling <span class="call">“Hong Seunghan!”</span> / <span class="call">“Seunghan &amp; Xoul!”</span> in between.</p>
+<h3>Glow（公式応援法）</h3>
+<figure><img class="chant-img" data-fanchant="glow" alt="Glow公式応援法画像" loading="lazy"><figcaption>Glow 公式応援法（タップで拡大）</figcaption></figure>
+<p class="cue">冒頭は <span class="call">「1・2・3 スンハン＆ソウル グル／ロ／ウ（글/로/우）」</span> の名前コールから始まります。サビの <span class="sing">「Look at you got your glow back」</span> などは一緒に歌い、合間に <span class="call">「ホン・スンハン！」</span>／<span class="call">「スンハン＆ソウル！」</span> とコールします。</p>
 </div>
 </details>
 </section>
-<section><details class="fold"><summary><h2>🐦 Official X Archive</h2></summary>
-<p>Posts from the official X <a href="https://x.com/xnghan_official" target="_blank" rel="noopener">@xnghan_official</a> and Japan official X <a href="https://x.com/xnghan_jp" target="_blank" rel="noopener">@xnghan_jp</a> are linked here. Because of how X works, not every past post can be listed on this page, so use the embedded timelines below to scroll from the latest posts back through older ones. Posts tied to an event are also attached to that event’s source link. Only a limited number of past posts could be individually confirmed via public search — 7 for @xnghan_official (of about 390 total posts) and 17 for @xnghan_jp (Jul 31, 2025 – Nov 2, 2026) — so the full archive is browsed through the embedded timelines. New posts are checked daily at 08:00 and 20:00, and anything related to the schedule is added to the calendar.</p>
-<p>📌 Featured post: <a href="https://x.com/xnghan_official/status/2133185674866196728" target="_blank" rel="noopener">Official X post (shared on Dec 17, 2026)</a></p>
-<h3>@xnghan_official (official)</h3>
+<section><details class="fold"><summary><h2>🐦 公式Xアーカイブ</h2></summary>
+<p>公式X <a href="https://x.com/xnghan_official" target="_blank" rel="noopener">@xnghan_official</a> と日本公式X <a href="https://x.com/xnghan_jp" target="_blank" rel="noopener">@xnghan_jp</a> の投稿を紐づけています。Xの仕様上、過去投稿の全件をこのページに一覧化することはできないため、下の埋め込みタイムラインで最新〜過去の投稿をそのまま遡れます。予定と対応する投稿は各予定の出典リンクにも付けています。なお公開検索で個別に確認できた過去投稿は公式@xnghan_officialで7件（総投稿数約390件）、日本公式@xnghan_jpで17件（2025-07-31〜2026-11-02）にとどまるため、全件は埋め込みタイムラインから遡る形にしています。新しい投稿は毎日8時・20時のチェックで確認し、予定に関わるものはカレンダーにも追加します。</p>
+<p>📌 注目投稿：<a href="https://x.com/xnghan_official/status/2133185674866196728" target="_blank" rel="noopener">公式Xの投稿（2026-12-17に共有されたもの）</a></p>
+<h3>@xnghan_official（公式）</h3>
 <a class="twitter-timeline" data-height="600" data-chrome="noheader nofooter" href="https://twitter.com/xnghan_official?ref_src=twsrc%5Etfw">Posts by xnghan_official</a>
-<h3>@xnghan_jp (Japan official)</h3>
+<h3>@xnghan_jp（日本公式）</h3>
 <a class="twitter-timeline" data-height="600" data-chrome="noheader nofooter" href="https://twitter.com/xnghan_jp?ref_src=twsrc%5Etfw">Posts by xnghan_jp</a>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </details>
 </section>
-<section><details class="fold"><summary><h2>🔗 Official Links</h2></summary>
+<section><details class="fold"><summary><h2>🔗 公式SNS</h2></summary>
 <ul>
-<li><a href="https://www.xnghan-official.jp/">Japan official site</a> / <a href="https://weverse.io/xnghanandxoul">Weverse</a></li>
-<li>X <a href="https://x.com/xnghan_official">@xnghan_official</a> / Japan official X <a href="https://x.com/xnghan_jp">@xnghan_jp</a></li>
+<li><a href="https://www.xnghan-official.jp/">日本公式サイト</a> / <a href="https://weverse.io/xnghanandxoul">Weverse</a></li>
+<li>X <a href="https://x.com/xnghan_official">@xnghan_official</a> / 日本公式X <a href="https://x.com/xnghan_jp">@xnghan_jp</a></li>
 <li>Instagram <a href="https://www.instagram.com/xnghan.xoul/">@xnghan.xoul</a></li>
 <li>YouTube <a href="https://www.youtube.com/@XngHan">@XngHan</a></li>
 </ul>
@@ -268,8 +268,8 @@ html[data-theme="ignite"] details.fold[open]>summary::after{background:#073b63;c
 </section>
 </main>
 <footer>
-<p>This page is <b>unofficial and fan-made</b>. Please check each event’s source link, the official site and Weverse for official information.</p>
-<p>Updated daily at 08:00 and 20:00 (JST).</p>
+<p>このページは<b>非公式のファンメイド</b>です。公式情報は各予定の出典リンクと公式サイト・Weverseでご確認ください。</p>
+<p>毎日8時と20時に更新します。</p>
 </footer>
 
 <script>
@@ -279,17 +279,13 @@ document.getElementById('t-ignite').classList.toggle('on',t==='ignite');}
 setTheme((function(){try{return localStorage.getItem('xnghan-theme')}catch(e){return null}})()||'clover');
 const debut=new Date('2025-07-31T00:00:00+09:00');
 const days=Math.floor((Date.now()-debut)/86400000)+1;
-document.getElementById('dday').textContent='Day '+days+' since debut 🍀';
-const CATS={schedule:'Shows & Events',content:'Broadcasts & Streams',music:'Releases',deadline:'Deadlines',md:'MD & Magazines',birthday:'Birthdays & Anniversaries',xpost:'Official X'};
-const MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const MONTHS_FULL=['January','February','March','April','May','June','July','August','September','October','November','December'];
-const DOWS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-function fmtDate(ds){const p=ds.split('-');const dow=DOWS[new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()];return MONTHS[+p[1]-1]+' '+(+p[2])+', '+p[0]+' ('+dow+')';}
+document.getElementById('dday').textContent='デビューから'+days+'日目 🍀';
+const CATS={schedule:'公演・イベント',content:'放送・配信',music:'リリース',deadline:'締切',md:'MD・雑誌',birthday:'誕生日・記念日',xpost:'公式X'};
 let EVENTS=[],cat='all';
 const todayStr=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Tokyo'});
 let viewY=+todayStr.slice(0,4),viewM=+todayStr.slice(5,7)-1,selDate=todayStr;
 const filters=document.getElementById('filters');
-[['all','All'],...Object.entries(CATS)].forEach(([k,v])=>{
+[['all','すべて'],...Object.entries(CATS)].forEach(([k,v])=>{
  const b=document.createElement('button');b.textContent=v;if(k==='all')b.classList.add('on');
  b.onclick=()=>{cat=k;[...filters.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render();};
  filters.appendChild(b);});
@@ -306,21 +302,21 @@ function gcalUrl(e){const d=e.date.replace(/-/g,'');const end=new Date(e.date+'T
  +'&dates='+d+'/'+d2+'&details='+encodeURIComponent((e.timeText?e.timeText+' ':'')+(e.detail||'')+(e.sourceUrl?' '+e.sourceUrl:''))
  +(e.venue?'&location='+encodeURIComponent(e.venue):'');}
 function ics(e){const d=e.date.replace(/-/g,'');
- const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//xnghan-fan-calendar//EN','BEGIN:VEVENT',
+ const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//xnghan-fan-calendar//JA','BEGIN:VEVENT',
  'UID:'+e.slug+'@xnghan2025.github.io','DTSTART;VALUE=DATE:'+d,
  'SUMMARY:XngHan&Xoul '+e.title,
  'DESCRIPTION:'+((e.timeText?e.timeText+' ':'')+(e.detail||'')+(e.sourceUrl?' '+e.sourceUrl:'')).replace(/\n/g,' '),
  e.venue?'LOCATION:'+e.venue:'','END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));
  a.download=e.slug+'.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
-function xUrl(e){return 'https://twitter.com/intent/tweet?text='+encodeURIComponent(fmtDate(e.date)+' '+e.title+' #XngHan #XngHanAndXoul')
+function xUrl(e){return 'https://twitter.com/intent/tweet?text='+encodeURIComponent(e.date+' '+e.title+' #XngHan #XngHanAndXoul')
  +'&url='+encodeURIComponent('https://xnghan2025.github.io/');}
-function card(e){return '<div class="event"><div class="d">'+esc(fmtDate(e.date))+(e.timeText?' '+esc(e.timeText):'')+' · '+esc(CATS[e.category]||e.category)+'</div><b>'+esc(e.title)+'</b>'
+function card(e){return '<div class="event"><div class="d">'+esc(e.date)+(e.timeText?' '+esc(e.timeText):'')+' ・ '+esc(CATS[e.category]||e.category)+'</div><b>'+esc(e.title)+'</b>'
  +(e.venue?'<div>'+esc(e.venue)+'</div>':'')+(e.detail?'<div>'+esc(e.detail)+'</div>':'')
- +(e.sourceUrl?'<div><a href="'+esc(e.sourceUrl)+'" target="_blank" rel="noopener">Source: '+esc(e.sourceLabel||'Link')+'</a></div>':'')
- +'<div class="actions"><a href="'+gcalUrl(e)+'" target="_blank" rel="noopener">Add to Google Calendar</a>'
- +'<button onclick="icsBySlug(\''+esc(e.slug)+'\')">Save ICS</button>'
- +'<a href="'+xUrl(e)+'" target="_blank" rel="noopener">Share on X</a></div></div>';}
+ +(e.sourceUrl?'<div><a href="'+esc(e.sourceUrl)+'" target="_blank" rel="noopener">出典：'+esc(e.sourceLabel||'リンク')+'</a></div>':'')
+ +'<div class="actions"><a href="'+gcalUrl(e)+'" target="_blank" rel="noopener">Googleカレンダーに追加</a>'
+ +'<button onclick="icsBySlug(\''+esc(e.slug)+'\')">ICS保存</button>'
+ +'<a href="'+xUrl(e)+'" target="_blank" rel="noopener">Xで共有</a></div></div>';}
 function icsBySlug(slug){const e=EVENTS.find(x=>x.slug===slug);if(e)ics(e);}
 function diffDays(dateStr){return Math.round((new Date(dateStr+'T00:00:00+09:00')-new Date(todayStr+'T00:00:00+09:00'))/86400000);}
 function nextAnnual(m,d){let y=+todayStr.slice(0,4);let s=y+'-'+pad(m)+'-'+pad(d);if(s<todayStr)s=(y+1)+'-'+pad(m)+'-'+pad(d);return s;}
@@ -329,23 +325,23 @@ function renderDdays(){
  const next=up.find(e=>e.category!=='deadline');
  const dl=up.find(e=>e.category==='deadline');
  const items=[
-  ['Next event',next?next.date:null,next?next.title:''],
-  ['Next deadline',dl?dl.date:null,dl?dl.title:''],
-  ['XngHan’s birthday',nextAnnual(10,2),'Oct 2'],
-  ['Debut anniversary',nextAnnual(7,31),'Jul 31']];
+  ['次の予定',next?next.date:null,next?next.title:''],
+  ['次の締切',dl?dl.date:null,dl?dl.title:''],
+  ['スンハンの誕生日',nextAnnual(10,2),'10月2日'],
+  ['デビュー記念日',nextAnnual(7,31),'7月31日']];
  document.getElementById('ddays').innerHTML=items.map(([label,date,title])=>{
-  if(!date)return '<div class="dday"><div class="t">'+label+'</div><div class="n">-</div><div class="small">No events</div></div>';
+  if(!date)return '<div class="dday"><div class="t">'+label+'</div><div class="n">-</div><div class="small">予定なし</div></div>';
   const n=diffDays(date);
-  return '<div class="dday"><div class="t">'+label+'</div><div class="n">'+(n===0?'Today!':'D-'+n)+'</div><div class="small">'+fmtDate(date)+'</div><div class="small">'+esc(title)+'</div></div>';
+  return '<div class="dday"><div class="t">'+label+'</div><div class="n">'+(n===0?'今日！':'D-'+n)+'</div><div class="small">'+date+'</div><div class="small">'+esc(title)+'</div></div>';
  }).join('');
 }
 function renderCal(){
  const list=filtered();
  const byDate={};list.forEach(e=>{(byDate[e.date]=byDate[e.date]||[]).push(e)});
- document.getElementById('calTitle').textContent=MONTHS_FULL[viewM]+' '+viewY;
+ document.getElementById('calTitle').textContent=viewY+'年'+(viewM+1)+'月';
  const first=new Date(viewY,viewM,1),startDow=first.getDay();
  const dim=new Date(viewY,viewM+1,0).getDate(),prevDim=new Date(viewY,viewM,0).getDate();
- let html=DOWS.map(d=>'<div class="dow">'+d+'</div>').join('');
+ let html=['日','月','火','水','木','金','土'].map(d=>'<div class="dow">'+d+'</div>').join('');
  for(let i=0;i<42;i++){
   let dnum,mm=viewM,yy=viewY,out=false;
   if(i<startDow){dnum=prevDim-startDow+1+i;mm--;out=true;}
@@ -357,7 +353,7 @@ function renderCal(){
   html+='<div class="day'+(out?' out':'')+(ds===todayStr?' today':'')+(ds===selDate?' sel':'')+'" onclick="selectDay(\''+ds+'\')">'
    +'<span class="num">'+dnum+'</span>'
    +evs.slice(0,2).map(e=>'<span class="dot">'+esc(e.title)+'</span>').join('')
-   +(evs.length>2?'<span class="dot">+'+(evs.length-2)+' more</span>':'')+'</div>';
+   +(evs.length>2?'<span class="dot">+'+(evs.length-2)+'件</span>':'')+'</div>';
   if(i>=startDow+dim&& (i+1)%7===0) break;
  }
  document.getElementById('cal').innerHTML=html;
@@ -366,13 +362,14 @@ function renderCal(){
 function selectDay(ds){selDate=ds;const p=ds.split('-');viewY=+p[0];viewM=+p[1]-1;renderCal();document.getElementById('dayDetail').scrollIntoView({behavior:'smooth',block:'nearest'});}
 function renderDay(){
  const evs=EVENTS.filter(e=>e.date===selDate);
- const label=fmtDate(selDate)+(selDate===todayStr?' · Today':'');
- document.getElementById('dayDetail').innerHTML='<h3>📌 Schedule for '+label+(evs.length?' ('+evs.length+(evs.length===1?' event':' events')+')':'')+'</h3>'
-  +(evs.length?evs.map(card).join(''):'<p class="small">No events on this day</p>');
+ const p=selDate.split('-');const dow='日月火水木金土'[new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()];
+ const label=+p[0]+'年'+(+p[1])+'月'+(+p[2])+'日（'+dow+'）'+(selDate===todayStr?' ・今日':'');
+ document.getElementById('dayDetail').innerHTML='<h3>📌 '+label+' のスケジュール'+(evs.length?'（'+evs.length+'件）':'')+'</h3>'
+  +(evs.length?evs.map(card).join(''):'<p class="small">この日の予定はありません</p>');
 }
 function render(){
  const list=filtered();
- document.getElementById('upcoming').innerHTML=list.filter(e=>e.date>=todayStr).map(card).join('')||'<p>No upcoming events</p>';
+ document.getElementById('upcoming').innerHTML=list.filter(e=>e.date>=todayStr).map(card).join('')||'<p>予定はありません</p>';
  document.getElementById('past').innerHTML=list.filter(e=>e.date<todayStr).reverse().map(card).join('');
  renderCal();
 }
@@ -381,9 +378,9 @@ Promise.all([
  fetch('x-posts.json').then(r=>r.ok?r.json():{posts:[]}).catch(()=>({posts:[]}))
 ]).then(([d,x])=>{
  EVENTS=d.events.concat(x.posts||[]).sort((a,b)=>a.date.localeCompare(b.date));
- document.getElementById('updated').textContent='Last updated: '+fmtDate(d.updatedAt.slice(0,10))+(d.updatedAt.length>16?' '+d.updatedAt.slice(11,16)+' JST':'');
+ document.getElementById('updated').textContent='最終更新：'+d.updatedAt;
  renderDdays();render();
-}).catch(()=>{document.getElementById('upcoming').textContent='Failed to load event data.';});
+}).catch(()=>{document.getElementById('upcoming').textContent='予定データの読み込みに失敗しました。';});
 </script>
 <script>
 (function(){
