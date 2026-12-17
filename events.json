@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:32:00+09:00",
+ "updatedAt": "2026-12-17T20:20:00+09:00",
  "events": [
   {
    "slug": "2025-06-09-solo-debut-announced",
@@ -21,7 +21,13 @@
    "detail": "1stシングル。収録曲：Waste No Time / Heavenly Blue。XoulはKyo HongとYul。",
    "venue": "",
    "sourceLabel": "活動まとめ",
-   "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465"
+   "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465",
+   "xPostUrls": [
+    "https://x.com/xnghan_official/status/1942599598322901125",
+    "https://x.com/xnghan_official/status/1948035389694111823",
+    "https://x.com/xnghan_official/status/1948035518601806005",
+    "https://x.com/xnghan_official/status/1948035523903389838"
+   ]
   },
   {
    "slug": "2025-07-31-debut-showcase",
@@ -98,7 +104,10 @@
    "detail": "初の日本ショーケース。スピッツ「ロビンソン」、Mrs. GREEN APPLE「ライラック」のカバーも披露。",
    "venue": "Zepp Namba（大阪）",
    "sourceLabel": "MK",
-   "sourceUrl": "https://www.mk.co.kr/en/musics/11439691"
+   "sourceUrl": "https://www.mk.co.kr/en/musics/11439691",
+   "xPostUrls": [
+    "https://x.com/xnghan_jp/status/1950844110279242129"
+   ]
   },
   {
    "slug": "2025-10-11-japan-showcase-tokyo",
@@ -340,7 +349,10 @@
    "detail": "Dancing Anyway / Glow / Light The Fire / Wishlist / Lovin' On Me。XoulはDakyeomとTaehyun。",
    "venue": "",
    "sourceLabel": "活動まとめ",
-   "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465"
+   "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465",
+   "xPostUrls": [
+    "https://x.com/xnghan_official/status/2043343407729582137"
+   ]
   },
   {
    "slug": "2026-04-27-awa-listening",
@@ -417,7 +429,10 @@
    "detail": "日本限定盤を含むフィジカル商品が日本で発売。",
    "venue": "",
    "sourceLabel": "Wikipedia",
-   "sourceUrl": "https://ja.wikipedia.org/wiki/Glow_(XngHan%26Xoul%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)"
+   "sourceUrl": "https://ja.wikipedia.org/wiki/Glow_(XngHan%26Xoul%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
+   "xPostUrls": [
+    "https://x.com/xnghan_jp/status/2056978351324053967"
+   ]
   },
   {
    "slug": "2026-05-24-weverse-live",
@@ -563,6 +578,20 @@
    "sourceUrl": "https://weverse.io/xnghanandxoul/live/4-238836621"
   },
   {
+   "slug": "2026-08-21-chocho-onpa",
+   "date": "2026-08-21",
+   "timeText": "27:15〜",
+   "category": "content",
+   "title": "テレビ東京『超超音波』出演",
+   "detail": "「Glow」を披露。日本公式Xで出演が告知された。",
+   "venue": "テレビ東京",
+   "sourceLabel": "日本公式X",
+   "sourceUrl": "https://x.com/XngHan_jp/status/2089204320504107373",
+   "xPostUrls": [
+    "https://x.com/xnghan_jp/status/2089204320504107373"
+   ]
+  },
+  {
    "slug": "2026-09-09-who-knew",
    "date": "2026-09-09",
    "timeText": "",
@@ -604,7 +633,10 @@
    "detail": "日本デビュー記念ショーケース。",
    "venue": "豊洲PIT（東京）",
    "sourceLabel": "日本公式",
-   "sourceUrl": "https://www.xnghan-official.jp/live/"
+   "sourceUrl": "https://www.xnghan-official.jp/live/",
+   "xPostUrls": [
+    "https://x.com/xnghan_official/status/2133185674866196728"
+   ]
   },
   {
    "slug": "2026-10-12-performance-zero",
@@ -638,6 +670,17 @@
    "venue": "Weverse",
    "sourceLabel": "YouTube（ファン字幕）",
    "sourceUrl": "https://www.youtube.com/watch?v=ffwojVo1asU"
+  },
+  {
+   "slug": "2026-10-23-weverse-live",
+   "date": "2026-10-23",
+   "timeText": "",
+   "category": "content",
+   "title": "Weverse LIVE「✌️」",
+   "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
+   "venue": "Weverse",
+   "sourceLabel": "Weverse公式",
+   "sourceUrl": "https://weverse.io/xnghanandxoul/live/2-181165461"
   },
   {
    "slug": "2026-10-25-release-event-osaka",
@@ -706,6 +749,28 @@
    "sourceUrl": "https://news.radiko.jp/article/station/JORF/140637/block/"
   },
   {
+   "slug": "2026-11-03-weverse-live",
+   "date": "2026-11-03",
+   "timeText": "",
+   "category": "content",
+   "title": "Weverse LIVE「😎😝」",
+   "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
+   "venue": "Weverse",
+   "sourceLabel": "Weverse公式",
+   "sourceUrl": "https://weverse.io/xnghanandxoul/live/0-181334454"
+  },
+  {
+   "slug": "2026-11-07-weverse-live",
+   "date": "2026-11-07",
+   "timeText": "",
+   "category": "content",
+   "title": "Weverse LIVE「😏」",
+   "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
+   "venue": "Weverse",
+   "sourceLabel": "Weverse公式",
+   "sourceUrl": "https://weverse.io/xnghanandxoul/live/3-243510654"
+  },
+  {
    "slug": "2026-11-09-melonii-talkback",
    "date": "2026-11-09",
    "timeText": "24:30〜25:00",
@@ -715,6 +780,17 @@
    "venue": "ラジオ日本",
    "sourceLabel": "radiko news",
    "sourceUrl": "https://news.radiko.jp/article/station/JORF/140637/block/"
+  },
+  {
+   "slug": "2026-11-14-weverse-live",
+   "date": "2026-11-14",
+   "timeText": "",
+   "category": "content",
+   "title": "Weverse LIVE「🎮」",
+   "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
+   "venue": "Weverse",
+   "sourceLabel": "Weverse公式",
+   "sourceUrl": "https://weverse.io/xnghanandxoul/media/0-181536219"
   },
   {
    "slug": "2026-11-22-dream-festival",
@@ -858,6 +934,17 @@
    "venue": "テレビ朝日",
    "sourceLabel": "産経ニュース",
    "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
+  },
+  {
+   "slug": "2026-12-23-oxol-ing-md-shipping",
+   "date": "2026-12-23",
+   "timeText": "",
+   "category": "md",
+   "title": "「XngHan OXOL-ING」公式MD 配送開始",
+   "detail": "10月19日から予約受付中の「XngHan OXOL-ING」公式MDの配送開始日（Weverse Global）。",
+   "venue": "Weverse Shop",
+   "sourceLabel": "Weverse Shop",
+   "sourceUrl": "https://shop.weverse.io/es/shop/MXN/artists/247/notices/14639"
   },
   {
    "slug": "2026-12-24-sbs-gayo",

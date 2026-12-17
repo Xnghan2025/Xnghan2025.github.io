@@ -3,15 +3,112 @@
   "note": "公式X @xnghan_official / @xnghan_jp の投稿アーカイブ。投稿日ごとにカレンダーへ表示されます。Xのログイン壁のため過去投稿の全件取得はできておらず、確認できた投稿から順次追加します。全件はページ内の埋め込みタイムラインから遡れます。",
   "posts": [
     {
+      "slug": "x-1942599598322901125",
+      "date": "2025-07-09",
+      "timeText": "00:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_official",
+      "detail": "「waiting for」— デビューシングル『Waste No Time』（7月31日18時発売）のティーザー公開",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_official",
+      "sourceUrl": "https://x.com/xnghan_official/status/1942599598322901125",
+      "eventSlug": "2025-07-31-waste-no-time-release"
+    },
+    {
+      "slug": "x-1948035389694111823",
+      "date": "2025-07-24",
+      "timeText": "00:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_official",
+      "detail": "「Heavenly Blue」Intro Video＆ティーザー公開（『Waste No Time』予約案内）",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_official",
+      "sourceUrl": "https://x.com/xnghan_official/status/1948035389694111823",
+      "eventSlug": "2025-07-31-waste-no-time-release"
+    },
+    {
+      "slug": "x-1948035518601806005",
+      "date": "2025-07-24",
+      "timeText": "00:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_official",
+      "detail": "「Heavenly feeling so blue」— 『Waste No Time』ティーザーフォト公開",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_official",
+      "sourceUrl": "https://x.com/xnghan_official/status/1948035518601806005",
+      "eventSlug": "2025-07-31-waste-no-time-release"
+    },
+    {
+      "slug": "x-1948035523903389838",
+      "date": "2025-07-24",
+      "timeText": "00:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_official",
+      "detail": "『Waste No Time』ティーザーフォト公開（Heavenly Blue）",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_official",
+      "sourceUrl": "https://x.com/xnghan_official/status/1948035523903389838",
+      "eventSlug": "2025-07-31-waste-no-time-release"
+    },
+    {
+      "slug": "x-1950844110279242129",
+      "date": "2025-07-31",
+      "timeText": "18:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_jp",
+      "detail": "初の日本ショーケース『XngHan&Xoul JAPAN SHOWCASE』開催決定（10月9日大阪・11日東京、8月13日〜先行）",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_jp",
+      "sourceUrl": "https://x.com/xnghan_jp/status/1950844110279242129",
+      "eventSlug": "2025-10-09-japan-showcase-osaka"
+    },
+    {
+      "slug": "x-2043343407729582137",
+      "date": "2026-04-13",
+      "timeText": "00:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_official",
+      "detail": "1stミニアルバム『Glow』（4月27日18時発売）ティーザー公開・予約開始",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_official",
+      "sourceUrl": "https://x.com/xnghan_official/status/2043343407729582137",
+      "eventSlug": "2026-04-27-glow-release"
+    },
+    {
+      "slug": "x-2056978351324053967",
+      "date": "2026-05-20",
+      "timeText": "15:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_jp",
+      "detail": "『Glow』日本発売日。XngHanからのコメント動画と特典会の案内",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_jp",
+      "sourceUrl": "https://x.com/xnghan_jp/status/2056978351324053967",
+      "eventSlug": "2026-05-20-glow-japan-physical"
+    },
+    {
+      "slug": "x-2089204320504107373",
+      "date": "2026-08-17",
+      "timeText": "13:15",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_jp",
+      "detail": "テレビ東京『超超音波』出演決定（8月21日27:15〜、「Glow」披露予告）",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_jp",
+      "sourceUrl": "https://x.com/xnghan_jp/status/2089204320504107373",
+      "eventSlug": "2026-08-21-chocho-onpa"
+    },
+    {
       "slug": "x-2133185674866196728",
       "date": "2026-12-16",
       "timeText": "22:01",
       "category": "xpost",
       "title": "公式X投稿 @xnghan_official",
-      "detail": "公式X（@xnghan_official）の投稿です。内容はリンク先でご確認ください。",
+      "detail": "JAPAN DEBUT SHOWCASE 2026 -IGNITE- 練習ビハインド「Xpisode」公開（YouTube）",
       "venue": "",
       "sourceLabel": "公式X @xnghan_official",
-      "sourceUrl": "https://x.com/xnghan_official/status/2133185674866196728"
+      "sourceUrl": "https://x.com/xnghan_official/status/2133185674866196728",
+      "eventSlug": "2026-10-04-ignite-showcase"
     }
   ]
 }
