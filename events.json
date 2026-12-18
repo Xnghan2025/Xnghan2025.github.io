@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T08:20:00+09:00",
+ "updatedAt": "2026-12-18T20:20:00+09:00",
  "events": [
   {
    "slug": "2025-06-09-solo-debut-announced",
@@ -545,6 +545,20 @@
    "sourceUrl": "https://weverse.io/xnghanandxoul/live/4-237680710"
   },
   {
+   "slug": "2026-07-31-1st-anniversary-md",
+   "date": "2026-07-31",
+   "timeText": "オフライン販売開始",
+   "category": "md",
+   "title": "デビュー1周年記念MD「XngHan 1st ANNIVERSARY」発売",
+   "detail": "全4点（REEL HOLDER SET ₩25,000／PIN BUTTON SET ₩9,000／ACRYLIC STAND CALENDAR SET ₩28,000／MAGNETIC SMART TOK ₩18,000）。オンライン販売は2026年8月7日10:00〜。",
+   "venue": "SMTOWN &STORE",
+   "sourceLabel": "公式X",
+   "sourceUrl": "https://x.com/xnghan_official/status/2082994798886371805",
+   "xPostUrls": [
+    "https://x.com/xnghan_official/status/2082994798886371805"
+   ]
+  },
+  {
    "slug": "2026-08-05-weverse-live",
    "date": "2026-08-05",
    "timeText": "",
@@ -635,6 +649,7 @@
    "sourceLabel": "日本公式",
    "sourceUrl": "https://www.xnghan-official.jp/live/",
    "xPostUrls": [
+    "https://x.com/XngHan_official/status/2106719940984369518",
     "https://x.com/xnghan_official/status/2133185674866196728"
    ]
   },
@@ -925,6 +940,17 @@
    "sourceUrl": "https://kpop-love2.com/daiko"
   },
   {
+   "slug": "2026-12-20-applemusic-videocall-deadline",
+   "date": "2026-12-20",
+   "timeText": "17:59締切",
+   "category": "deadline",
+   "title": "APPLE MUSIC 12月30日ビデオ通話 応募締切",
+   "detail": "12月30日のビデオ通話イベントの応募締切。応募期間は12月18日18:00〜12月20日17:59（入金確認時間基準）。当選発表は12月21日11:00以降。",
+   "venue": "",
+   "sourceLabel": "APPLE MUSIC告知",
+   "sourceUrl": "https://www.applemusic.co.kr/board/board.html?code=applemusic_board2&type=v&num1=996414&num2=00000&lock=N"
+  },
+  {
    "slug": "2026-12-22-dream-festival-tv",
    "date": "2026-12-22",
    "timeText": "深夜0:45〜1:45",
@@ -978,6 +1004,17 @@
    "venue": "ソウル（当選者案内）",
    "sourceLabel": "Weverse公式",
    "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41888"
+  },
+  {
+   "slug": "2026-12-30-applemusic-video-call",
+   "date": "2026-12-30",
+   "timeText": "19:00〜",
+   "category": "schedule",
+   "title": "『Glow』ビデオ通話イベント（APPLE MUSIC）",
+   "detail": "抽選30名。XngHanと1対1のビデオ通話（KakaoTalk FaceTalk）。対象商品は『Glow』Adventure Part 2 Ver.。応募は12月20日17:59締切（入金確認時間基準）、当選発表は12月21日11:00以降。",
+   "venue": "オンライン（APPLE MUSIC）",
+   "sourceLabel": "Weverse公式",
+   "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41951"
   },
   {
    "slug": "2027-02-06-dream-festival-cs",
