@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "note": "公式X @xnghan_official / @xnghan_jp の投稿アーカイブ。投稿日ごとにカレンダーへ表示されます。Xのログイン壁のため過去投稿の全件取得はできておらず、確認できた投稿から順次追加します。全件はページ内の埋め込みタイムラインから遡れます。",
   "posts": [
     {
@@ -121,6 +121,18 @@
       "sourceLabel": "公式X @xnghan_official",
       "sourceUrl": "https://x.com/xnghan_official/status/2133185674866196728",
       "eventSlug": "2026-10-04-ignite-showcase"
+    },
+    {
+      "slug": "x-2133487383517728804",
+      "date": "2026-12-17",
+      "timeText": "18:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_jp",
+      "detail": "「ロマンスの神様」カバー動画公開（#XngHanと過ごすXmas）",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_jp",
+      "sourceUrl": "https://x.com/xnghan_jp/status/2133487383517728804",
+      "eventSlug": ""
     }
   ]
 }
