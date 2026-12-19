@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:20:00+09:00",
+ "updatedAt": "2026-12-19T08:20:00+09:00",
  "events": [
   {
    "slug": "2025-06-09-solo-debut-announced",
@@ -916,6 +916,17 @@
    "venue": "Weverse",
    "sourceLabel": "Weverse公式",
    "sourceUrl": "https://weverse.io/xnghanandxoul/media/2-182125521"
+  },
+  {
+   "slug": "2026-12-15-kstyle-awards-best-solo",
+   "date": "2026-12-15",
+   "timeText": "",
+   "category": "birthday",
+   "title": "「Kstyle AWARDS 2026」BEST SOLO ARTIST部門1位",
+   "detail": "12月15日に結果発表。予選・決勝の合計56,041票を獲得して1位となった。",
+   "venue": "",
+   "sourceLabel": "Kstyle",
+   "sourceUrl": "https://kstyle.com/article.ksn?articleNo=2287582"
   },
   {
    "slug": "2026-12-17-everline-fancall",
