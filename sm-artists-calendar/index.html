@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="build-version" content="20261221-0825">
 <title>SM Artists Calendar</title>
 <meta name="description" content="SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
 <meta property="og:title" content="SM Artists Calendar">
@@ -197,10 +199,29 @@
   <footer id="footer" hidden>
     <p id="footer-note">このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
     <p id="updated"></p>
+      <p style="opacity:.65">ver. 20261221-0825</p>
   </footer>
 </div>
 
 <script>
+const BUILD_VERSION = "20261221-0825";
+(function checkForUpdate() {
+  try {
+    const params = new URLSearchParams(location.search);
+    if (params.get("v") === BUILD_VERSION) return;
+    fetch("index.html?check=" + Date.now(), { cache: "no-store" })
+      .then((r) => r.text())
+      .then((html) => {
+        const m = html.match(/name="build-version" content="([^"]+)"/);
+        if (m && m[1] !== BUILD_VERSION) {
+          params.set("v", m[1]);
+          location.replace(location.pathname + "?" + params.toString());
+        }
+      })
+      .catch(() => {});
+  } catch (e) {}
+})();
+
 "use strict";
 // ===== 多言語対応（日本語・English・한국어・中文・ภาษาไทย・Bahasa Indonesia）=====
 const LANGS = [
@@ -899,7 +920,7 @@ function ensurePhotosFor(artists) {
   for (const file of files) {
     loadingPhotoFiles.add(file);
     const script = document.createElement("script");
-    script.src = file;
+    script.src = file + "?v=" + BUILD_VERSION;
     script.onload = script.onerror = () => {
       loadingPhotoFiles.delete(file);
       loadedPhotoFiles.add(file);
@@ -1404,7 +1425,7 @@ function loadPhotos() {
     const file = files[idx++];
     if (loadedPhotoFiles.has(file)) { next(); return; }
     const script = document.createElement("script");
-    script.src = file;
+    script.src = file + "?v=" + BUILD_VERSION;
     script.onload = script.onerror = () => { loadedPhotoFiles.add(file); next(); };
     document.head.appendChild(script);
   };
@@ -1457,7 +1478,7 @@ document.getElementById("lang-select").addEventListener("change", (ev) => {
 });
 applyStaticLang();
 
-fetch("data.json", { cache: "no-cache" })
+fetch("data.json?v=" + BUILD_VERSION, { cache: "no-cache" })
   .then((res) => { if (!res.ok) throw new Error("load failed"); return res.json(); })
   .then((data) => {
     DATA = data;
