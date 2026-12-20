@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SM Artists Calendar</title>
-<meta name="description" content="SMアーティストの誕生日・公演・リリース・締切・当落と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
+<meta name="description" content="SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
 <meta property="og:title" content="SM Artists Calendar">
-<meta property="og:description" content="SMアーティストの誕生日・公演・リリース・締切・当落と、過去CD・過去公演のカレンダー 🩷">
+<meta property="og:description" content="SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー 🩷">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <style>
@@ -46,6 +46,14 @@
   .hero .sub{margin:.5rem 0 0;font-size:.875rem;font-weight:700;opacity:.95}
   .hero .sub2{margin:.25rem 0 0;font-size:.875rem;opacity:.95}
   .hero .jump{margin-top:.75rem;border-radius:999px;background:rgba(255,255,255,.25);padding:.375rem 1rem;font-size:.875rem;font-weight:700;color:var(--on-accent)}
+  .hero-photos{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.75rem}
+  .hero-photos figure{margin:0;text-align:center;width:4.5rem}
+  .hero-photos img,.hero-photos .ph-initial{width:4.5rem;height:4.5rem;border-radius:999px;object-fit:cover;object-position:top;border:3px solid rgba(255,255,255,.85);background:rgba(255,255,255,.25)}
+  .hero-photos .ph-initial{display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:900}
+  .hero-photos figcaption{margin-top:.25rem;font-size:.75rem;font-weight:900;overflow-wrap:anywhere}
+  .hero-photos.small figure{width:2.75rem}
+  .hero-photos.small img,.hero-photos.small .ph-initial{width:2.75rem;height:2.75rem;border-width:2px}
+  .hero-photos.small figcaption{font-size:10px}
   .today-grid{display:grid;grid-template-columns:1fr;gap:.75rem;margin-top:.75rem}
   @media (min-width:640px){.today-grid{grid-template-columns:1fr 1fr}}
   .today-box{border-radius:1rem;background:var(--bg);padding:.75rem}
@@ -154,7 +162,7 @@
 <div class="wrap">
   <header>
     <h1>SM Artists Calendar</h1>
-    <p class="intro">SMアーティストの誕生日・公演・リリース・締切・当落と、過去CD・過去公演のカレンダー 🩷</p>
+    <p class="intro">SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー 🩷</p>
     <p class="unofficial">非公式ファンカレンダーです（SMエンタテインメント公式ではありません）</p>
   </header>
   <main id="app">
@@ -194,6 +202,39 @@ const catLabel = (c) => (DATA.categories.find((x) => x.key === c) || {}).label |
 const isPastCat = (c) => c === "pastRelease" || c === "pastConcert";
 const isMemorial = (a) => a.nameEn === "JONGHYUN" || a.nameEn === "SULLI";
 const birthdayIcon = (a) => (isMemorial(a) ? "🕊" : "🎂");
+// 顔写真がどの分割ファイルに入っているか（D-DAY表示で必要な分だけ読み込むため）
+const PHOTO_FILE = {"aespa-GISELLE": "member-photos-1.js", "aespa-KARINA": "member-photos-1.js", "aespa-NINGNING": "member-photos-1.js", "aespa-WINTER": "member-photos-1.js", "boa-BoA": "member-photos-1.js", "exo-BAEKHYUN": "member-photos-3.js", "exo-CHANYEOL": "member-photos-3.js", "exo-CHEN": "member-photos-7.js", "exo-D.O.": "member-photos-7.js", "exo-KAI": "member-photos-3.js", "exo-LAY": "member-photos-3.js", "exo-SEHUN": "member-photos-3.js", "exo-SUHO": "member-photos-3.js", "exo-XIUMIN": "member-photos-3.js", "fx-AMBER": "member-photos-2.js", "fx-KRYSTAL": "member-photos-2.js", "fx-LUNA": "member-photos-2.js", "fx-SULLI": "member-photos-7.js", "fx-VICTORIA": "member-photos-2.js", "hearts2hearts-A-NA": "member-photos-1.js", "hearts2hearts-CARMEN": "member-photos-1.js", "hearts2hearts-IAN": "member-photos-1.js", "hearts2hearts-JIWOO": "member-photos-1.js", "hearts2hearts-JUUN": "member-photos-1.js", "hearts2hearts-STELLA": "member-photos-1.js", "hearts2hearts-YE-ON": "member-photos-1.js", "hearts2hearts-YUHA": "member-photos-1.js", "kangta-KANGTA": "member-photos-2.js", "nct127-DOYOUNG": "member-photos-1.js", "nct127-HAECHAN": "member-photos-1.js", "nct127-JAEHYUN": "member-photos-1.js", "nct127-JOHNNY": "member-photos-1.js", "nct127-JUNGWOO": "member-photos-1.js", "nct127-MARK": "member-photos-7.js", "nct127-TAEYONG": "member-photos-1.js", "nct127-YUTA": "member-photos-1.js", "nctdream-CHENLE": "member-photos-4.js", "nctdream-HAECHAN": "member-photos-7.js", "nctdream-JAEMIN": "member-photos-4.js", "nctdream-JENO": "member-photos-4.js", "nctdream-JISUNG": "member-photos-4.js", "nctdream-MARK": "member-photos-7.js", "nctdream-RENJUN": "member-photos-4.js", "nctwish-JAEHEE": "member-photos-5.js", "nctwish-RIKU": "member-photos-5.js", "nctwish-RYO": "member-photos-5.js", "nctwish-SAKUYA": "member-photos-5.js", "nctwish-SION": "member-photos-5.js", "nctwish-YUSHI": "member-photos-5.js", "redvelvet-IRENE": "member-photos-4.js", "redvelvet-JOY": "member-photos-4.js", "redvelvet-SEULGI": "member-photos-4.js", "redvelvet-WENDY": "member-photos-4.js", "redvelvet-YERI": "member-photos-4.js", "riize-ANTON": "member-photos-6.js", "riize-EUNSEOK": "member-photos-5.js", "riize-SHOTARO": "member-photos-5.js", "riize-SOHEE": "member-photos-6.js", "riize-SUNGCHAN": "member-photos-5.js", "riize-WONBIN": "member-photos-5.js", "shinee-JONGHYUN": "member-photos-1.js", "shinee-KEY": "member-photos-2.js", "shinee-MINHO": "member-photos-2.js", "shinee-ONEW": "member-photos-2.js", "shinee-TAEMIN": "member-photos-2.js", "smtr25-CHARLIE": "member-photos-7.js", "smtr25-DANIEL": "member-photos-6.js", "smtr25-HAMIN": "member-photos-6.js", "smtr25-HANBI": "member-photos-6.js", "smtr25-HARUTA": "member-photos-6.js", "smtr25-HYUNJUN": "member-photos-6.js", "smtr25-JAEWON": "member-photos-7.js", "smtr25-JUSTIN": "member-photos-6.js", "smtr25-KACHIN": "member-photos-6.js", "smtr25-KASSHO": "member-photos-6.js", "smtr25-NICHOLAS": "member-photos-6.js", "smtr25-SADAHARU": "member-photos-6.js", "smtr25-SONGHA": "member-photos-6.js", "smtr25-TATA": "member-photos-7.js", "smtr25-WOOLIN": "member-photos-7.js", "snsd-HYOYEON": "member-photos-3.js", "snsd-SEOHYUN": "member-photos-3.js", "snsd-SOOYOUNG": "member-photos-3.js", "snsd-SUNNY": "member-photos-3.js", "snsd-TAEYEON": "member-photos-3.js", "snsd-TIFFANY": "member-photos-3.js", "snsd-YOONA": "member-photos-3.js", "snsd-YURI": "member-photos-3.js", "superjunior-DONGHAE": "member-photos-2.js", "superjunior-EUNHYUK": "member-photos-2.js", "superjunior-HEECHUL": "member-photos-2.js", "superjunior-KYUHYUN": "member-photos-2.js", "superjunior-LEETEUK": "member-photos-2.js", "superjunior-RYEOWOOK": "member-photos-2.js", "superjunior-SHINDONG": "member-photos-2.js", "superjunior-SIWON": "member-photos-2.js", "superjunior-YESUNG": "member-photos-2.js", "tvxq-MAX CHANGMIN": "member-photos-2.js", "tvxq-U-KNOW": "member-photos-2.js", "wayv-HENDERY": "member-photos-5.js", "wayv-KUN": "member-photos-4.js", "wayv-TEN": "member-photos-4.js", "wayv-XIAOJUN": "member-photos-4.js", "wayv-YANGYANG": "member-photos-5.js", "xnghan-XngHan": "member-photos-6.js"};
+const loadedPhotoFiles = new Set();
+const loadingPhotoFiles = new Set();
+function heroPhotoKey(a) {
+  return (state.groupFilter !== "all" && a.photoKeysByUnit && a.photoKeysByUnit[state.groupFilter]) || a.photoKey;
+}
+function ensurePhotosFor(artists) {
+  const files = [...new Set(artists.map((a) => PHOTO_FILE[heroPhotoKey(a)]).filter(Boolean))]
+    .filter((f) => !loadedPhotoFiles.has(f) && !loadingPhotoFiles.has(f));
+  for (const file of files) {
+    loadingPhotoFiles.add(file);
+    const script = document.createElement("script");
+    script.src = file;
+    script.onload = script.onerror = () => {
+      loadingPhotoFiles.delete(file);
+      loadedPhotoFiles.add(file);
+      render();
+    };
+    document.head.appendChild(script);
+  }
+}
+function heroPhotosHtml(list, small) {
+  const photos = window.MEMBER_PHOTOS || {};
+  const figs = list.map(({ a }) => {
+    const photo = photos[heroPhotoKey(a)] || photos[a.photoKey];
+    const visual = photo
+      ? `<img src="${photo}" alt="${esc(a.nameJa)}の公式写真">`
+      : `<div class="ph-initial" aria-hidden="true">${esc(a.nameJa.slice(0, 1))}</div>`;
+    return `<figure>${visual}<figcaption>${esc(a.nameJa)}</figcaption></figure>`;
+  }).join("");
+  return `<div class="hero-photos${small ? " small" : ""}">${figs}</div>`;
+}
 
 function birthParts(a) {
   const [y, m, d] = a.birthDate.split("-").map(Number);
@@ -282,16 +323,18 @@ function heroHtml(d) {
       <p class="sub">${heroEvent.groupLabel ? `${esc(heroEvent.groupLabel)}・` : ""}${fmtKey(heroEvent.date)}${heroEvent.timeText ? `・${esc(heroEvent.timeText)}` : ""}${heroEvent.note ? `・${esc(heroEvent.note)}` : ""}</p>
       <button type="button" class="jump" data-jump="${heroEvent.date}">カレンダーで見る</button>`;
   } else if (next) {
+    const sameDay = d.upcoming.filter((u) => u.days === next.days);
     inner = `
-      <p class="kicker">${todayBirthdays.length > 0 ? "🎂 今日が誕生日！" : "D-DAY・次の誕生日まで"}</p>
+      <p class="kicker">${next.days === 0 ? "🎂 今日が誕生日！" : "D-DAY・次の誕生日まで"}</p>
       <div class="big"><span class="dday">${next.days === 0 ? "D-DAY" : `D-${next.days}`}</span>
-      <span class="title lg">${esc(next.a.nameJa)}<span class="small bold" style="margin-left:.5rem;opacity:.9">${esc(next.a.nameEn)}</span></span></div>
-      <p class="sub">${esc(next.a.groupLabel)}・${fmtDate(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}・${ageText(next.a, next.occ.getFullYear())}</p>
-      ${todayBirthdays.length > 1 ? `<p class="sub2">今日は${todayBirthdays.map((u) => esc(u.a.nameJa)).join("、")}の誕生日です</p>` : ""}
+      <span class="title lg">${sameDay.map((u) => esc(u.a.nameJa)).join("、")}</span></div>
+      ${heroPhotosHtml(sameDay, false)}
+      ${sameDay.map((u) => `<p class="sub">${birthdayIcon(u.a)} ${esc(u.a.nameJa)}（${esc(u.a.nameEn)}）・${esc(u.a.groupLabel)}・${fmtDate(u.occ.getFullYear(), u.occ.getMonth() + 1, u.occ.getDate())}・${ageText(u.a, u.occ.getFullYear())}</p>`).join("")}
       <button type="button" class="jump" data-jump="${dateKey(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}">カレンダーで見る</button>`;
   }
   if (heroEvent && next) {
-    inner += `<p class="sub2">${birthdayIcon(next.a)} 次の誕生日: ${esc(next.a.nameJa)}（${next.days === 0 ? "今日" : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>`;
+    const sameDay = d.upcoming.filter((u) => u.days === next.days);
+    inner += `<p class="sub2">${birthdayIcon(next.a)} 次の誕生日: ${sameDay.map((u) => esc(u.a.nameJa)).join("、")}（${next.days === 0 ? "今日" : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>${heroPhotosHtml(sameDay, true)}`;
   }
   return `<section class="hero" aria-label="次の予定">${inner}</section>`;
 }
@@ -584,7 +627,7 @@ function upcomingEventsHtml(d) {
   const body = d.upcomingEvents.length === 0
     ? `<p class="empty">今後の予定はありません</p>`
     : `<ul class="event-list">${d.upcomingEvents.slice(0, 15).map((e) => eventRowHtml(e, { showDate: true })).join("")}</ul>`;
-  return collapsibleHtml("upcomingEvents", "今後の予定（公演・リリース・締切・当落・配信）", body);
+  return collapsibleHtml("upcomingEvents", "今後の予定（公演・リリース・リリイベ・締切・当落・配信）", body);
 }
 
 function membersHtml(d) {
@@ -629,10 +672,10 @@ function aboutHtml(d) {
     <p>除外: ウィンウィン（2026年7月9日脱退）、活動休止中のソンミン・チョウミ、俳優・DJ・バーチャルアーティスト、子会社所属グループ、未公開の練習生。</p>
     <p>SMTR25は公式に氏名が公開されている練習生を収録しています。デビューメンバーや最終的な人数は未発表です。</p>
     <p>生年月日は公式プロフィール等で確認し、各人の詳細に「出典」リンクを付けています。シウォンは公式プロフィール表記（1987年2月10日）を採用しています。</p>
-    <p>公演・リリース・締切・配信の予定は、SMTOWN OFFICIAL JAPANや各アーティスト日本公式、各グループ／アーティストの公式X、Weverse公式コミュニティのお知らせ・オンライン配信などの公式発表・報道で日付と出典を確認できたものを収録し、各予定に出典リンクを付けています。公式X投稿のURLを取得できないものは、同じ告知の公式サイト等を出典としてリンクしています。Xのログイン壁やWeverseの会員限定表示で直接確認できない分は、確認できた範囲だけを収録し、未確認分は推測で入れていません。日付が未発表の計画は、発表され次第追加します。</p>
+    <p>公演・リリース・リリイベ（サイン会・握手会・オンライントーク・特典会等）・締切・配信の予定は、SMTOWN OFFICIAL JAPANや各アーティスト日本公式、各グループ／アーティストの公式X、Weverse公式コミュニティのお知らせ・オンライン配信などの公式発表・報道で日付と出典を確認できたものを収録し、各予定に出典リンクを付けています。公式X投稿のURLを取得できないものは、同じ告知の公式サイト等を出典としてリンクしています。Xのログイン壁やWeverseの会員限定表示で直接確認できない分は、確認できた範囲だけを収録し、未確認分は推測で入れていません。日付が未発表の計画は、発表され次第追加します。</p>
     <p>過去CD発売日（${pastReleaseCount}件）はWikipediaのディスコグラフィを基に、グループ単位で正規・ミニ・リパッケージ・ベスト・スペシャル・シングルアルバムと日本／韓国CDシングルを収録しています（配信限定・ライブ盤・リミックス・映像作品・ソロ／ユニット作品は原則除外。KANGTA・BoA・XngHan&amp;Xoul・NCT全体は収録）。日付をタップすると発売年と周年が分かります。「過去の今日」の項目はYouTubeへリンクしています（公式動画を確認できたものは直接リンク、確認できないものは「YouTube検索」表示で検索結果へリンク）。</p>
     <p>過去公演（${pastConcertCount}件）はWikipedia等を基に、主要ツアー・単独コンサートの日本公演日とSMTOWN LIVE日本公演を収録しています（海外公演・ファンミーティング・ショーケース・フェス出演は原則除外）。KANGTA・Hearts2Hearts・XngHan&amp;Xoul・SMTR25は、対象となる日本での単独コンサートが確認できていないため収録がありません。</p>
-    <p>当落発表日（${lotteryCount}件）は、公式発表等で確認できた今後の分だけを収録しています（確認できないものは推測で入れていません）。入金締切が分かるものは併記しています。</p>
+    <p>リリイベの応募締切は締切アラートに、当落発表日（${lotteryCount}件）は近い当落枠に表示します。当落発表日は、公式発表等で確認できた今後の分だけを収録しています（確認できないものは推測で入れていません）。入金締切が分かるものは併記しています。</p>
     <p>メンバー紹介の写真は、日本公式プロフィール等の公式サイトと、公式Instagram（本人公式・グループ公式）の投稿等で確認できた人だけ掲載しています（ファン撮影・スキャン画像は使っていません。掲載メンバー全員に写真があります）。f(x)はビクトリア・アンバー・ルナ・クリスタルを日本公式サイト（fx-jp.jp）の公式プロフィール画像から切り出して掲載しています。チェンはEXO公式Instagramの誕生日投稿、ディオはbillboard_koreaの写真展ポスター、ソルリはピンクドレスの写真、SMTR25のチャーリーとジェウォンはKstyle掲載の公式クレジット付き写真を掲載しています。MARKはNCT日本公式プロフィール写真を掲載しています。各メンバーカードには公式Instagramへのリンクも付けています。</p>
     <p>年齢は「表示している年の誕生日で何歳になるか」を生年から自動計算しています。年を切り替えると年齢も変わります。</p>
   </div>`;
@@ -656,6 +699,9 @@ function render() {
     }
   }
   void searchValue;
+  // D-DAY枠に出る誕生日の人の顔写真だけ先に読み込む
+  const nextBd = d.upcoming[0];
+  if (nextBd) ensurePhotosFor(d.upcoming.filter((u) => u.days === nextBd.days).map((u) => u.a));
 }
 
 function loadPhotos() {
@@ -665,10 +711,11 @@ function loadPhotos() {
   let idx = 0;
   const next = () => {
     if (idx >= files.length) { state.photosLoading = false; state.photosLoaded = true; render(); return; }
+    const file = files[idx++];
+    if (loadedPhotoFiles.has(file)) { next(); return; }
     const script = document.createElement("script");
-    script.src = files[idx++];
-    script.onload = next;
-    script.onerror = next;
+    script.src = file;
+    script.onload = script.onerror = () => { loadedPhotoFiles.add(file); next(); };
     document.head.appendChild(script);
   };
   next();
