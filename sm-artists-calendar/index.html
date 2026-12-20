@@ -31,7 +31,9 @@
   button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;min-height:2.25rem}
   a{color:var(--accent-deep)}
   .wrap{max-width:48rem;margin:0 auto;padding:0 1rem 4rem}
-  header{padding:1.5rem 0 .5rem;text-align:center}
+  header{position:relative;padding:1.5rem 0 .5rem;text-align:center}
+  .lang-wrap{position:absolute;top:.75rem;right:0;display:flex;align-items:center;gap:.25rem}
+  .lang-wrap select{border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);padding:.375rem .625rem;font:inherit;font-size:.8125rem;font-weight:700;max-width:9.5rem}
   h1{margin:0;font-size:1.875rem;font-weight:900;letter-spacing:-.02em;color:var(--accent-deep)}
   .intro{margin:.25rem 0 0;font-size:.875rem;color:var(--dim)}
   .unofficial{margin:.35rem 0 0;font-size:.75rem;color:var(--dim)}
@@ -161,21 +163,667 @@
 <body>
 <div class="wrap">
   <header>
+    <div class="lang-wrap"><span aria-hidden="true">🌐</span>
+      <select id="lang-select" aria-label="言語を選ぶ">
+        <option value="ja">日本語</option>
+        <option value="en">English</option>
+        <option value="ko">한국어</option>
+        <option value="zh">中文（简体）</option>
+        <option value="th">ภาษาไทย</option>
+        <option value="id">Bahasa Indonesia</option>
+      </select>
+    </div>
     <h1>SM Artists Calendar</h1>
-    <p class="intro">SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー 🩷</p>
-    <p class="unofficial">非公式ファンカレンダーです（SMエンタテインメント公式ではありません）</p>
+    <p class="intro" id="intro">SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー 🩷</p>
+    <p class="unofficial" id="unofficial">非公式ファンカレンダーです（SMエンタテインメント公式ではありません）</p>
   </header>
   <main id="app">
     <p class="status" id="loading">読み込み中…</p>
   </main>
   <footer id="footer" hidden>
-    <p>このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
+    <p id="footer-note">このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
     <p id="updated"></p>
   </footer>
 </div>
 
 <script>
 "use strict";
+// ===== 多言語対応（日本語・English・한국어・中文・ภาษาไทย・Bahasa Indonesia）=====
+const LANGS = [
+  { key: "ja", label: "日本語" },
+  { key: "en", label: "English" },
+  { key: "ko", label: "한국어" },
+  { key: "zh", label: "中文（简体）" },
+  { key: "th", label: "ภาษาไทย" },
+  { key: "id", label: "Bahasa Indonesia" },
+];
+let LANG = "ja";
+try {
+  const saved = localStorage.getItem("sm-artists-calendar-lang");
+  if (LANGS.some((l) => l.key === saved)) LANG = saved;
+} catch (e) { /* localStorage不可の環境では日本語のまま */ }
+
+const I18N = {
+  ja: {
+    intro: "SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー 🩷",
+    unofficial: "非公式ファンカレンダーです（SMエンタテインメント公式ではありません）",
+    loading: "読み込み中…",
+    loadError: "読み込めませんでした。再読み込みしてください。",
+    footerNote: "このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。",
+    updated: "データ更新: {date}",
+    langLabel: "言語を選ぶ",
+    nextEventAria: "次の予定",
+    catToday: "{cat}・今日！",
+    catUntil: "{cat}まで",
+    viewCalendar: "カレンダーで見る",
+    birthdayToday: "🎂 今日が誕生日！",
+    nextBirthdayUntil: "D-DAY・次の誕生日まで",
+    nextBirthday: "次の誕生日",
+    todayWord: "今日",
+    todayIsWhat: "📅 今日は何の日？（{m}月{d}日）",
+    todayIsWhatAria: "今日は何の日",
+    todayHead: "今日",
+    pastTodayHead: "過去の今日",
+    noneToday: "今日はありません",
+    nonePastToday: "過去の今日はありません",
+    birthdayLine: "{name}（{group}）の誕生日・{age}",
+    releasedToday: "💿 {title}（今日発売）",
+    heldToday: "🎤 {group}「{title}」{note}（今日開催）",
+    releasedAnniv: "▶ 💿 {title}（{y}年発売・発売{n}周年）",
+    heldYearsAgo: "▶ 🎤 {group}「{title}」{note}（{y}年開催・{n}年前）",
+    ytSearch: "YouTube検索",
+    ytViewAria: "{title}をYouTubeで見る",
+    ytSearchAria: "{title}をYouTubeで検索する",
+    nextBirthdayNote: "次の誕生日は{name}（{m}月{d}日・D-{n}）",
+    nextEventNote: "次の予定は「{title}」（{date}・D-{n}）",
+    noteEnd: "です。",
+    deadlineAlert: "⏰ 締切アラート",
+    deadlineAlertAria: "締切アラート",
+    noDeadlines: "近い締切はありません",
+    deadlineToday: "🔔 今日締切！",
+    deadlineTomorrow: "🔔 明日締切！",
+    lotteryHead: "🎟 近い当落",
+    lotteryAria: "近い当落",
+    noLottery: "近い当落はありません",
+    announceToday: "今日発表！",
+    announceTomorrow: "明日発表！",
+    daysLeft: "D-{n}（あと{n}日）",
+    searchLabel: "検索（アーティスト・CD・公演・予定）",
+    searchPlaceholder: "名前・作品名・公演名で検索（例: スンハン、Waste No Time、SMTOWN）",
+    notFound: "見つかりませんでした",
+    all: "すべて",
+    groupFilterAria: "グループで絞り込み",
+    catFilterAria: "カテゴリで絞り込み",
+    prevYear: "前の年",
+    prevMonth: "前の月",
+    nextMonth: "次の月",
+    nextYear: "次の年",
+    selectYear: "年を選ぶ",
+    yearOption: "{y}年",
+    monthTitle: "{m}月",
+    calendarAria: "月表示カレンダー",
+    dayAria: "{date}{bd}{ev}",
+    dayAriaBd: " 誕生日: {list}",
+    dayAriaEv: " 予定{n}件",
+    morePeople: "+{n}人",
+    moreEvents: "予定+{n}",
+    sourcePast: "出典（Wikipedia等）を開く",
+    sourceLink: "出典リンクを開く",
+    releasedIn: "{y}年発売",
+    heldIn: "{y}年開催",
+    annivYears: "・{year}年で発売{n}周年",
+    yearsAgoIn: "・{year}年で{n}年前",
+    thisYearRelease: "・今年発売",
+    thisYearHeld: "・今年開催",
+    detailAria: "選択した日の詳細",
+    dateCount: "{date}（{n}件）",
+    noDetail: "この日の誕生日・予定はありません",
+    born: "{date}生まれ",
+    source: "出典: {label}",
+    upcomingBirthdays: "今後の誕生日",
+    upcomingEvents: "今後の予定（公演・リリース・リリイベ・締切・当落・配信）",
+    noUpcomingEvents: "今後の予定はありません",
+    membersTitle: "メンバー紹介（写真・説明付き）",
+    memberNote: "写真は公式サイト（日本公式プロフィール等）と公式Instagram（本人公式・グループ公式）等で確認できた人だけ掲載しています（掲載メンバー全員に写真があります）。各カードの「Instagram」から公式アカウントを開けます。",
+    photosLoading: "写真を読み込み中…",
+    peopleCount: "（{n}人）",
+    officialPhotoAlt: "{name}の公式写真",
+    memberPhotoAlt: "{name}の公式Instagram等で確認できた写真",
+    aboutTitle: "対象範囲と出典について",
+    ageTurns: "{year}年は{age}歳",
+    ageShort: "{age}歳",
+    formerMember: "元メンバー",
+    categories: { all: "すべて", birthday: "🎂 誕生日", concert: "🎤 公演", release: "💿 リリース", releaseEvent: "🤝 リリイベ", deadline: "⏰ 締切", broadcast: "📺 配信・放送", lottery: "🎟 当落", pastRelease: "💿 リリース（過去）", pastConcert: "🎤 公演（過去）", other: "📌 その他" },
+  },
+  en: {
+    intro: "A calendar of SM artists' birthdays, concerts, releases, release events, deadlines, lottery results, past CDs and past concerts 🩷",
+    unofficial: "An unofficial fan calendar (not affiliated with SM Entertainment)",
+    loading: "Loading…",
+    loadError: "Could not load. Please reload the page.",
+    footerNote: "This is an unofficial fan-made calendar. Schedules may change, so always check official information before applying or attending.",
+    updated: "Data updated: {date}",
+    langLabel: "Choose language",
+    nextEventAria: "Next event",
+    catToday: "{cat} — today!",
+    catUntil: "Until the {cat}",
+    viewCalendar: "View in calendar",
+    birthdayToday: "🎂 Birthday today!",
+    nextBirthdayUntil: "D-DAY — until the next birthday",
+    nextBirthday: "Next birthday",
+    todayWord: "Today",
+    todayIsWhat: "📅 On this day ({date})",
+    todayIsWhatAria: "On this day",
+    todayHead: "Today",
+    pastTodayHead: "On this day in the past",
+    noneToday: "Nothing today",
+    nonePastToday: "Nothing on this day in the past",
+    birthdayLine: "{name} ({group})'s birthday · {age}",
+    releasedToday: "💿 {title} (released today)",
+    heldToday: "🎤 {group} “{title}”{note} (held today)",
+    releasedAnniv: "▶ 💿 {title} (released in {y} · {n}th anniversary)",
+    heldYearsAgo: "▶ 🎤 {group} “{title}”{note} (held in {y} · {n} years ago)",
+    ytSearch: "YouTube search",
+    ytViewAria: "Watch {title} on YouTube",
+    ytSearchAria: "Search {title} on YouTube",
+    nextBirthdayNote: "The next birthday is {name} ({date} · D-{n})",
+    nextEventNote: "the next event is “{title}” ({date} · D-{n})",
+    noteEnd: ".",
+    deadlineAlert: "⏰ Deadline alerts",
+    deadlineAlertAria: "Deadline alerts",
+    noDeadlines: "No upcoming deadlines",
+    deadlineToday: "🔔 Deadline today!",
+    deadlineTomorrow: "🔔 Deadline tomorrow!",
+    lotteryHead: "🎟 Upcoming lottery results",
+    lotteryAria: "Upcoming lottery results",
+    noLottery: "No upcoming lottery results",
+    announceToday: "Announced today!",
+    announceTomorrow: "Announced tomorrow!",
+    daysLeft: "D-{n} ({n} days left)",
+    searchLabel: "Search (artists, CDs, concerts, events)",
+    searchPlaceholder: "Search by name, title or concert (e.g. XngHan, Waste No Time, SMTOWN)",
+    notFound: "No results found",
+    all: "All",
+    groupFilterAria: "Filter by group",
+    catFilterAria: "Filter by category",
+    prevYear: "Previous year",
+    prevMonth: "Previous month",
+    nextMonth: "Next month",
+    nextYear: "Next year",
+    selectYear: "Choose year",
+    yearOption: "{y}",
+    monthTitle: "{month}",
+    calendarAria: "Monthly calendar",
+    dayAria: "{date}{bd}{ev}",
+    dayAriaBd: " Birthdays: {list}",
+    dayAriaEv: " {n} events",
+    morePeople: "+{n} more",
+    moreEvents: "+{n} events",
+    sourcePast: "Open source (Wikipedia etc.)",
+    sourceLink: "Open source link",
+    releasedIn: "Released in {y}",
+    heldIn: "Held in {y}",
+    annivYears: " · {n}th anniversary in {year}",
+    yearsAgoIn: " · {n} years before {year}",
+    thisYearRelease: " · released this year",
+    thisYearHeld: " · held this year",
+    detailAria: "Details for the selected day",
+    dateCount: "{date} ({n})",
+    noDetail: "No birthdays or events on this day",
+    born: "Born {date}",
+    source: "Source: {label}",
+    upcomingBirthdays: "Upcoming birthdays",
+    upcomingEvents: "Upcoming events (concerts, releases, release events, deadlines, lottery results, broadcasts)",
+    noUpcomingEvents: "No upcoming events",
+    membersTitle: "Member profiles (photos & descriptions)",
+    memberNote: "Photos are shown only for members confirmed via official sites (such as Japanese official profiles) and official Instagram accounts (personal and group). Every listed member has a photo. Tap “Instagram” on each card to open the official account.",
+    photosLoading: "Loading photos…",
+    peopleCount: " ({n} members)",
+    officialPhotoAlt: "Official photo of {name}",
+    memberPhotoAlt: "Photo of {name} confirmed on official Instagram etc.",
+    aboutTitle: "Coverage and sources",
+    ageTurns: "Turns {age} in {year}",
+    ageShort: "{age}",
+    formerMember: "former member",
+    categories: { all: "All", birthday: "🎂 Birthday", concert: "🎤 Concert", release: "💿 Release", releaseEvent: "🤝 Release event", deadline: "⏰ Deadline", broadcast: "📺 Broadcast / stream", lottery: "🎟 Lottery result", pastRelease: "💿 Past release", pastConcert: "🎤 Past concert", other: "📌 Other" },
+  },
+  ko: {
+    intro: "SM 아티스트의 생일·공연·릴리스·릴리스 이벤트·마감·당락과 과거 CD·과거 공연 캘린더 🩷",
+    unofficial: "비공식 팬 캘린더입니다 (SM엔터테인먼트 공식이 아닙니다)",
+    loading: "불러오는 중…",
+    loadError: "불러오지 못했습니다. 새로고침해 주세요.",
+    footerNote: "이 페이지는 팬이 만든 비공식 캘린더입니다. 일정은 변경될 수 있으니 신청·참가 전에 반드시 공식 정보를 확인해 주세요.",
+    updated: "데이터 업데이트: {date}",
+    langLabel: "언어 선택",
+    nextEventAria: "다음 일정",
+    catToday: "{cat} · 오늘!",
+    catUntil: "{cat}까지",
+    viewCalendar: "캘린더에서 보기",
+    birthdayToday: "🎂 오늘 생일!",
+    nextBirthdayUntil: "D-DAY · 다음 생일까지",
+    nextBirthday: "다음 생일",
+    todayWord: "오늘",
+    todayIsWhat: "📅 오늘은 무슨 날? ({m}월 {d}일)",
+    todayIsWhatAria: "오늘은 무슨 날",
+    todayHead: "오늘",
+    pastTodayHead: "과거의 오늘",
+    noneToday: "오늘은 없습니다",
+    nonePastToday: "과거의 오늘은 없습니다",
+    birthdayLine: "{name} ({group})의 생일 · {age}",
+    releasedToday: "💿 {title} (오늘 발매)",
+    heldToday: "🎤 {group} 「{title}」{note} (오늘 개최)",
+    releasedAnniv: "▶ 💿 {title} ({y}년 발매 · 발매 {n}주년)",
+    heldYearsAgo: "▶ 🎤 {group} 「{title}」{note} ({y}년 개최 · {n}년 전)",
+    ytSearch: "YouTube 검색",
+    ytViewAria: "{title} YouTube에서 보기",
+    ytSearchAria: "{title} YouTube에서 검색하기",
+    nextBirthdayNote: "다음 생일은 {name} ({m}월 {d}일 · D-{n})",
+    nextEventNote: "다음 일정은 「{title}」 ({date} · D-{n})",
+    noteEnd: "입니다.",
+    deadlineAlert: "⏰ 마감 알림",
+    deadlineAlertAria: "마감 알림",
+    noDeadlines: "가까운 마감이 없습니다",
+    deadlineToday: "🔔 오늘 마감!",
+    deadlineTomorrow: "🔔 내일 마감!",
+    lotteryHead: "🎟 가까운 당락",
+    lotteryAria: "가까운 당락",
+    noLottery: "가까운 당락이 없습니다",
+    announceToday: "오늘 발표!",
+    announceTomorrow: "내일 발표!",
+    daysLeft: "D-{n} ({n}일 남음)",
+    searchLabel: "검색 (아티스트·CD·공연·일정)",
+    searchPlaceholder: "이름·작품명·공연명으로 검색 (예: 승한, Waste No Time, SMTOWN)",
+    notFound: "찾지 못했습니다",
+    all: "전체",
+    groupFilterAria: "그룹으로 좁히기",
+    catFilterAria: "카테고리로 좁히기",
+    prevYear: "이전 해",
+    prevMonth: "이전 달",
+    nextMonth: "다음 달",
+    nextYear: "다음 해",
+    selectYear: "연도 선택",
+    yearOption: "{y}년",
+    monthTitle: "{m}월",
+    calendarAria: "월간 캘린더",
+    dayAria: "{date}{bd}{ev}",
+    dayAriaBd: " 생일: {list}",
+    dayAriaEv: " 일정 {n}건",
+    morePeople: "+{n}명",
+    moreEvents: "일정+{n}",
+    sourcePast: "출처 (Wikipedia 등) 열기",
+    sourceLink: "출처 링크 열기",
+    releasedIn: "{y}년 발매",
+    heldIn: "{y}년 개최",
+    annivYears: " · {year}년 발매 {n}주년",
+    yearsAgoIn: " · {year}년 기준 {n}년 전",
+    thisYearRelease: " · 올해 발매",
+    thisYearHeld: " · 올해 개최",
+    detailAria: "선택한 날의 상세",
+    dateCount: "{date} ({n}건)",
+    noDetail: "이 날의 생일·일정이 없습니다",
+    born: "{date} 출생",
+    source: "출처: {label}",
+    upcomingBirthdays: "다가오는 생일",
+    upcomingEvents: "다가오는 일정 (공연·릴리스·릴리스 이벤트·마감·당락·방송)",
+    noUpcomingEvents: "다가오는 일정이 없습니다",
+    membersTitle: "멤버 소개 (사진·설명 포함)",
+    memberNote: "사진은 공식 사이트(일본 공식 프로필 등)와 공식 Instagram(본인 공식·그룹 공식) 등에서 확인된 멤버만 게재하고 있습니다 (게재 멤버 전원 사진 있음). 각 카드의 「Instagram」에서 공식 계정을 열 수 있습니다.",
+    photosLoading: "사진 불러오는 중…",
+    peopleCount: " ({n}명)",
+    officialPhotoAlt: "{name}의 공식 사진",
+    memberPhotoAlt: "{name}의 공식 Instagram 등에서 확인된 사진",
+    aboutTitle: "수록 범위와 출처에 대해",
+    ageTurns: "{year}년에 {age}세",
+    ageShort: "{age}세",
+    formerMember: "전 멤버",
+    categories: { all: "전체", birthday: "🎂 생일", concert: "🎤 공연", release: "💿 릴리스", releaseEvent: "🤝 릴리스 이벤트", deadline: "⏰ 마감", broadcast: "📺 방송·스트리밍", lottery: "🎟 당락", pastRelease: "💿 릴리스 (과거)", pastConcert: "🎤 공연 (과거)", other: "📌 기타" },
+  },
+  zh: {
+    intro: "SM艺人生日·演唱会·发行·发行活动·截止·抽选结果，以及过去CD·过去演唱会的日历 🩷",
+    unofficial: "非官方粉丝日历（并非SM娱乐官方页面）",
+    loading: "加载中…",
+    loadError: "加载失败，请刷新页面。",
+    footerNote: "本页面是粉丝制作的非官方日历。日程可能会变更，报名或参加前请务必确认官方信息。",
+    updated: "数据更新：{date}",
+    langLabel: "选择语言",
+    nextEventAria: "下一个日程",
+    catToday: "{cat}·就是今天！",
+    catUntil: "距离{cat}",
+    viewCalendar: "在日历中查看",
+    birthdayToday: "🎂 今天是生日！",
+    nextBirthdayUntil: "D-DAY·距离下一个生日",
+    nextBirthday: "下一个生日",
+    todayWord: "今天",
+    todayIsWhat: "📅 历史上的今天（{m}月{d}日）",
+    todayIsWhatAria: "历史上的今天",
+    todayHead: "今天",
+    pastTodayHead: "过去的今天",
+    noneToday: "今天没有",
+    nonePastToday: "过去的今天没有",
+    birthdayLine: "{name}（{group}）的生日·{age}",
+    releasedToday: "💿 {title}（今日发行）",
+    heldToday: "🎤 {group}《{title}》{note}（今日举行）",
+    releasedAnniv: "▶ 💿 {title}（{y}年发行·发行{n}周年）",
+    heldYearsAgo: "▶ 🎤 {group}《{title}》{note}（{y}年举行·{n}年前）",
+    ytSearch: "YouTube搜索",
+    ytViewAria: "在YouTube观看{title}",
+    ytSearchAria: "在YouTube搜索{title}",
+    nextBirthdayNote: "下一个生日是{name}（{m}月{d}日·D-{n}）",
+    nextEventNote: "下一个日程是《{title}》（{date}·D-{n}）",
+    noteEnd: "。",
+    deadlineAlert: "⏰ 截止提醒",
+    deadlineAlertAria: "截止提醒",
+    noDeadlines: "近期没有截止",
+    deadlineToday: "🔔 今天截止！",
+    deadlineTomorrow: "🔔 明天截止！",
+    lotteryHead: "🎟 近期抽选结果",
+    lotteryAria: "近期抽选结果",
+    noLottery: "近期没有抽选结果",
+    announceToday: "今天公布！",
+    announceTomorrow: "明天公布！",
+    daysLeft: "D-{n}（还剩{n}天）",
+    searchLabel: "搜索（艺人·CD·演唱会·日程）",
+    searchPlaceholder: "按姓名·作品名·演唱会名搜索（例：承汉、Waste No Time、SMTOWN）",
+    notFound: "未找到",
+    all: "全部",
+    groupFilterAria: "按组合筛选",
+    catFilterAria: "按类别筛选",
+    prevYear: "上一年",
+    prevMonth: "上个月",
+    nextMonth: "下个月",
+    nextYear: "下一年",
+    selectYear: "选择年份",
+    yearOption: "{y}年",
+    monthTitle: "{m}月",
+    calendarAria: "月历",
+    dayAria: "{date}{bd}{ev}",
+    dayAriaBd: " 生日：{list}",
+    dayAriaEv: " 日程{n}项",
+    morePeople: "+{n}人",
+    moreEvents: "日程+{n}",
+    sourcePast: "打开出处（Wikipedia等）",
+    sourceLink: "打开出处链接",
+    releasedIn: "{y}年发行",
+    heldIn: "{y}年举行",
+    annivYears: "·{year}年发行{n}周年",
+    yearsAgoIn: "·距{year}年{n}年前",
+    thisYearRelease: "·今年发行",
+    thisYearHeld: "·今年举行",
+    detailAria: "所选日期详情",
+    dateCount: "{date}（{n}项）",
+    noDetail: "这一天没有生日或日程",
+    born: "{date}出生",
+    source: "出处：{label}",
+    upcomingBirthdays: "即将到来的生日",
+    upcomingEvents: "即将到来的日程（演唱会·发行·发行活动·截止·抽选结果·播出）",
+    noUpcomingEvents: "没有即将到来的日程",
+    membersTitle: "成员介绍（含照片·说明）",
+    memberNote: "照片仅刊登通过官方网站（日本官方资料等）和官方Instagram（个人官方·组合官方）等确认的成员（所有刊登成员均有照片）。点击每张卡片的「Instagram」可打开官方账号。",
+    photosLoading: "照片加载中…",
+    peopleCount: "（{n}人）",
+    officialPhotoAlt: "{name}的官方照片",
+    memberPhotoAlt: "在官方Instagram等确认的{name}照片",
+    aboutTitle: "收录范围与出处",
+    ageTurns: "{year}年满{age}岁",
+    ageShort: "{age}岁",
+    formerMember: "前成员",
+    categories: { all: "全部", birthday: "🎂 生日", concert: "🎤 演唱会", release: "💿 发行", releaseEvent: "🤝 发行活动", deadline: "⏰ 截止", broadcast: "📺 播出·直播", lottery: "🎟 抽选结果", pastRelease: "💿 发行（过去）", pastConcert: "🎤 演唱会（过去）", other: "📌 其他" },
+  },
+  th: {
+    intro: "ปฏิทินวันเกิด คอนเสิร์ต การวางจำหน่าย อีเวนต์วางจำหน่าย กำหนดปิดรับ ผลจับสลาก CD ในอดีตและคอนเสิร์ตในอดีตของศิลปิน SM 🩷",
+    unofficial: "ปฏิทินแฟนเมดอย่างไม่เป็นทางการ (ไม่ใช่ทางการของ SM Entertainment)",
+    loading: "กำลังโหลด…",
+    loadError: "โหลดไม่สำเร็จ กรุณารีโหลดหน้า",
+    footerNote: "หน้านี้เป็นปฏิทินแฟนเมดอย่างไม่เป็นทางการ กำหนดการอาจเปลี่ยนแปลง โปรดตรวจสอบข้อมูลทางการก่อนสมัครหรือเข้าร่วมเสมอ",
+    updated: "อัปเดตข้อมูล: {date}",
+    langLabel: "เลือกภาษา",
+    nextEventAria: "กำหนดการถัดไป",
+    catToday: "{cat} — วันนี้!",
+    catUntil: "จนถึง{cat}",
+    viewCalendar: "ดูในปฏิทิน",
+    birthdayToday: "🎂 วันเกิดวันนี้!",
+    nextBirthdayUntil: "D-DAY — จนถึงวันเกิดถัดไป",
+    nextBirthday: "วันเกิดถัดไป",
+    todayWord: "วันนี้",
+    todayIsWhat: "📅 วันนี้มีอะไร? ({date})",
+    todayIsWhatAria: "วันนี้มีอะไร",
+    todayHead: "วันนี้",
+    pastTodayHead: "วันนี้ในอดีต",
+    noneToday: "วันนี้ไม่มี",
+    nonePastToday: "วันนี้ในอดีตไม่มี",
+    birthdayLine: "วันเกิดของ {name} ({group}) · {age}",
+    releasedToday: "💿 {title} (วางจำหน่ายวันนี้)",
+    heldToday: "🎤 {group} “{title}”{note} (จัดวันนี้)",
+    releasedAnniv: "▶ 💿 {title} (วางจำหน่ายปี {y} · ครบรอบ {n} ปี)",
+    heldYearsAgo: "▶ 🎤 {group} “{title}”{note} (จัดปี {y} · {n} ปีที่แล้ว)",
+    ytSearch: "ค้นหา YouTube",
+    ytViewAria: "ดู {title} บน YouTube",
+    ytSearchAria: "ค้นหา {title} บน YouTube",
+    nextBirthdayNote: "วันเกิดถัดไปคือ {name} ({date} · D-{n})",
+    nextEventNote: "กำหนดการถัดไปคือ “{title}” ({date} · D-{n})",
+    noteEnd: "",
+    deadlineAlert: "⏰ แจ้งเตือนกำหนดปิดรับ",
+    deadlineAlertAria: "แจ้งเตือนกำหนดปิดรับ",
+    noDeadlines: "ไม่มีกำหนดปิดรับเร็ว ๆ นี้",
+    deadlineToday: "🔔 ปิดรับวันนี้!",
+    deadlineTomorrow: "🔔 ปิดรับพรุ่งนี้!",
+    lotteryHead: "🎟 ผลจับสลากเร็ว ๆ นี้",
+    lotteryAria: "ผลจับสลากเร็ว ๆ นี้",
+    noLottery: "ไม่มีผลจับสลากเร็ว ๆ นี้",
+    announceToday: "ประกาศวันนี้!",
+    announceTomorrow: "ประกาศพรุ่งนี้!",
+    daysLeft: "D-{n} (เหลืออีก {n} วัน)",
+    searchLabel: "ค้นหา (ศิลปิน CD คอนเสิร์ต กำหนดการ)",
+    searchPlaceholder: "ค้นหาด้วยชื่อ ชื่อผลงาน หรือชื่อคอนเสิร์ต (เช่น XngHan, Waste No Time, SMTOWN)",
+    notFound: "ไม่พบผลลัพธ์",
+    all: "ทั้งหมด",
+    groupFilterAria: "กรองตามกลุ่ม",
+    catFilterAria: "กรองตามหมวดหมู่",
+    prevYear: "ปีก่อนหน้า",
+    prevMonth: "เดือนก่อนหน้า",
+    nextMonth: "เดือนถัดไป",
+    nextYear: "ปีถัดไป",
+    selectYear: "เลือกปี",
+    yearOption: "{y}",
+    monthTitle: "{month}",
+    calendarAria: "ปฏิทินรายเดือน",
+    dayAria: "{date}{bd}{ev}",
+    dayAriaBd: " วันเกิด: {list}",
+    dayAriaEv: " กำหนดการ {n} รายการ",
+    morePeople: "+อีก {n} คน",
+    moreEvents: "+{n} กำหนดการ",
+    sourcePast: "เปิดแหล่งที่มา (Wikipedia ฯลฯ)",
+    sourceLink: "เปิดลิงก์แหล่งที่มา",
+    releasedIn: "วางจำหน่ายปี {y}",
+    heldIn: "จัดปี {y}",
+    annivYears: " · ครบรอบ {n} ปีในปี {year}",
+    yearsAgoIn: " · {n} ปีก่อนปี {year}",
+    thisYearRelease: " · วางจำหน่ายปีนี้",
+    thisYearHeld: " · จัดปีนี้",
+    detailAria: "รายละเอียดวันที่เลือก",
+    dateCount: "{date} ({n} รายการ)",
+    noDetail: "วันนี้ไม่มีวันเกิดหรือกำหนดการ",
+    born: "เกิด {date}",
+    source: "แหล่งที่มา: {label}",
+    upcomingBirthdays: "วันเกิดที่กำลังจะมาถึง",
+    upcomingEvents: "กำหนดการที่กำลังจะมาถึง (คอนเสิร์ต วางจำหน่าย อีเวนต์วางจำหน่าย ปิดรับ ผลจับสลาก ออกอากาศ)",
+    noUpcomingEvents: "ไม่มีกำหนดการที่กำลังจะมาถึง",
+    membersTitle: "แนะนำสมาชิก (พร้อมรูปและคำอธิบาย)",
+    memberNote: "รูปภาพแสดงเฉพาะสมาชิกที่ยืนยันจากเว็บไซต์ทางการ (เช่น โปรไฟล์ทางการญี่ปุ่น) และ Instagram ทางการ (ส่วนตัวและกลุ่ม) สมาชิกที่ลงทุกคนมีรูป แตะ “Instagram” ในการ์ดแต่ละใบเพื่อเปิดบัญชีทางการ",
+    photosLoading: "กำลังโหลดรูป…",
+    peopleCount: " ({n} คน)",
+    officialPhotoAlt: "รูปทางการของ {name}",
+    memberPhotoAlt: "รูปของ {name} ที่ยืนยันจาก Instagram ทางการ ฯลฯ",
+    aboutTitle: "ขอบเขตและแหล่งที่มา",
+    ageTurns: "อายุครบ {age} ปีในปี {year}",
+    ageShort: "{age} ปี",
+    formerMember: "อดีตสมาชิก",
+    categories: { all: "ทั้งหมด", birthday: "🎂 วันเกิด", concert: "🎤 คอนเสิร์ต", release: "💿 วางจำหน่าย", releaseEvent: "🤝 อีเวนต์วางจำหน่าย", deadline: "⏰ ปิดรับ", broadcast: "📺 ออกอากาศ/สตรีม", lottery: "🎟 ผลจับสลาก", pastRelease: "💿 วางจำหน่ายในอดีต", pastConcert: "🎤 คอนเสิร์ตในอดีต", other: "📌 อื่น ๆ" },
+  },
+  id: {
+    intro: "Kalender ulang tahun, konser, rilis, acara rilis, tenggat, hasil undian, CD lama, dan konser lama artis SM 🩷",
+    unofficial: "Kalender penggemar tidak resmi (bukan resmi dari SM Entertainment)",
+    loading: "Memuat…",
+    loadError: "Gagal memuat. Silakan muat ulang halaman.",
+    footerNote: "Halaman ini adalah kalender tidak resmi buatan penggemar. Jadwal dapat berubah, jadi selalu periksa informasi resmi sebelum mendaftar atau hadir.",
+    updated: "Data diperbarui: {date}",
+    langLabel: "Pilih bahasa",
+    nextEventAria: "Jadwal berikutnya",
+    catToday: "{cat} — hari ini!",
+    catUntil: "Menuju {cat}",
+    viewCalendar: "Lihat di kalender",
+    birthdayToday: "🎂 Ulang tahun hari ini!",
+    nextBirthdayUntil: "D-DAY — menuju ulang tahun berikutnya",
+    nextBirthday: "Ulang tahun berikutnya",
+    todayWord: "Hari ini",
+    todayIsWhat: "📅 Ada apa hari ini? ({date})",
+    todayIsWhatAria: "Ada apa hari ini",
+    todayHead: "Hari ini",
+    pastTodayHead: "Hari ini di masa lalu",
+    noneToday: "Tidak ada hari ini",
+    nonePastToday: "Tidak ada pada hari ini di masa lalu",
+    birthdayLine: "Ulang tahun {name} ({group}) · {age}",
+    releasedToday: "💿 {title} (rilis hari ini)",
+    heldToday: "🎤 {group} “{title}”{note} (diadakan hari ini)",
+    releasedAnniv: "▶ 💿 {title} (rilis tahun {y} · peringatan {n} tahun)",
+    heldYearsAgo: "▶ 🎤 {group} “{title}”{note} (diadakan tahun {y} · {n} tahun lalu)",
+    ytSearch: "Pencarian YouTube",
+    ytViewAria: "Tonton {title} di YouTube",
+    ytSearchAria: "Cari {title} di YouTube",
+    nextBirthdayNote: "Ulang tahun berikutnya adalah {name} ({date} · D-{n})",
+    nextEventNote: "jadwal berikutnya adalah “{title}” ({date} · D-{n})",
+    noteEnd: ".",
+    deadlineAlert: "⏰ Peringatan tenggat",
+    deadlineAlertAria: "Peringatan tenggat",
+    noDeadlines: "Tidak ada tenggat dalam waktu dekat",
+    deadlineToday: "🔔 Tenggat hari ini!",
+    deadlineTomorrow: "🔔 Tenggat besok!",
+    lotteryHead: "🎟 Hasil undian terdekat",
+    lotteryAria: "Hasil undian terdekat",
+    noLottery: "Tidak ada hasil undian dalam waktu dekat",
+    announceToday: "Diumumkan hari ini!",
+    announceTomorrow: "Diumumkan besok!",
+    daysLeft: "D-{n} ({n} hari lagi)",
+    searchLabel: "Cari (artis, CD, konser, jadwal)",
+    searchPlaceholder: "Cari berdasarkan nama, judul, atau konser (mis. XngHan, Waste No Time, SMTOWN)",
+    notFound: "Tidak ditemukan",
+    all: "Semua",
+    groupFilterAria: "Filter berdasarkan grup",
+    catFilterAria: "Filter berdasarkan kategori",
+    prevYear: "Tahun sebelumnya",
+    prevMonth: "Bulan sebelumnya",
+    nextMonth: "Bulan berikutnya",
+    nextYear: "Tahun berikutnya",
+    selectYear: "Pilih tahun",
+    yearOption: "{y}",
+    monthTitle: "{month}",
+    calendarAria: "Kalender bulanan",
+    dayAria: "{date}{bd}{ev}",
+    dayAriaBd: " Ulang tahun: {list}",
+    dayAriaEv: " {n} jadwal",
+    morePeople: "+{n} orang lagi",
+    moreEvents: "+{n} jadwal",
+    sourcePast: "Buka sumber (Wikipedia dll.)",
+    sourceLink: "Buka tautan sumber",
+    releasedIn: "Rilis tahun {y}",
+    heldIn: "Diadakan tahun {y}",
+    annivYears: " · peringatan {n} tahun pada {year}",
+    yearsAgoIn: " · {n} tahun sebelum {year}",
+    thisYearRelease: " · rilis tahun ini",
+    thisYearHeld: " · diadakan tahun ini",
+    detailAria: "Detail hari yang dipilih",
+    dateCount: "{date} ({n})",
+    noDetail: "Tidak ada ulang tahun atau jadwal pada hari ini",
+    born: "Lahir {date}",
+    source: "Sumber: {label}",
+    upcomingBirthdays: "Ulang tahun mendatang",
+    upcomingEvents: "Jadwal mendatang (konser, rilis, acara rilis, tenggat, hasil undian, siaran)",
+    noUpcomingEvents: "Tidak ada jadwal mendatang",
+    membersTitle: "Profil anggota (foto & deskripsi)",
+    memberNote: "Foto hanya ditampilkan untuk anggota yang terkonfirmasi melalui situs resmi (seperti profil resmi Jepang) dan Instagram resmi (pribadi dan grup). Semua anggota yang tercantum memiliki foto. Ketuk “Instagram” pada setiap kartu untuk membuka akun resmi.",
+    photosLoading: "Memuat foto…",
+    peopleCount: " ({n} anggota)",
+    officialPhotoAlt: "Foto resmi {name}",
+    memberPhotoAlt: "Foto {name} yang terkonfirmasi di Instagram resmi dll.",
+    aboutTitle: "Cakupan dan sumber",
+    ageTurns: "Berusia {age} tahun pada {year}",
+    ageShort: "{age} tahun",
+    formerMember: "mantan anggota",
+    categories: { all: "Semua", birthday: "🎂 Ulang tahun", concert: "🎤 Konser", release: "💿 Rilis", releaseEvent: "🤝 Acara rilis", deadline: "⏰ Tenggat", broadcast: "📺 Siaran / streaming", lottery: "🎟 Hasil undian", pastRelease: "💿 Rilis lama", pastConcert: "🎤 Konser lama", other: "📌 Lainnya" },
+  },
+};
+
+const WEEK_I18N = {
+  ja: ["日", "月", "火", "水", "木", "金", "土"],
+  en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+  ko: ["일", "월", "화", "수", "목", "금", "토"],
+  zh: ["周日", "周一", "周二", "周三", "周四", "周五", "周六"],
+  th: ["อา.", "จ.", "อ.", "พ.", "พฤ.", "ศ.", "ส."],
+  id: ["Min", "Sen", "Sel", "Rab", "Kam", "Jum", "Sab"],
+};
+const MONTH_I18N = {
+  en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  th: ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
+  id: ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"],
+};
+const GROUP_I18N = {
+  "東方神起": { en: "TVXQ", ko: "동방신기", zh: "东方神起", th: "TVXQ", id: "TVXQ" },
+  "少女時代": { en: "Girls' Generation", ko: "소녀시대", zh: "少女时代", th: "Girls' Generation", id: "Girls' Generation" },
+};
+
+function t(key, params) {
+  let s = (I18N[LANG] && I18N[LANG][key]) || I18N.ja[key] || key;
+  if (params) for (const [k, v] of Object.entries(params)) s = s.split(`{${k}}`).join(String(v));
+  return s;
+}
+const nameOf = (a) => (LANG === "ja" ? a.nameJa : a.nameEn);
+function groupLabelLoc(label) {
+  if (!label || LANG === "ja") return label || "";
+  let s = label;
+  for (const [ja, map] of Object.entries(GROUP_I18N)) s = s.split(ja).join(map[LANG] || ja);
+  s = s.split("（元メンバー）").join(` (${t("formerMember")})`);
+  s = s.split("元メンバー").join(t("formerMember"));
+  s = s.split("NCT全体").join("NCT");
+  return s;
+}
+function fmtDateLoc(y, m, d) {
+  const wd = WEEK_I18N[LANG][new Date(y, m - 1, d).getDay()];
+  if (LANG === "ja") return `${y}年${m}月${d}日（${wd}）`;
+  if (LANG === "ko") return `${y}년 ${m}월 ${d}일 (${wd})`;
+  if (LANG === "zh") return `${y}年${m}月${d}日（${wd}）`;
+  if (LANG === "en") return `${MONTH_I18N.en[m - 1].slice(0, 3)} ${d}, ${y} (${wd})`;
+  if (LANG === "th") return `${d} ${MONTH_I18N.th[m - 1]} ${y} (${wd})`;
+  return `${d} ${MONTH_I18N.id[m - 1]} ${y} (${wd})`;
+}
+function fmtMonthDayLoc(m, d) {
+  if (LANG === "ja") return `${m}月${d}日`;
+  if (LANG === "ko") return `${m}월 ${d}일`;
+  if (LANG === "zh") return `${m}月${d}日`;
+  if (LANG === "en") return `${MONTH_I18N.en[m - 1].slice(0, 3)} ${d}`;
+  if (LANG === "th") return `${d} ${MONTH_I18N.th[m - 1]}`;
+  return `${d} ${MONTH_I18N.id[m - 1]}`;
+}
+function applyStaticLang() {
+  document.documentElement.lang = LANG === "zh" ? "zh-CN" : LANG;
+  document.getElementById("intro").textContent = t("intro");
+  document.getElementById("unofficial").textContent = t("unofficial");
+  document.getElementById("footer-note").textContent = t("footerNote");
+  const sel = document.getElementById("lang-select");
+  if (sel) { sel.value = LANG; sel.setAttribute("aria-label", t("langLabel")); }
+  const loading = document.getElementById("loading");
+  if (loading) loading.textContent = t("loading");
+  if (DATA && DATA.generatedAt) {
+    const dt = new Date(DATA.generatedAt);
+    document.getElementById("updated").textContent =
+      t("updated", { date: fmtDateLoc(dt.getFullYear(), dt.getMonth() + 1, dt.getDate()) });
+  }
+}
+
+const DESC_I18N = {"H.O.T.出身のソロシンガー。SMの理事も務める大先輩。": {"en": "Solo singer from H.O.T. A respected senior who also serves as a director at SM.", "ko": "H.O.T. 출신 솔로 가수. SM 이사도 맡고 있는 대선배.", "zh": "出身于H.O.T.的Solo歌手。也是SM理事，受人尊敬的大前辈。", "th": "นักร้องเดี่ยวจาก H.O.T. รุ่นพี่ใหญ่ที่ยังเป็นกรรมการของ SM ด้วย", "id": "Penyanyi solo dari H.O.T. Senior besar yang juga menjabat sebagai direktur SM."}, "東方神起のリーダー。キレのあるダンスと情熱的なステージが魅力。": {"en": "Leader of TVXQ. Known for his sharp dance moves and passionate stage performances.", "ko": "동방신기의 리더. 절도 있는 춤과 열정적인 무대가 매력.", "zh": "TVXQ的队长。以利落的舞蹈和热情的舞台魅力著称。", "th": "หัวหน้าวง TVXQ เสน่ห์อยู่ที่การเต้นที่คมชัดและเวทีที่เต็มไปด้วยพลัง", "id": "Leader TVXQ. Dikenal dengan tarian yang tajam dan penampilan panggung yang penuh semangat."}, "アジアの歌姫。2000年デビュー、日本でも長年トップを走るソロアーティスト。": {"en": "The diva of Asia. Debuted in 2000, a solo artist who has stayed at the top in Japan for many years.", "ko": "아시아의 가희. 2000년 데뷔해 일본에서도 오랫동안 정상을 달리는 솔로 아티스트.", "zh": "亚洲歌姬。2000年出道，在日本也多年位居顶尖的Solo歌手。", "th": "ดีว่าแห่งเอเชีย เดบิวต์ในปี 2000 ศิลปินเดี่ยวที่ยืนอยู่แถวหน้าในญี่ปุ่นมายาวนาน", "id": "Diva Asia. Debut pada 2000, artis solo yang telah lama berada di puncak di Jepang."}, "東方神起のメインボーカル。高音の伸びと知的なトークが魅力。": {"en": "Main vocalist of TVXQ. Charms with his soaring high notes and intelligent talk.", "ko": "동방신기의 메인보컬. 시원하게 뻗는 고음과 지적인 토크가 매력.", "zh": "TVXQ的主唱。以通透的高音和睿智的谈吐为魅力。", "th": "นักร้องนำของ TVXQ เสน่ห์อยู่ที่เสียงสูงที่กังวานและการพูดที่ฉลาด", "id": "Vokalis utama TVXQ. Memikat dengan nada tinggi yang melengking dan obrolan yang cerdas."}, "SUPER JUNIORのリーダー。MCとしても活躍する「特様」。": {"en": "Leader of SUPER JUNIOR. Also active as an MC, known as \"Teuk-sama.\"", "ko": "SUPER JUNIOR의 리더. MC로도 활약하는 '특님'.", "zh": "SUPER JUNIOR的队长。也活跃于MC界，被称为“特大人”。", "th": "หัวหน้าวง SUPER JUNIOR เป็นพิธีกรด้วย รู้จักกันในชื่อ \"ทึกซามะ\"", "id": "Leader SUPER JUNIOR. Juga aktif sebagai MC, dikenal sebagai \"Teuk-sama.\""}, "宇宙大スター。バラエティでも大活躍のムードメーカー。": {"en": "The universe's biggest star. A mood maker who shines in variety shows too.", "ko": "우주대스타. 예능에서도 대활약하는 분위기 메이커.", "zh": "宇宙大明星。在综艺中也大放异彩的气氛制造者。", "th": "ซูเปอร์สตาร์แห่งจักรวาล ตัวสร้างบรรยากาศที่โดดเด่นในรายการวาไรตี้ด้วย", "id": "Bintang terbesar di alam semesta. Pembawa suasana yang juga bersinar di acara varietas."}, "SUPER JUNIORのメインボーカル。情感豊かな歌声でソロ活動も。": {"en": "Main vocalist of SUPER JUNIOR. Also active solo with his emotive singing voice.", "ko": "SUPER JUNIOR의 메인보컬. 감성 풍부한 목소리로 솔로 활동도 한다.", "zh": "SUPER JUNIOR的主唱。以情感丰富的歌声展开Solo活动。", "th": "นักร้องนำของ SUPER JUNIOR มีผลงานเดี่ยวด้วยเสียงร้องที่เต็มไปด้วยอารมณ์", "id": "Vokalis utama SUPER JUNIOR. Juga aktif solo dengan suara nyanyian yang penuh emosi."}, "ダンスとバラエティの達人。演出・映像制作も手がける。": {"en": "Master of dance and variety. Also works in directing and video production.", "ko": "춤과 예능의 달인. 연출·영상 제작도 맡는다.", "zh": "舞蹈与综艺达人。也从事演出和影像制作。", "th": "ปรมาจารย์ด้านการเต้นและวาไรตี้ ยังทำงานด้านการกำกับและผลิตวิดีโอด้วย", "id": "Ahli tari dan varietas. Juga bekerja di bidang penyutradaraan dan produksi video."}, "メインダンサー。SUPER JUNIOR-D&Eとしても活動。": {"en": "Main dancer. Also active as part of SUPER JUNIOR-D&E.", "ko": "메인댄서. SUPER JUNIOR-D&E로도 활동한다.", "zh": "主舞。也作为SUPER JUNIOR-D&E成员活动。", "th": "นักเต้นหลัก ยังทำกิจกรรมใน SUPER JUNIOR-D&E ด้วย", "id": "Penari utama. Juga aktif sebagai bagian dari SUPER JUNIOR-D&E."}, "作詞作曲も手がけるビジュアル担当。D&Eとしても活動。": {"en": "The visual who also writes and composes songs. Also active in D&E.", "ko": "작사·작곡도 하는 비주얼 담당. D&E로도 활동한다.", "zh": "负责颜值，也参与作词作曲。也作为D&E成员活动。", "th": "วิชวลที่แต่งเพลงและเขียนเนื้อเพลงด้วย ยังทำกิจกรรมใน D&E", "id": "Visual yang juga menulis dan mengomposisi lagu. Juga aktif di D&E."}, "俳優としても活躍。端正なルックスと紳士的な佇まい。": {"en": "Also active as an actor. Known for his refined looks and gentlemanly presence.", "ko": "배우로도 활약. 단정한 외모와 신사적인 분위기가 매력.", "zh": "也作为演员活跃。拥有端正的外貌和绅士的气质。", "th": "เป็นนักแสดงด้วย โดดเด่นด้วยรูปลักษณ์ที่เรียบร้อยและบุคลิกสุภาพบุรุษ", "id": "Juga aktif sebagai aktor. Dikenal dengan penampilan rapi dan pembawaan gentleman."}, "メインボーカル。ミュージカルでも活躍する歌声の持ち主。": {"en": "Main vocalist. A singing voice that also shines in musicals.", "ko": "메인보컬. 뮤지컬에서도 활약하는 가창력의 소유자.", "zh": "主唱。拥有在音乐剧中也大放异彩的歌声。", "th": "นักร้องนำ เจ้าของเสียงร้องที่โดดเด่นในละครเพลงด้วย", "id": "Vokalis utama. Pemilik suara nyanyian yang juga bersinar di musikal."}, "メインボーカルでマンネ。バラードの貴公子、ソロ活動も活発。": {"en": "Main vocalist and maknae. The prince of ballads, also active as a soloist.", "ko": "메인보컬이자 막내. 발라드의 귀공자, 솔로 활동도 활발하다.", "zh": "主唱兼忙内。抒情曲贵公子，Solo活动也很活跃。", "th": "นักร้องนำและมักเน่ เจ้าชายแห่งเพลงบัลลาด มีผลงานเดี่ยวอย่างต่อเนื่อง", "id": "Vokalis utama dan maknae. Pangeran balada, juga aktif sebagai solois."}, "少女時代のリーダーでメインボーカル。ソロでも絶大な人気。": {"en": "Leader and main vocalist of Girls' Generation. Immensely popular as a soloist too.", "ko": "소녀시대의 리더이자 메인보컬. 솔로로도 절대적인 인기를 자랑한다.", "zh": "少女时代的队长兼主唱。Solo活动也拥有超高人气。", "th": "หัวหน้าวงและนักร้องนำของ Girls' Generation ได้รับความนิยมอย่างมากในฐานะศิลปินเดี่ยวด้วย", "id": "Leader dan vokalis utama Girls' Generation. Sangat populer juga sebagai solois."}, "明るい笑顔と安定した歌声。バラエティでも人気。": {"en": "Bright smile and stable singing voice. Popular in variety shows too.", "ko": "밝은 미소와 안정적인 가창력. 예능에서도 인기.", "zh": "明亮的笑容和稳定的歌声。在综艺中也很受欢迎。", "th": "รอยยิ้มสดใสและเสียงร้องที่มั่นคง เป็นที่นิยมในรายการวาไรตี้ด้วย", "id": "Senyum cerah dan suara nyanyian yang stabil. Populer juga di acara varietas."}, "アメリカ出身。パワフルな歌声と明るいキャラクター。": {"en": "From the United States. Powerful vocals and a bright personality.", "ko": "미국 출신. 파워풀한 가창력과 밝은 캐릭터.", "zh": "来自美国。拥有充满力量的歌声和开朗的性格。", "th": "มาจากสหรัฐอเมริกา เสียงร้องทรงพลังและบุคลิกสดใส", "id": "Berasal dari Amerika Serikat. Vokal yang kuat dan kepribadian yang cerah."}, "少女時代のダンスクイーン。DJ HYOとしても活動。": {"en": "Dance queen of Girls' Generation. Also active as DJ HYO.", "ko": "소녀시대의 댄스 퀸. DJ HYO로도 활동한다.", "zh": "少女时代的舞蹈女王。也以DJ HYO的身份活动。", "th": "ราชินีนักเต้นของ Girls' Generation ยังทำกิจกรรมในชื่อ DJ HYO ด้วย", "id": "Ratu tari Girls' Generation. Juga aktif sebagai DJ HYO."}, "女優としても活躍。健康的な魅力とダンスが持ち味。": {"en": "Also active as an actress. Known for her healthy charm and dancing.", "ko": "배우로도 활약. 건강한 매력과 춤이 강점.", "zh": "也作为演员活跃。以健康活力的魅力和舞蹈见长。", "th": "เป็นนักแสดงด้วย เสน่ห์สุขภาพดีและการเต้นคือจุดเด่น", "id": "Juga aktif sebagai aktris. Dikenal dengan pesona sehat dan tariannya."}, "日本語も堪能な女優。モデルとしても活躍。": {"en": "Actress fluent in Japanese. Also active as a model.", "ko": "일본어도 능숙한 배우. 모델로도 활약한다.", "zh": "精通日语的演员。也作为模特活跃。", "th": "นักแสดงที่พูดภาษาญี่ปุ่นได้คล่อง เป็นนางแบบด้วย", "id": "Aktris yang fasih berbahasa Jepang. Juga aktif sebagai model."}, "少女時代のセンター。女優として数々の主演作を持つ。": {"en": "Center of Girls' Generation. An actress with many leading roles.", "ko": "소녀시대의 센터. 배우로서 수많은 주연작을 보유.", "zh": "少女时代的中心。作为演员拥有众多主演作品。", "th": "เซ็นเตอร์ของ Girls' Generation นักแสดงที่มีผลงานนำมากมาย", "id": "Center Girls' Generation. Aktris dengan banyak peran utama."}, "マンネでメインボーカル。ミュージカル・ドラマでも活躍。": {"en": "Maknae and main vocalist. Also active in musicals and dramas.", "ko": "막내이자 메인보컬. 뮤지컬·드라마에서도 활약한다.", "zh": "忙内兼主唱。在音乐剧和电视剧中也活跃。", "th": "มักเน่และนักร้องนำ โดดเด่นในละครเพลงและละครโทรทัศน์ด้วย", "id": "Maknae dan vokalis utama. Juga aktif di musikal dan drama."}, "SHINeeのリーダー。温かく柔らかい歌声の持ち主。": {"en": "Leader of SHINee. Owner of a warm, soft singing voice.", "ko": "SHINee의 리더. 따뜻하고 부드러운 목소리의 소유자.", "zh": "SHINee的队长。拥有温暖柔和的歌声。", "th": "หัวหน้าวง SHINee เจ้าของเสียงร้องที่อบอุ่นและนุ่มนวล", "id": "Leader SHINee. Pemilik suara nyanyian yang hangat dan lembut."}, "ラップ・ダンス・ファッションまでこなす万能型。日本語も堪能。": {"en": "All-rounder who masters rap, dance, and fashion. Fluent in Japanese too.", "ko": "랩·춤·패션까지 소화하는 만능형. 일본어도 능숙하다.", "zh": "精通说唱、舞蹈与时尚的全能型。日语也很流利。", "th": "ศิลปินรอบด้านที่เก่งทั้งแร็ป เต้น และแฟชั่น พูดภาษาญี่ปุ่นได้คล่องด้วย", "id": "Serba bisa yang menguasai rap, tari, dan fashion. Fasih berbahasa Jepang juga."}, "SHINeeのメインボーカル。作詞作曲も手がけた、永遠のメンバー。": {"en": "Main vocalist of SHINee. Also wrote and composed songs; an eternal member.", "ko": "SHINee의 메인보컬. 작사·작곡도 했던, 영원한 멤버.", "zh": "SHINee的主唱。也曾参与作词作曲，是永远的成员。", "th": "นักร้องนำของ SHINee เคยแต่งเพลงและเขียนเนื้อเพลง เป็นสมาชิกตลอดกาล", "id": "Vokalis utama SHINee. Juga menulis dan mengomposisi lagu; anggota abadi."}, "スポーツ万能で俳優としても活躍。情熱的な「炎のカリスマ」。": {"en": "Athletic and active as an actor. The passionate \"Flaming Charisma.\"", "ko": "스포츠 만능에 배우로도 활약. 열정적인 '불꽃 카리스마'.", "zh": "运动全能，也作为演员活跃。充满热情的“火焰魅力”。", "th": "เก่งกีฬาและเป็นนักแสดงด้วย \"เสน่ห์เปลวเพลิง\" ที่เต็มไปด้วยพลัง", "id": "Atletis dan aktif sebagai aktor. \"Karisma Api\" yang penuh semangat."}, "マンネでメインダンサー。ソロでも唯一無二の世界観を築く。": {"en": "Maknae and main dancer. Builds a one-of-a-kind world as a soloist too.", "ko": "막내이자 메인댄서. 솔로로도 유일무이한 세계관을 구축한다.", "zh": "忙内兼主舞。Solo活动也构建了独一无二的世界观。", "th": "มักเน่และนักเต้นหลัก สร้างโลกที่มีเอกลักษณ์เฉพาะตัวในฐานะศิลปินเดี่ยวด้วย", "id": "Maknae dan penari utama. Membangun dunia yang unik sebagai solois juga."}, "EXOの最年長。童顔とパワフルなダンスのギャップが魅力。": {"en": "Oldest member of EXO. Charms with the gap between his youthful face and powerful dance.", "ko": "EXO의 맏형. 동안과 파워풀한 춤의 반전이 매력.", "zh": "EXO的大哥。童颜与充满力量的舞蹈形成反差魅力。", "th": "สมาชิกที่อายุมากที่สุดของ EXO เสน่ห์อยู่ที่ความต่างระหว่างใบหน้าเด็กและการเต้นที่ทรงพลัง", "id": "Anggota tertua EXO. Memikat dengan kontras wajah awet muda dan tarian yang kuat."}, "EXOのリーダー。ミュージカル・ドラマでも活躍。": {"en": "Leader of EXO. Also active in musicals and dramas.", "ko": "EXO의 리더. 뮤지컬·드라마에서도 활약한다.", "zh": "EXO的队长。在音乐剧和电视剧中也活跃。", "th": "หัวหน้าวง EXO โดดเด่นในละครเพลงและละครโทรทัศน์ด้วย", "id": "Leader EXO. Juga aktif di musikal dan drama."}, "f(x)のリーダーでメインダンサー。中国出身、女優としても活躍。": {"en": "Leader and main dancer of f(x). From China, also active as an actress.", "ko": "f(x)의 리더이자 메인댄서. 중국 출신으로 배우로도 활약한다.", "zh": "f(x)的队长兼主舞。来自中国，也作为演员活跃。", "th": "หัวหน้าวงและนักเต้นหลักของ f(x) มาจากจีน เป็นนักแสดงด้วย", "id": "Leader dan penari utama f(x). Berasal dari Tiongkok, juga aktif sebagai aktris."}, "アメリカ出身のメインラッパー。ボーイッシュな魅力と明るい性格。": {"en": "Main rapper from the United States. Boyish charm and a bright personality.", "ko": "미국 출신 메인래퍼. 보이시한 매력과 밝은 성격.", "zh": "来自美国的主说唱。拥有帅气中性的魅力和开朗的性格。", "th": "แร็ปเปอร์หลักจากสหรัฐอเมริกา เสน่ห์แบบบอยอิชและนิสัยสดใส", "id": "Rapper utama dari Amerika Serikat. Pesona boyish dan kepribadian yang cerah."}, "f(x)のメインボーカル。ミュージカルでも活躍する歌唱力。": {"en": "Main vocalist of f(x), with singing skills that shine in musicals too.", "ko": "f(x)의 메인보컬. 뮤지컬에서도 활약하는 가창력.", "zh": "f(x)的主唱，歌唱实力在音乐剧中也大放异彩。", "th": "นักร้องหลักของ f(x) เสียงร้องโดดเด่นแม้ในละครเพลง", "id": "Vokalis utama f(x), kemampuan bernyanyinya juga bersinar di musikal."}, "f(x)のビジュアル担当。子役出身で女優としても活躍した、永遠のメンバー。": {"en": "f(x)'s visual, a former child actress who also shone as an actress — an eternal member.", "ko": "f(x)의 비주얼 담당. 아역 출신으로 배우로도 활약한 영원한 멤버.", "zh": "f(x)的门面担当，童星出身、作为演员也活跃的永恒成员。", "th": "วิชวลของ f(x) อดีตนักแสดงเด็กที่โดดเด่นในฐานะนักแสดง สมาชิกตลอดกาล", "id": "Visual f(x), mantan aktris cilik yang juga bersinar sebagai aktris — anggota abadi."}, "アメリカ出身でセンター。少女時代ジェシカの妹、女優としても活躍。": {"en": "American-born center, younger sister of Girls' Generation's Jessica, also active as an actress.", "ko": "미국 출신 센터. 소녀시대 제시카의 동생, 배우로도 활약 중.", "zh": "美国出身的C位，少女时代Jessica的妹妹，也作为演员活跃。", "th": "เซ็นเตอร์จากอเมริกา น้องสาวของเจสสิก้า Girls' Generation และเป็นนักแสดงด้วย", "id": "Center asal Amerika, adik Jessica Girls' Generation, juga aktif sebagai aktris."}, "中国出身のメインダンサー。ソロ・プロデューサーとしても活動。": {"en": "Chinese main dancer, also active as a soloist and producer.", "ko": "중국 출신 메인댄서. 솔로와 프로듀서로도 활동 중.", "zh": "中国出身的主舞，也作为solo歌手和制作人活动。", "th": "นักเต้นหลักจากจีน ทำงานทั้งโซโลและโปรดิวเซอร์", "id": "Penari utama asal Tiongkok, juga aktif sebagai solois dan produser."}, "メインボーカル。ソロでもミリオンセラーを記録する人気。": {"en": "Main vocalist whose solo releases are million-sellers.", "ko": "메인보컬. 솔로에서도 밀리언셀러를 기록하는 인기.", "zh": "主唱，solo作品也创下百万销量的超人气。", "th": "นักร้องหลัก ความนิยมระดับที่ผลงานโซโลขายได้ล้านแผ่น", "id": "Vokalis utama, sangat populer hingga karya solonya terjual sejuta kopi."}, "メインボーカル。高音の美しさで知られる歌唱力。": {"en": "Main vocalist known for beautiful high notes.", "ko": "메인보컬. 아름다운 고음으로 알려진 가창력.", "zh": "主唱，以优美的高音闻名的歌唱实力。", "th": "นักร้องหลัก เสียงร้องที่ขึ้นชื่อเรื่องเสียงสูงอันไพเราะ", "id": "Vokalis utama yang dikenal dengan nada tingginya yang indah."}, "ラッパーで作詞作曲も。ギターやドラムもこなす音楽家。": {"en": "Rapper and songwriter who also plays guitar and drums.", "ko": "래퍼이자 작사·작곡도 하는, 기타와 드럼까지 다루는 음악가.", "zh": "Rapper兼词曲作者，还会弹吉他和打鼓的音乐人。", "th": "แร็ปเปอร์และนักแต่งเพลง เล่นกีตาร์และกลองได้ด้วย", "id": "Rapper dan penulis lagu yang juga bisa bermain gitar dan drum."}, "メインボーカルで俳優としても高く評価される演技派。": {"en": "Main vocalist and highly acclaimed actor.", "ko": "메인보컬이자 배우로도 높은 평가를 받는 연기파.", "zh": "主唱，作为演员也备受好评的演技派。", "th": "นักร้องหลักและนักแสดงที่ได้รับคำชมด้านการแสดง", "id": "Vokalis utama dan aktor yang dipuji karena kemampuan aktingnya."}, "メインダンサー。圧倒的な表現力で「ダンスの神」と称される。": {"en": "Main dancer called the \"god of dance\" for overwhelming expressiveness.", "ko": "메인댄서. 압도적인 표현력으로 '춤의 신'이라 불린다.", "zh": "主舞，以压倒性的表现力被称为“舞蹈之神”。", "th": "นักเต้นหลัก ได้รับการขนานนามว่า \"เทพแห่งการเต้น\" ด้วยการแสดงออกที่ทรงพลัง", "id": "Penari utama yang dijuluki \"dewa tari\" karena ekspresinya yang luar biasa."}, "EXOのマンネ。モデル・俳優としても活躍。": {"en": "EXO's maknae, also active as a model and actor.", "ko": "EXO의 막내. 모델과 배우로도 활약 중.", "zh": "EXO的忙内，也作为模特和演员活跃。", "th": "มักเน่ของ EXO ทำงานทั้งนายแบบและนักแสดง", "id": "Maknae EXO, juga aktif sebagai model dan aktor."}, "Red Velvetのリーダー。圧倒的なビジュアルで知られる。": {"en": "Leader of Red Velvet, known for stunning visuals.", "ko": "Red Velvet의 리더. 압도적인 비주얼로 알려져 있다.", "zh": "Red Velvet的队长，以惊艳的颜值闻名。", "th": "หัวหน้าวง Red Velvet เป็นที่รู้จักจากวิชวลที่โดดเด่น", "id": "Leader Red Velvet, dikenal dengan visualnya yang memukau."}, "メインダンサーでメインボーカル。ソロ活動も。": {"en": "Main dancer and main vocalist, also active as a soloist.", "ko": "메인댄서이자 메인보컬. 솔로 활동도 하고 있다.", "zh": "主舞兼主唱，也开展solo活动。", "th": "นักเต้นหลักและนักร้องหลัก มีผลงานโซโลด้วย", "id": "Penari utama dan vokalis utama, juga aktif sebagai solois."}, "メインボーカル。カナダ育ちで英語も堪能。": {"en": "Main vocalist raised in Canada and fluent in English.", "ko": "메인보컬. 캐나다에서 자라 영어도 능숙하다.", "zh": "主唱，在加拿大长大，英语也很流利。", "th": "นักร้องหลัก เติบโตในแคนาดาและพูดภาษาอังกฤษได้คล่อง", "id": "Vokalis utama yang besar di Kanada dan fasih berbahasa Inggris."}, "甘い歌声と明るい笑顔。ドラマ・バラエティでも活躍。": {"en": "Sweet singing voice and bright smile, also active in dramas and variety shows.", "ko": "달콤한 목소리와 밝은 미소. 드라마와 예능에서도 활약 중.", "zh": "甜美的歌声和明亮的笑容，也在电视剧和综艺中活跃。", "th": "เสียงร้องหวานและรอยยิ้มสดใส โดดเด่นทั้งในละครและรายการวาไรตี้", "id": "Suara nyanyian yang manis dan senyum cerah, juga aktif di drama dan acara varietas."}, "マンネ。作詞作曲や演技にも挑戦する多才なメンバー。": {"en": "Maknae, a versatile member who also tries songwriting and acting.", "ko": "막내. 작사·작곡과 연기에도 도전하는 다재다능한 멤버.", "zh": "忙内，挑战词曲创作和演技的多才成员。", "th": "มักเน่ สมาชิกมากความสามารถที่ลองทั้งแต่งเพลงและการแสดง", "id": "Maknae, anggota serba bisa yang juga mencoba menulis lagu dan akting."}, "アメリカ出身。DJとしても活動するムードメーカー。": {"en": "American-born mood maker who also works as a DJ.", "ko": "미국 출신. DJ로도 활동하는 분위기 메이커.", "zh": "美国出身，也作为DJ活动的气氛担当。", "th": "จากอเมริกา ผู้สร้างบรรยากาศที่ทำงานเป็นดีเจด้วย", "id": "Asal Amerika, mood maker yang juga aktif sebagai DJ."}, "NCT 127のリーダー。作詞作曲・振付まで手がける中心人物。": {"en": "Leader of NCT 127, a central figure who writes songs and choreographs.", "ko": "NCT 127의 리더. 작사·작곡과 안무까지 맡는 중심 인물.", "zh": "NCT 127的队长，负责词曲和编舞的核心人物。", "th": "หัวหน้าวง NCT 127 บุคคลสำคัญที่แต่งเพลงและออกแบบท่าเต้น", "id": "Leader NCT 127, sosok sentral yang menulis lagu dan membuat koreografi."}, "大阪出身の日本人メンバー。俳優としても活躍。": {"en": "Japanese member from Osaka, also active as an actor.", "ko": "오사카 출신 일본인 멤버. 배우로도 활약 중.", "zh": "来自大阪的日本成员，也作为演员活跃。", "th": "สมาชิกชาวญี่ปุ่นจากโอซาก้า เป็นนักแสดงด้วย", "id": "Anggota asal Jepang dari Osaka, juga aktif sebagai aktor."}, "メインボーカル。ミュージカル主演も務める歌声。": {"en": "Main vocalist whose voice has led musicals as the star.", "ko": "메인보컬. 뮤지컬 주연도 맡는 목소리.", "zh": "主唱，凭借歌声担任音乐剧主演。", "th": "นักร้องหลัก เสียงร้องที่ได้รับบทนำในละครเพลง", "id": "Vokalis utama yang suaranya membawanya menjadi pemeran utama musikal."}, "メインボーカルでビジュアル担当。俳優としても活躍。": {"en": "Main vocalist and visual, also active as an actor.", "ko": "메인보컬이자 비주얼 담당. 배우로도 활약 중.", "zh": "主唱兼门面担当，也作为演员活跃。", "th": "นักร้องหลักและวิชวล เป็นนักแสดงด้วย", "id": "Vokalis utama dan visual, juga aktif sebagai aktor."}, "甘い歌声と愛嬌たっぷりのキャラクター。": {"en": "Sweet singing voice and a charming, lovable character.", "ko": "달콤한 목소리와 애교 넘치는 캐릭터.", "zh": "甜美的歌声和充满可爱魅力的性格。", "th": "เสียงร้องหวานและบุคลิกน่ารักมีเสน่ห์", "id": "Suara nyanyian yang manis dan karakter yang penuh pesona menggemaskan."}, "NCT 127とNCT DREAMを兼任。唯一無二の歌声の持ち主。": {"en": "Member of both NCT 127 and NCT DREAM, with a one-of-a-kind voice.", "ko": "NCT 127과 NCT DREAM을 겸임. 유일무이한 목소리의 소유자.", "zh": "兼任NCT 127和NCT DREAM，拥有独一无二的歌声。", "th": "เป็นสมาชิกทั้ง NCT 127 และ NCT DREAM มีเสียงร้องที่เป็นเอกลักษณ์ไม่เหมือนใคร", "id": "Anggota NCT 127 sekaligus NCT DREAM, dengan suara yang unik tiada duanya."}, "NCT 127とNCT DREAMの元メンバー。カナダ出身のメインラッパーで、作詞も手がける。ソロでも活動する。": {"en": "Former member of NCT 127 and NCT DREAM. Canadian main rapper and lyricist, also active as a soloist.", "ko": "NCT 127과 NCT DREAM의 전 멤버. 캐나다 출신 메인래퍼로 작사도 하며, 솔로로도 활동 중.", "zh": "NCT 127和NCT DREAM的前成员。加拿大出身的主Rapper兼作词人，也开展solo活动。", "th": "อดีตสมาชิก NCT 127 และ NCT DREAM แร็ปเปอร์หลักจากแคนาดาและนักแต่งเนื้อเพลง มีผลงานโซโลด้วย", "id": "Mantan anggota NCT 127 dan NCT DREAM. Rapper utama asal Kanada dan penulis lirik, juga aktif sebagai solois."}, "中国出身。澄んだ歌声と絵の才能でも知られる。": {"en": "From China, known for a clear singing voice and talent for drawing.", "ko": "중국 출신. 맑은 목소리와 그림 재능으로도 알려져 있다.", "zh": "中国出身，以清澈的歌声和绘画才能闻名。", "th": "จากจีน เป็นที่รู้จักจากเสียงร้องใสและความสามารถด้านการวาดภาพ", "id": "Asal Tiongkok, dikenal dengan suara nyanyiannya yang jernih dan bakat menggambar."}, "メインダンサーでラッパー。NCT JNJMとしても活動。": {"en": "Main dancer and rapper, also active in NCT JNJM.", "ko": "메인댄서이자 래퍼. NCT JNJM으로도 활동 중.", "zh": "主舞兼Rapper，也作为NCT JNJM活动。", "th": "นักเต้นหลักและแร็ปเปอร์ ทำงานใน NCT JNJM ด้วย", "id": "Penari utama dan rapper, juga aktif di NCT JNJM."}, "センターでビジュアル担当。NCT JNJMとしても活動。": {"en": "Center and visual, also active in NCT JNJM.", "ko": "센터이자 비주얼 담당. NCT JNJM으로도 활동 중.", "zh": "C位兼门面担当，也作为NCT JNJM活动。", "th": "เซ็นเตอร์และวิชวล ทำงานใน NCT JNJM ด้วย", "id": "Center dan visual, juga aktif di NCT JNJM."}, "中国出身のメインボーカル。ピアノも得意。": {"en": "Chinese main vocalist who is also good at piano.", "ko": "중국 출신 메인보컬. 피아노도 잘 친다.", "zh": "中国出身的主唱，也擅长钢琴。", "th": "นักร้องหลักจากจีน เล่นเปียโนเก่งด้วย", "id": "Vokalis utama asal Tiongkok yang juga pandai bermain piano."}, "NCT DREAMのマンネ。ダンスの実力は折り紙付き。": {"en": "NCT DREAM's maknae, with proven dance skills.", "ko": "NCT DREAM의 막내. 춤 실력은 검증됐다.", "zh": "NCT DREAM的忙内，舞蹈实力有口皆碑。", "th": "มักเน่ของ NCT DREAM ทักษะการเต้นได้รับการยอมรับ", "id": "Maknae NCT DREAM, kemampuan menarinya sudah terbukti."}, "WayVのリーダー。作詞作曲・編曲も手がける音楽家。": {"en": "Leader of WayV, a musician who writes and arranges songs.", "ko": "WayV의 리더. 작사·작곡과 편곡도 하는 음악가.", "zh": "WayV的队长，负责词曲创作和编曲的音乐人。", "th": "หัวหน้าวง WayV นักดนตรีที่แต่งเพลงและเรียบเรียงดนตรี", "id": "Leader WayV, musisi yang menulis dan mengaransemen lagu."}, "タイ出身。ダンスと歌、絵画までこなす芸術家肌。": {"en": "From Thailand, an artistic soul skilled in dance, singing, and painting.", "ko": "태국 출신. 춤과 노래, 그림까지 해내는 예술가 기질.", "zh": "泰国出身，擅长舞蹈、歌唱乃至绘画的艺术家气质。", "th": "จากประเทศไทย มีความเป็นศิลปิน เก่งทั้งเต้น ร้องเพลง และวาดภาพ", "id": "Asal Thailand, berjiwa seniman yang mahir menari, bernyanyi, dan melukis."}, "メインボーカル。作詞作曲も手がける。": {"en": "Main vocalist. Also writes lyrics and composes music.", "id": "Vokalis utama. Juga menulis lirik dan menciptakan lagu.", "ko": "메인 보컬. 작사와 작곡도 맡고 있다.", "th": "นักร้องหลัก ยังแต่งเนื้อร้องและทำนองด้วย", "zh": "主唱。也负责作词作曲。"}, "マカオ出身のラッパー。明るいキャラクター。": {"en": "Rapper from Macau with a bright personality.", "id": "Rapper asal Makau dengan kepribadian ceria.", "ko": "마카오 출신 래퍼. 밝은 캐릭터가 매력이다.", "th": "แร็ปเปอร์จากมาเก๊า มีบุคลิกสดใส", "zh": "来自澳门的说唱歌手。性格开朗。"}, "台湾出身のラッパー。ドイツ語も話せるマルチリンガル。": {"en": "Rapper from Taiwan. A multilingual speaker who also speaks German.", "id": "Rapper asal Taiwan. Multibahasa, juga bisa berbahasa Jerman.", "ko": "대만 출신 래퍼. 독일어도 구사하는 다국어 능력자.", "th": "แร็ปเปอร์จากไต้หวัน พูดได้หลายภาษา รวมถึงภาษาเยอรมัน", "zh": "来自台湾的说唱歌手。通晓多种语言，也会说德语。"}, "NCT WISHのリーダー。安定感のある歌声。": {"en": "Leader of NCT WISH. Known for a stable singing voice.", "id": "Leader NCT WISH dengan suara nyanyian yang stabil.", "ko": "NCT WISH의 리더. 안정감 있는 가창력이 돋보인다.", "th": "หัวหน้าวง NCT WISH มีเสียงร้องที่มั่นคง", "zh": "NCT WISH的队长。歌声稳定。"}, "ダンスとアクロバットが得意なパフォーマー。": {"en": "Performer skilled in dance and acrobatics.", "id": "Performer yang mahir menari dan akrobatik.", "ko": "댄스와 아크로바틱에 능한 퍼포머.", "th": "นักแสดงที่เก่งทั้งการเต้นและกายกรรม", "zh": "擅长舞蹈和杂技的表演者。"}, "日本人メンバー。澄んだ歌声と爽やかな魅力。": {"en": "Japanese member. Known for a clear singing voice and refreshing charm.", "id": "Member asal Jepang dengan suara jernih dan pesona menyegarkan.", "ko": "일본인 멤버. 맑은 음색과 상큼한 매력이 돋보인다.", "th": "สมาชิกชาวญี่ปุ่น มีเสียงร้องใสและเสน่ห์สดชื่น", "zh": "日本成员。歌声清澈，魅力清爽。"}, "メインボーカル。伸びやかな高音が魅力。": {"en": "Main vocalist. Known for soaring high notes.", "id": "Vokalis utama dengan nada tinggi yang merdu dan memikat.", "ko": "메인 보컬. 시원하게 뻗는 고음이 매력이다.", "th": "นักร้องหลัก มีเสียงสูงที่ทรงพลังและไพเราะ", "zh": "主唱。高音清亮悠长，极具魅力。"}, "日本人メンバーでマンネライン。愛嬌たっぷり。": {"en": "Japanese member in the maknae line. Full of aegyo charm.", "id": "Member asal Jepang dari maknae line, penuh aegyo yang menggemaskan.", "ko": "일본인 멤버이자 막내 라인. 애교가 가득하다.", "th": "สมาชิกชาวญี่ปุ่นในไลน์มักเน่ มีความน่ารักขี้อ้อนมาก", "zh": "日本成员，属于忙内line。十分可爱讨喜。"}, "日本人メンバーでマンネ。ラップも担当。": {"en": "Japanese member and the maknae. Also raps.", "id": "Member asal Jepang dan maknae. Juga bertugas sebagai rapper.", "ko": "일본인 멤버이자 막내. 랩도 맡고 있다.", "th": "สมาชิกชาวญี่ปุ่นและเป็นมักเน่ของวง รับหน้าที่แร็ปด้วย", "zh": "日本成员，也是忙内。还负责说唱。"}, "aespaのリーダー。圧倒的なビジュアルとダンス。": {"en": "Leader of aespa. Known for stunning visuals and dance skills.", "id": "Leader aespa dengan visual memukau dan kemampuan menari luar biasa.", "ko": "aespa의 리더. 압도적인 비주얼과 댄스 실력을 자랑한다.", "th": "หัวหน้าวง aespa มีวิชวลโดดเด่นและเต้นเก่งมาก", "zh": "aespa的队长。颜值出众，舞蹈实力强劲。"}, "日本出身のラッパー。英語・韓国語・日本語を操る。": {"en": "Rapper from Japan. Fluent in English, Korean, and Japanese.", "id": "Rapper asal Jepang yang fasih berbahasa Inggris, Korea, dan Jepang.", "ko": "일본 출신 래퍼. 영어·한국어·일본어를 구사한다.", "th": "แร็ปเปอร์จากญี่ปุ่น พูดได้ทั้งภาษาอังกฤษ เกาหลี และญี่ปุ่น", "zh": "来自日本的说唱歌手。精通英语、韩语和日语。"}, "メインボーカルでダンスもこなす万能型。": {"en": "Main vocalist and all-rounder who also dances well.", "id": "Vokalis utama sekaligus all-rounder yang juga pandai menari.", "ko": "메인 보컬이자 댄스까지 소화하는 만능형 멤버.", "th": "นักร้องหลักและสมาชิกออลราวเดอร์ที่เต้นเก่งด้วย", "zh": "主唱，舞蹈也很出色的全能型成员。"}, "中国出身のメインボーカル。パワフルな歌声。": {"en": "Main vocalist from China. Known for a powerful singing voice.", "id": "Vokalis utama asal Tiongkok dengan suara yang powerful.", "ko": "중국 출신 메인 보컬. 파워풀한 가창력이 매력이다.", "th": "นักร้องหลักจากจีน มีเสียงร้องทรงพลัง", "zh": "来自中国的主唱。歌声充满力量。"}, "日本人メンバー。ダンスの実力で知られるパフォーマー。": {"en": "Japanese member. A performer known for strong dance skills.", "id": "Member asal Jepang, performer yang dikenal karena kemampuan menarinya.", "ko": "일본인 멤버. 뛰어난 댄스 실력으로 알려진 퍼포머.", "th": "สมาชิกชาวญี่ปุ่น นักแสดงที่เป็นที่รู้จักจากทักษะการเต้น", "zh": "日本成员。以出色的舞蹈实力著称的表演者。"}, "端正なビジュアルと落ち着いた佇まい。": {"en": "Known for refined visuals and a calm presence.", "id": "Dikenal dengan visual rapi dan pembawaan yang tenang.", "ko": "단정한 비주얼과 차분한 분위기가 매력이다.", "th": "มีวิชวลเรียบร้อยและบุคลิกสงบนิ่ง", "zh": "颜值端正，气质沉稳。"}, "ラッパー。高身長と爽やかな笑顔が魅力。": {"en": "Rapper. Known for tall stature and a refreshing smile.", "id": "Rapper dengan tubuh tinggi dan senyuman menyegarkan.", "ko": "래퍼. 큰 키와 상큼한 미소가 매력이다.", "th": "แร็ปเปอร์ มีรูปร่างสูงและรอยยิ้มสดใส", "zh": "说唱歌手。身材高挑，笑容清爽。"}, "センター。ギターも弾けるビジュアル担当。": {"en": "Center and visual member who also plays guitar.", "id": "Center dan visual yang juga bisa bermain gitar.", "ko": "센터이자 기타도 연주하는 비주얼 담당.", "th": "เซ็นเตอร์และวิชวลของวง เล่นกีตาร์ได้ด้วย", "zh": "C位兼门面担当，也会弹吉他。"}, "メインボーカル。伸びやかで力強い歌声。": {"en": "Main vocalist with a soaring, powerful voice.", "id": "Vokalis utama dengan suara merdu dan bertenaga.", "ko": "메인 보컬. 시원하고 힘 있는 가창력이 돋보인다.", "th": "นักร้องหลัก มีเสียงร้องกังวานและทรงพลัง", "zh": "主唱。歌声清亮而有力。"}, "アメリカ育ちのマンネ。チェロも弾ける音楽家。": {"en": "Maknae raised in the United States. A musician who also plays cello.", "id": "Maknae yang dibesarkan di Amerika Serikat, musisi yang juga bermain cello.", "ko": "미국에서 자란 막내. 첼로도 연주하는 음악가.", "th": "มักเน่ที่เติบโตในอเมริกา เป็นนักดนตรีที่เล่นเชลโลได้ด้วย", "zh": "在美国长大的忙内。也会拉大提琴的音乐人。"}, "インドネシア出身。SM初のインドネシア人アーティスト。": {"en": "From Indonesia. SM's first Indonesian artist.", "id": "Berasal dari Indonesia. Artis Indonesia pertama di SM.", "ko": "인도네시아 출신. SM 최초의 인도네시아인 아티스트.", "th": "มาจากอินโดนีเซีย เป็นศิลปินชาวอินโดนีเซียคนแรกของ SM", "zh": "来自印度尼西亚。是SM首位印度尼西亚艺人。"}, "Hearts2Heartsのリーダー。ラップも担当。": {"en": "Leader of Hearts2Hearts. Also raps.", "id": "Leader Hearts2Hearts yang juga bertugas sebagai rapper.", "ko": "Hearts2Hearts의 리더. 랩도 맡고 있다.", "th": "หัวหน้าวง Hearts2Hearts รับหน้าที่แร็ปด้วย", "zh": "Hearts2Hearts的队长。还负责说唱。"}, "メインボーカル。安定した歌唱力が魅力。": {"en": "Main vocalist known for stable singing ability.", "id": "Vokalis utama dengan kemampuan menyanyi yang stabil.", "ko": "메인 보컬. 안정적인 가창력이 매력이다.", "th": "นักร้องหลัก มีความสามารถในการร้องที่มั่นคง", "zh": "主唱。歌唱实力稳定，极具魅力。"}, "カナダ出身。英語も堪能なボーカリスト。": {"en": "Vocalist from Canada who is also fluent in English.", "id": "Vokalis asal Kanada yang juga fasih berbahasa Inggris.", "ko": "캐나다 출신. 영어도 능숙한 보컬리스트.", "th": "นักร้องจากแคนาดา พูดภาษาอังกฤษได้คล่อง", "zh": "来自加拿大。英语也很流利的歌手。"}, "メインダンサー。キレのあるパフォーマンス。": {"en": "Main dancer known for sharp performances.", "id": "Penari utama dengan penampilan yang tajam dan energik.", "ko": "메인 댄서. 절도 있는 퍼포먼스가 돋보인다.", "th": "นักเต้นหลัก มีการแสดงที่เฉียบคม", "zh": "主舞。表演干净利落。"}, "澄んだ歌声と爽やかな魅力のボーカリスト。": {"en": "Vocalist with a clear voice and refreshing charm.", "id": "Vokalis dengan suara jernih dan pesona menyegarkan.", "ko": "맑은 음색과 상큼한 매력을 지닌 보컬리스트.", "th": "นักร้องที่มีเสียงใสและเสน่ห์สดชื่น", "zh": "歌声清澈、魅力清爽的歌手。"}, "ビジュアル担当。柔らかな雰囲気が魅力。": {"en": "Visual member known for a soft, gentle aura.", "id": "Visual dengan aura lembut yang memikat.", "ko": "비주얼 담당. 부드러운 분위기가 매력이다.", "th": "วิชวลของวง มีบรรยากาศอ่อนโยนเป็นเสน่ห์", "zh": "门面担当。气质柔和，极具魅力。"}, "マンネ。愛嬌たっぷりの笑顔が魅力。": {"en": "Maknae known for an adorable, aegyo-filled smile.", "id": "Maknae dengan senyuman penuh aegyo yang menggemaskan.", "ko": "막내. 애교 가득한 미소가 매력이다.", "th": "มักเน่ มีรอยยิ้มขี้อ้อนน่ารักเป็นเสน่ห์", "zh": "忙内。笑容可爱讨喜，极具魅力。"}, "XngHan&Xoulの中心。ダンサーたちと創る新しい形の活動。": {"en": "The center of XngHan&Xoul, pursuing a new form of activity created together with dancers.", "id": "Pusat XngHan&Xoul, menciptakan bentuk aktivitas baru bersama para penari.", "ko": "XngHan&Xoul의 중심. 댄서들과 함께 만들어가는 새로운 형태의 활동.", "th": "ศูนย์กลางของ XngHan&Xoul สร้างรูปแบบกิจกรรมใหม่ร่วมกับเหล่านักเต้น", "zh": "XngHan&Xoul的核心。与舞者们共同打造全新形式的活动。"}, "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。": {"en": "Trainee officially introduced as part of SMTR25. Debut members have not yet been announced.", "id": "Trainee yang diperkenalkan secara resmi sebagai SMTR25. Member debut belum diumumkan.", "ko": "SMTR25로 공식 공개된 연습생. 데뷔 멤버는 아직 발표되지 않았다.", "th": "เด็กฝึกที่เปิดตัวอย่างเป็นทางการในนาม SMTR25 สมาชิกเดบิวต์ยังไม่ประกาศ", "zh": "以SMTR25名义正式公开的练习生。出道成员尚未公布。"}};
+const NOTE_I18N = {"2019年にSMとの契約終了後も収録": {"en": "Still included after leaving SM in 2019", "ko": "2019년 SM 계약 종료 후에도 수록", "zh": "2019年与SM合约结束后仍收录", "th": "ยังรวมอยู่หลังสิ้นสุดสัญญากับ SM ในปี 2019", "id": "Tetap dimasukkan setelah kontrak dengan SM berakhir pada 2019"}, "2020年にSMとの契約終了後も収録": {"en": "Still included after leaving SM in 2020", "ko": "2020년 SM 계약 종료 후에도 수록", "zh": "2020年与SM合约结束后仍收录", "th": "ยังรวมอยู่หลังสิ้นสุดสัญญากับ SM ในปี 2020", "id": "Tetap dimasukkan setelah kontrak dengan SM berakhir pada 2020"}, "2021年にSMとの契約終了後も収録": {"en": "Still included after leaving SM in 2021", "ko": "2021년 SM 계약 종료 후에도 수록", "zh": "2021年与SM合约结束后仍收录", "th": "ยังรวมอยู่หลังสิ้นสุดสัญญากับ SM ในปี 2021", "id": "Tetap dimasukkan setelah kontrak dengan SM berakhir pada 2021"}, "2025年12月31日にSMとの契約終了後も収録": {"en": "Still included after her SM contract ended on Dec 31, 2025", "ko": "2025년 12월 31일 SM 계약 종료 후에도 수록", "zh": "2025年12月31日与SM合约结束后仍收录", "th": "ยังรวมอยู่หลังสัญญากับ SM สิ้นสุดเมื่อ 31 ธ.ค. 2025", "id": "Tetap dimasukkan setelah kontrak dengan SM berakhir pada 31 Des 2025"}, "SMとの契約終了後もWayV・NCTメンバーとして活動": {"en": "Still active as a WayV / NCT member after leaving SM", "ko": "SM 계약 종료 후에도 WayV·NCT 멤버로 활동", "zh": "与SM合约结束后仍以WayV·NCT成员活动", "th": "ยังทำกิจกรรมในฐานะสมาชิก WayV / NCT หลังสิ้นสุดสัญญากับ SM", "id": "Tetap aktif sebagai anggota WayV / NCT setelah kontrak dengan SM berakhir"}, "ド・ギョンス": {"en": "Doh Kyung-soo", "ko": "도경수", "zh": "都暻秀", "th": "โด คยองซู", "id": "Doh Kyung-soo"}, "元メンバー。2026年4月8日にSMとの契約を終了し、すべてのNCT活動を終了": {"en": "Former member. Left SM on Apr 8, 2026 and ended all NCT activities", "ko": "전 멤버. 2026년 4월 8일 SM 계약 종료, 모든 NCT 활동 종료", "zh": "前成员。2026年4月8日与SM合约结束，结束所有NCT活动", "th": "อดีตสมาชิก สิ้นสุดสัญญากับ SM เมื่อ 8 เม.ย. 2026 และยุติกิจกรรม NCT ทั้งหมด", "id": "Mantan anggota. Kontrak dengan SM berakhir 8 Apr 2026 dan mengakhiri semua aktivitas NCT"}, "公式プロフィール表記。実誕生日は1986年4月7日とされています": {"en": "Official profile date. His actual birthday is said to be Apr 7, 1986", "ko": "공식 프로필 표기. 실제 생일은 1986년 4월 7일로 알려져 있음", "zh": "官方资料记载。据说实际生日为1986年4月7日", "th": "ตามโปรไฟล์ทางการ วันเกิดจริงเชื่อว่าเป็น 7 เม.ย. 1986", "id": "Sesuai profil resmi. Tanggal lahir sebenarnya disebut 7 Apr 1986"}, "永遠のSHINeeメンバー。2017年12月18日に27歳で旅立ちました": {"en": "Eternal SHINee member. Passed away on Dec 18, 2017 at age 27", "ko": "영원한 SHINee 멤버. 2017년 12월 18일 27세로 세상을 떠남", "zh": "永远的SHINee成员。2017年12月18日以27岁离世", "th": "สมาชิก SHINee ตลอดไป จากไปเมื่อ 18 ธ.ค. 2017 ในวัย 27 ปี", "id": "Anggota SHINee selamanya. Berpulang pada 18 Des 2017 di usia 27 tahun"}, "永遠のf(x)メンバー。2015年に脱退し、2019年10月14日に25歳で旅立ちました": {"en": "Eternal f(x) member. Left in 2015 and passed away on Oct 14, 2019 at age 25", "ko": "영원한 f(x) 멤버. 2015년 탈퇴, 2019년 10월 14일 25세로 세상을 떠남", "zh": "永远的f(x)成员。2015年退出，2019年10月14日以25岁离世", "th": "สมาชิก f(x) ตลอดไป ออกจากวงในปี 2015 และจากไปเมื่อ 14 ต.ค. 2019 ในวัย 25 ปี", "id": "Anggota f(x) selamanya. Keluar pada 2015 dan berpulang pada 14 Okt 2019 di usia 25 tahun"}};
+const ABOUT_I18N = {"en": ["This page is an unofficial fan-made calendar. It is not an official page of SM Entertainment or any artist. Schedules may change or be cancelled, so please always check official information before applying for tickets or attending.", "As of December 18, 2026, this calendar includes members active in SM's major groups, KANGTA, BoA, f(x), XngHan&Xoul, officially revealed SMTR25 trainees, SHINee's Jonghyun, and MARK, a former member of NCT 127 / NCT DREAM. It also includes people whose individual contracts are with another agency but who continue group activities (Girls' Generation, some SHINee members, EXO-CBX, Red Velvet's Wendy and Yeri, WayV's Ten, etc.). BoA ended her contract with SM on December 31, 2025, but is included. All f(x) members have ended their contracts with SM (Sulli left in 2015), but they are included. Jonghyun's and Sulli's ages are shown in parentheses as \"(○ years old)\". MARK ended his contract with SM on April 8, 2026 and ended all NCT activities, but is included as a former member (he also appears under the NCT 127 / NCT DREAM filters).", "Excluded: Winwin (left on July 9, 2026), Sungmin and Zhou Mi, who are on hiatus, actors, DJs and virtual artists, groups belonging to subsidiaries, and trainees who have not been publicly revealed.", "For SMTR25, trainees whose names have been officially revealed are included. The debut members and final number of members have not yet been announced.", "Dates of birth have been checked against official profiles and other sources, and a \"Source\" link is attached to each person's details. For Siwon, the date shown in his official profile (February 10, 1987) is used.", "Schedules for concerts, releases, release events (fansign events, handshake events, online talks, special benefit events, etc.), deadlines and broadcasts include only those whose dates and sources could be confirmed through official announcements and reports, such as SMTOWN OFFICIAL JAPAN, each artist's official Japanese site, each group/artist's official X account, and notices and online broadcasts from official Weverse communities, and a source link is attached to each schedule entry. For entries where the URL of the official X post could not be obtained, the official website or similar source carrying the same announcement is linked as the source. For information that cannot be checked directly due to X login walls or Weverse members-only displays, only the portion that could be confirmed is included, and unconfirmed information is not added based on speculation. Plans whose dates have not yet been announced will be added as soon as they are announced.", "Past CD release dates ({pastReleaseCount} entries) are based on Wikipedia discographies and include, by group, studio albums, mini albums, repackage albums, best albums, special albums and single albums, as well as Japanese/Korean CD singles (digital-only releases, live albums, remixes, video works, and solo/unit works are excluded in principle; KANGTA, BoA, XngHan&Xoul, and NCT as a whole are included). Tap a date to see the release year and anniversary. Entries in \"On This Day in the Past\" link to YouTube (direct links where an official video could be confirmed, and links to search results marked \"YouTube Search\" where it could not).", "Past concerts ({pastConcertCount} entries) are based on Wikipedia and other sources and include Japanese concert dates from major tours and solo concerts, as well as SMTOWN LIVE concerts in Japan (overseas concerts, fan meetings, showcases and festival appearances are excluded in principle). KANGTA, Hearts2Hearts, XngHan&Xoul and SMTR25 have no entries because no applicable solo concerts in Japan have been confirmed.", "Application deadlines for release events are shown in deadline alerts, and lottery result announcement dates ({lotteryCount} entries) are shown in the upcoming lottery results section. Lottery result announcement dates include only upcoming ones that could be confirmed through official announcements and similar sources (unconfirmed ones are not added based on speculation). Where the payment deadline is known, it is shown as well.", "Photos in member introductions are posted only for people who could be confirmed through official sites such as official Japanese profiles, and posts on official Instagram accounts (official personal and group accounts) and similar sources (fan-taken photos and scanned images are not used; all listed members have a photo). For f(x), Victoria, Amber, Luna and Krystal are shown using crops from their official profile images on the official Japanese site (fx-jp.jp). Chen is shown from a birthday post on EXO's official Instagram, D.O. from a photo exhibition poster by billboard_korea, Sulli from a photo in a pink dress, and SMTR25's Charlie and Jaewon from photos with official credits published by Kstyle. MARK is shown using his NCT official Japanese profile photo. Each member card also includes a link to their official Instagram.", "Age is automatically calculated from the year of birth as \"how old the person turns on their birthday in the year being displayed.\" Switching the year also changes the age."], "ko": ["이 페이지는 팬이 만든 비공식 캘린더입니다. SM엔터테인먼트 및 각 아티스트의 공식 페이지가 아닙니다. 일정은 변경·취소될 수 있으므로, 티켓 신청이나 참석 전에 반드시 공식 정보를 확인해 주세요.", "2026년 12월 18일 기준으로 SM의 주요 그룹으로 활동하는 멤버, KANGTA, BoA, f(x), XngHan&Xoul, 공식적으로 공개된 SMTR25 연습생, SHINee의 종현, 그리고 NCT 127／NCT DREAM의 전 멤버 MARK를 수록하고 있습니다. 개인 계약이 다른 소속사라도 그룹 활동이 이어지는 사람도 포함하고 있습니다(소녀시대, SHINee 일부 멤버, EXO-CBX, Red Velvet의 웬디·예리, WayV의 텐 등). BoA는 2025년 12월 31일에 SM과의 계약을 종료했지만 수록하고 있습니다. f(x)는 전원이 SM과의 계약을 종료했지만(설리는 2015년 탈퇴) 수록하고 있습니다. 종현과 설리의 나이는 「(○세)」처럼 괄호로 표시하고 있습니다. MARK는 2026년 4월 8일에 SM과의 계약을 종료하고 모든 NCT 활동을 종료했지만, 전 멤버로 수록하고 있습니다(NCT 127／NCT DREAM 필터에서도 표시됩니다).", "제외: 윈윈(2026년 7월 9일 탈퇴), 활동 중단 중인 성민·조미, 배우·DJ·버추얼 아티스트, 자회사 소속 그룹, 미공개 연습생.", "SMTR25는 공식적으로 이름이 공개된 연습생을 수록하고 있습니다. 데뷔 멤버와 최종 인원은 아직 발표되지 않았습니다.", "생년월일은 공식 프로필 등에서 확인했으며, 각 인물의 상세 정보에 「출처」 링크를 붙였습니다. 시원은 공식 프로필 표기(1987년 2월 10일)를 채택하고 있습니다.", "공연·발매·릴리스 이벤트(사인회·악수회·온라인 토크·특전회 등)·마감·방송 일정은 SMTOWN OFFICIAL JAPAN이나 각 아티스트 일본 공식 사이트, 각 그룹/아티스트의 공식 X, Weverse 공식 커뮤니티의 공지·온라인 방송 등 공식 발표·보도를 통해 날짜와 출처를 확인할 수 있었던 것만 수록하고, 각 일정에 출처 링크를 붙였습니다. 공식 X 게시글의 URL을 얻을 수 없는 경우에는 같은 공지를 담은 공식 사이트 등을 출처로 링크하고 있습니다. X의 로그인 벽이나 Weverse의 회원 한정 표시로 직접 확인할 수 없는 부분은 확인할 수 있었던 범위만 수록하고, 미확인 부분은 추측으로 넣지 않았습니다. 날짜가 미발표인 계획은 발표되는 대로 추가합니다.", "과거 CD 발매일({pastReleaseCount}건)은 Wikipedia의 디스코그래피를 바탕으로, 그룹 단위로 정규·미니·리패키지·베스트·스페셜·싱글 앨범과 일본/한국 CD 싱글을 수록하고 있습니다(디지털 한정·라이브반·리믹스·영상 작품·솔로/유닛 작품은 원칙적으로 제외. KANGTA·BoA·XngHan&Xoul·NCT 전체는 수록). 날짜를 탭하면 발매 연도와 몇 주년인지 알 수 있습니다. 「과거의 오늘」 항목은 YouTube로 링크되어 있습니다(공식 영상을 확인할 수 있었던 것은 직접 링크, 확인할 수 없었던 것은 「YouTube 검색」 표시로 검색 결과로 링크).", "과거 공연({pastConcertCount}건)은 Wikipedia 등을 바탕으로, 주요 투어·단독 콘서트의 일본 공연일과 SMTOWN LIVE 일본 공연을 수록하고 있습니다(해외 공연·팬미팅·쇼케이스·페스티벌 출연은 원칙적으로 제외). KANGTA·Hearts2Hearts·XngHan&Xoul·SMTR25는 대상이 되는 일본 단독 콘서트가 확인되지 않아 수록이 없습니다.", "릴리스 이벤트 응모 마감은 마감 알림에, 당첨 발표일({lotteryCount}건)은 가까운 당첨 발표란에 표시합니다. 당첨 발표일은 공식 발표 등에서 확인할 수 있었던 향후 일정만 수록하고 있습니다(확인할 수 없는 것은 추측으로 넣지 않았습니다). 입금 마감을 알 수 있는 것은 함께 표시하고 있습니다.", "멤버 소개 사진은 일본 공식 프로필 등 공식 사이트와 공식 Instagram(본인 공식·그룹 공식) 게시글 등에서 확인할 수 있었던 사람만 게재하고 있습니다(팬 촬영·스캔 이미지는 사용하지 않았습니다. 게재 멤버 전원에게 사진이 있습니다). f(x)는 빅토리아·엠버·루나·크리스탈을 일본 공식 사이트(fx-jp.jp)의 공식 프로필 이미지에서 잘라내어 게재하고 있습니다. 첸은 EXO 공식 Instagram의 생일 게시글, 디오는 billboard_korea의 사진전 포스터, 설리는 핑크 드레스 사진, SMTR25의 찰리와 재원은 Kstyle에 게재된 공식 크레딧이 있는 사진을 게재하고 있습니다. MARK는 NCT 일본 공식 프로필 사진을 게재하고 있습니다. 각 멤버 카드에는 공식 Instagram 링크도 붙였습니다.", "나이는 출생 연도를 바탕으로 「표시하고 있는 해의 생일에 몇 세가 되는지」를 자동 계산하고 있습니다. 연도를 바꾸면 나이도 바뀝니다."], "zh": ["本页面是粉丝制作的非官方日历，并非SM Entertainment及各艺人的官方页面。日程可能会变更或取消，因此在申请门票或参加活动前，请务必确认官方信息。", "本日历收录了截至2026年12月18日在SM主要团体中活动的成员、KANGTA、BoA、f(x)、XngHan&Xoul、已官方公开的SMTR25练习生、SHINee的钟铉，以及NCT 127／NCT DREAM的前成员MARK。个人合约在其他公司但仍继续团体活动的人也包括在内（少女时代、SHINee的部分成员、EXO-CBX、Red Velvet的Wendy和Yeri、WayV的Ten等）。BoA已于2025年12月31日结束与SM的合约，但仍收录在内。f(x)全员均已结束与SM的合约（Sulli于2015年退出），但仍收录在内。钟铉和Sulli的年龄以「（○岁）」的形式用括号显示。MARK已于2026年4月8日结束与SM的合约并结束了所有NCT活动，但作为前成员收录在内（在NCT 127／NCT DREAM的筛选条件下也会显示）。", "排除：Winwin（2026年7月9日退出）、暂停活动的Sungmin和Zhou Mi、演员、DJ和虚拟艺人、子公司所属团体，以及未公开的练习生。", "SMTR25收录的是已官方公开姓名的练习生。出道成员和最终人数尚未公布。", "出生日期已通过官方简介等核实，并在每个人的详细信息中附有“出处”链接。Siwon采用官方简介中的表记（1987年2月10日）。", "演出、发行、发行活动（签售会、握手会、线上对话、特典会等）、截止日期和播出日程，仅收录能通过SMTOWN OFFICIAL JAPAN、各艺人日本官方网站、各团体／艺人的官方X、Weverse官方社区的公告和线上播出等官方发布及报道确认日期和出处的内容，并在每个日程中附上出处链接。对于无法获取官方X帖子URL的内容，则链接发布相同公告的官方网站等作为出处。对于因X登录限制或Weverse仅限会员显示而无法直接确认的部分，仅收录能够确认的范围，未确认的内容不会凭推测加入。日期尚未公布的计划将在公布后立即添加。", "过去的CD发行日期（{pastReleaseCount}条）以Wikipedia的唱片目录为基础，按团体收录正规专辑、迷你专辑、再版专辑、精选专辑、特别专辑和单曲专辑，以及日本／韩国CD单曲（原则上排除仅数字发行、现场专辑、混音、影像作品和个人／小分队作品；KANGTA、BoA、XngHan&Xoul和NCT整体均有收录）。点击日期可查看发行年份和周年。“过去的今天”中的条目链接到YouTube（能确认官方视频的为直接链接，无法确认的以“YouTube搜索”标识链接到搜索结果）。", "过去的演出（{pastConcertCount}条）以Wikipedia等为基础，收录主要巡演和单独演唱会的日本演出日期，以及SMTOWN LIVE日本演出（原则上排除海外演出、粉丝见面会、showcase和音乐节出演）。KANGTA、Hearts2Hearts、XngHan&Xoul和SMTR25因未确认到符合条件的日本单独演唱会，故没有收录。", "发行活动的申请截止日期显示在截止提醒中，抽选结果公布日期（{lotteryCount}条）显示在近期抽选结果栏中。抽选结果公布日期仅收录能通过官方发布等确认的今后日期（无法确认的不会凭推测加入）。如已知付款截止日期，也会一并标注。", "成员介绍照片仅刊登能通过日本官方简介等官方网站，以及官方Instagram（本人官方、团体官方）帖子等确认的人（不使用粉丝拍摄或扫描图片；所有刊登成员均有照片）。f(x)的Victoria、Amber、Luna和Krystal使用从日本官方网站（fx-jp.jp）的官方简介图片中裁剪的照片。Chen使用EXO官方Instagram的生日帖子，D.O.使用billboard_korea的摄影展海报，Sulli使用粉色连衣裙的照片，SMTR25的Charlie和Jaewon使用Kstyle刊登的带官方署名的照片。MARK使用NCT日本官方简介照片。每张成员卡片还附有官方Instagram链接。", "年龄根据出生年份自动计算为“在所显示年份的生日时满几岁”。切换年份时，年龄也会随之变化。"], "th": ["หน้านี้เป็นปฏิทินอย่างไม่เป็นทางการที่แฟน ๆ จัดทำขึ้น ไม่ใช่หน้าเว็บไซต์อย่างเป็นทางการของ SM Entertainment หรือศิลปินแต่ละราย กำหนดการอาจมีการเปลี่ยนแปลงหรือยกเลิก ดังนั้นโปรดตรวจสอบข้อมูลอย่างเป็นทางการก่อนสมัครตั๋วหรือเข้าร่วมงานเสมอ", "ณ วันที่ 18 ธันวาคม 2026 ปฏิทินนี้รวบรวมสมาชิกที่ทำกิจกรรมในกลุ่มหลักของ SM, KANGTA, BoA, f(x), XngHan&Xoul, เด็กฝึก SMTR25 ที่เปิดเผยอย่างเป็นทางการ, จงฮยอนจาก SHINee และ MARK อดีตสมาชิก NCT 127 / NCT DREAM นอกจากนี้ยังรวมผู้ที่มีสัญญาส่วนตัวกับค่ายอื่นแต่ยังคงทำกิจกรรมกลุ่มต่อไป (Girls' Generation, สมาชิก SHINee บางคน, EXO-CBX, Wendy และ Yeri จาก Red Velvet, Ten จาก WayV เป็นต้น) BoA สิ้นสุดสัญญากับ SM เมื่อวันที่ 31 ธันวาคม 2025 แต่ยังคงรวมอยู่ด้วย สมาชิก f(x) ทุกคนสิ้นสุดสัญญากับ SM แล้ว (Sulli ออกจากวงในปี 2015) แต่ยังคงรวมอยู่ด้วย อายุของจงฮยอนและ Sulli แสดงในวงเล็บเป็น \"(○ ปี)\" MARK สิ้นสุดสัญญากับ SM เมื่อวันที่ 8 เมษายน 2026 และยุติกิจกรรมทั้งหมดกับ NCT แต่ยังคงรวมอยู่ในฐานะอดีตสมาชิก (และจะแสดงเมื่อกรองด้วย NCT 127 / NCT DREAM ด้วย)", "ไม่รวม: Winwin (ออกจากวงเมื่อวันที่ 9 กรกฎาคม 2026), Sungmin และ Zhou Mi ที่พักกิจกรรมอยู่, นักแสดง, ดีเจ และศิลปินเสมือน, กลุ่มในสังกัดบริษัทลูก และเด็กฝึกที่ยังไม่เปิดเผยต่อสาธารณะ", "สำหรับ SMTR25 จะรวมเด็กฝึกที่มีการเปิดเผยชื่ออย่างเป็นทางการแล้ว สมาชิกที่จะเดบิวต์และจำนวนสมาชิกสุดท้ายยังไม่มีการประกาศ", "วันเกิดได้รับการตรวจสอบจากโปรไฟล์อย่างเป็นทางการและแหล่งอื่น ๆ และมีลิงก์ \"แหล่งที่มา\" แนบอยู่ในรายละเอียดของแต่ละคน สำหรับ Siwon ใช้วันที่ตามโปรไฟล์อย่างเป็นทางการ (10 กุมภาพันธ์ 1987)", "กำหนดการคอนเสิร์ต การวางจำหน่าย กิจกรรมโปรโมตผลงาน (งานแจกลายเซ็น งานจับมือ การพูดคุยออนไลน์ งานสิทธิพิเศษ เป็นต้น) กำหนดส่ง/ปิดรับ และการออกอากาศ จะรวมเฉพาะรายการที่สามารถยืนยันวันที่และแหล่งที่มาได้จากการประกาศอย่างเป็นทางการและรายงานข่าว เช่น SMTOWN OFFICIAL JAPAN เว็บไซต์ญี่ปุ่นอย่างเป็นทางการของศิลปินแต่ละราย บัญชี X อย่างเป็นทางการของแต่ละกลุ่ม/ศิลปิน และประกาศและการออกอากาศออนไลน์จากชุมชน Weverse อย่างเป็นทางการ โดยแนบลิงก์แหล่งที่มาไว้กับแต่ละกำหนดการ สำหรับรายการที่ไม่สามารถรับ URL โพสต์ X อย่างเป็นทางการได้ จะลิงก์เว็บไซต์อย่างเป็นทางการหรือแหล่งที่คล้ายกันที่มีประกาศเดียวกันเป็นแหล่งที่มา สำหรับข้อมูลที่ไม่สามารถตรวจสอบได้โดยตรงเนื่องจากกำแพงการเข้าสู่ระบบของ X หรือการแสดงเฉพาะสมาชิกของ Weverse จะรวมเฉพาะส่วนที่ยืนยันได้เท่านั้น และจะไม่เพิ่มข้อมูลที่ยังไม่ยืนยันจากการคาดเดา แผนที่ยังไม่ประกาศวันที่จะถูกเพิ่มทันทีที่มีการประกาศ", "วันที่วางจำหน่ายซีดีในอดีต ({pastReleaseCount} รายการ) อ้างอิงจากรายชื่อผลงานใน Wikipedia และรวบรวมตามกลุ่ม ได้แก่ อัลบั้มเต็ม มินิอัลบั้ม อัลบั้มรีแพ็กเกจ อัลบั้มรวมเพลงฮิต อัลบั้มพิเศษ และซิงเกิลอัลบั้ม รวมถึงซีดีซิงเกิลญี่ปุ่น/เกาหลี (โดยหลักการจะไม่รวมผลงานที่วางจำหน่ายเฉพาะดิจิทัล อัลบั้มแสดงสด รีมิกซ์ ผลงานวิดีโอ และผลงานเดี่ยว/ยูนิต ส่วน KANGTA, BoA, XngHan&Xoul และ NCT ทั้งวงจะรวมอยู่ด้วย) แตะวันที่เพื่อดูปีที่วางจำหน่ายและวันครบรอบ รายการใน \"วันนี้ในอดีต\" จะลิงก์ไปยัง YouTube (ลิงก์ตรงหากยืนยันวิดีโออย่างเป็นทางการได้ และลิงก์ไปยังผลการค้นหาที่ระบุว่า \"ค้นหา YouTube\" หากยืนยันไม่ได้)", "คอนเสิร์ตในอดีต ({pastConcertCount} รายการ) อ้างอิงจาก Wikipedia และแหล่งอื่น ๆ และรวบรวมวันที่แสดงในญี่ปุ่นจากทัวร์หลักและคอนเสิร์ตเดี่ยว รวมถึงคอนเสิร์ต SMTOWN LIVE ในญี่ปุ่น (โดยหลักการจะไม่รวมคอนเสิร์ตในต่างประเทศ แฟนมีตติ้ง โชว์เคส และการเข้าร่วมเทศกาล) KANGTA, Hearts2Hearts, XngHan&Xoul และ SMTR25 ไม่มีรายการ เนื่องจากยังไม่พบคอนเสิร์ตเดี่ยวในญี่ปุ่นที่เข้าเกณฑ์", "กำหนดปิดรับสมัครกิจกรรมโปรโมตผลงานจะแสดงในการแจ้งเตือนกำหนดเวลา และวันประกาศผลการจับสลาก ({lotteryCount} รายการ) จะแสดงในส่วนผลการจับสลากที่ใกล้จะถึง วันประกาศผลการจับสลากจะรวมเฉพาะวันที่กำลังจะมาถึงซึ่งสามารถยืนยันได้จากการประกาศอย่างเป็นทางการและแหล่งที่คล้ายกันเท่านั้น (จะไม่เพิ่มวันที่ยังไม่ยืนยันจากการคาดเดา) หากทราบกำหนดชำระเงิน จะแสดงไว้ด้วย", "รูปภาพในการแนะนำสมาชิกจะลงเฉพาะผู้ที่สามารถยืนยันได้จากเว็บไซต์อย่างเป็นทางการ เช่น โปรไฟล์ญี่ปุ่นอย่างเป็นทางการ และโพสต์บน Instagram อย่างเป็นทางการ (บัญชีทางการส่วนตัวและของกลุ่ม) และแหล่งที่คล้ายกันเท่านั้น (ไม่ใช้ภาพถ่ายจากแฟน ๆ หรือภาพสแกน สมาชิกที่ลงทุกคนมีรูปภาพ) สำหรับ f(x) จะใช้ภาพของ Victoria, Amber, Luna และ Krystal ที่ตัดจากภาพโปรไฟล์อย่างเป็นทางการบนเว็บไซต์ญี่ปุ่นอย่างเป็นทางการ (fx-jp.jp) Chen ใช้ภาพจากโพสต์วันเกิดบน Instagram อย่างเป็นทางการของ EXO, D.O. ใช้โปสเตอร์นิทรรศการภาพถ่ายของ billboard_korea, Sulli ใช้ภาพในชุดเดรสสีชมพู และ Charlie กับ Jaewon จาก SMTR25 ใช้ภาพที่มีเครดิตอย่างเป็นทางการซึ่งเผยแพร่โดย Kstyle MARK ใช้ภาพโปรไฟล์ญี่ปุ่นอย่างเป็นทางการของ NCT การ์ดสมาชิกแต่ละใบยังมีลิงก์ไปยัง Instagram อย่างเป็นทางการด้วย", "อายุคำนวณโดยอัตโนมัติจากปีเกิดเป็น \"อายุที่จะครบในวันเกิดของปีที่กำลังแสดง\" เมื่อเปลี่ยนปี อายุก็จะเปลี่ยนตามไปด้วย"], "id": ["Halaman ini adalah kalender tidak resmi yang dibuat oleh penggemar. Ini bukan halaman resmi SM Entertainment maupun masing-masing artis. Jadwal dapat berubah atau dibatalkan, jadi pastikan untuk selalu memeriksa informasi resmi sebelum mengajukan tiket atau menghadiri acara.", "Per 18 Desember 2026, kalender ini mencakup anggota yang aktif dalam grup utama SM, KANGTA, BoA, f(x), XngHan&Xoul, trainee SMTR25 yang telah diungkapkan secara resmi, Jonghyun dari SHINee, dan MARK, mantan anggota NCT 127 / NCT DREAM. Kalender ini juga mencakup orang-orang yang kontrak individunya berada di agensi lain tetapi tetap melanjutkan aktivitas grup (Girls' Generation, sebagian anggota SHINee, EXO-CBX, Wendy dan Yeri dari Red Velvet, Ten dari WayV, dll.). BoA mengakhiri kontraknya dengan SM pada 31 Desember 2025, tetapi tetap dicantumkan. Semua anggota f(x) telah mengakhiri kontrak dengan SM (Sulli keluar pada tahun 2015), tetapi tetap dicantumkan. Usia Jonghyun dan Sulli ditampilkan dalam tanda kurung sebagai \"(○ tahun)\". MARK mengakhiri kontraknya dengan SM pada 8 April 2026 dan mengakhiri semua aktivitas NCT, tetapi dicantumkan sebagai mantan anggota (ia juga muncul pada filter NCT 127 / NCT DREAM).", "Dikecualikan: Winwin (keluar pada 9 Juli 2026), Sungmin dan Zhou Mi yang sedang hiatus, aktor, DJ, dan artis virtual, grup milik anak perusahaan, serta trainee yang belum diungkapkan ke publik.", "Untuk SMTR25, trainee yang namanya telah diungkapkan secara resmi dicantumkan. Anggota debut dan jumlah akhir anggota belum diumumkan.", "Tanggal lahir telah diperiksa melalui profil resmi dan sumber lainnya, dan tautan \"Sumber\" dilampirkan pada detail setiap orang. Untuk Siwon, tanggal yang tercantum dalam profil resminya (10 Februari 1987) digunakan.", "Jadwal konser, perilisan, acara perilisan (acara fansign, acara jabat tangan, talk online, acara benefit khusus, dll.), batas waktu, dan siaran hanya mencakup yang tanggal dan sumbernya dapat dikonfirmasi melalui pengumuman resmi dan laporan, seperti SMTOWN OFFICIAL JAPAN, situs resmi Jepang masing-masing artis, akun X resmi masing-masing grup/artis, serta pemberitahuan dan siaran online dari komunitas resmi Weverse, dan tautan sumber dilampirkan pada setiap jadwal. Untuk entri yang URL postingan X resminya tidak dapat diperoleh, situs web resmi atau sumber serupa yang memuat pengumuman yang sama ditautkan sebagai sumber. Untuk informasi yang tidak dapat diperiksa secara langsung karena dinding login X atau tampilan khusus anggota Weverse, hanya bagian yang dapat dikonfirmasi yang dicantumkan, dan informasi yang belum terkonfirmasi tidak ditambahkan berdasarkan spekulasi. Rencana yang tanggalnya belum diumumkan akan ditambahkan segera setelah diumumkan.", "Tanggal perilisan CD di masa lalu ({pastReleaseCount} entri) didasarkan pada diskografi Wikipedia dan mencakup, berdasarkan grup, album studio, mini album, album repackage, album best, album spesial, dan single album, serta CD single Jepang/Korea (rilisan digital saja, album live, remix, karya video, dan karya solo/unit pada prinsipnya dikecualikan; KANGTA, BoA, XngHan&Xoul, dan NCT secara keseluruhan dicantumkan). Ketuk tanggal untuk melihat tahun perilisan dan peringatannya. Entri dalam \"Hari Ini di Masa Lalu\" tertaut ke YouTube (tautan langsung jika video resmi dapat dikonfirmasi, dan tautan ke hasil pencarian bertanda \"Pencarian YouTube\" jika tidak dapat dikonfirmasi).", "Konser masa lalu ({pastConcertCount} entri) didasarkan pada Wikipedia dan sumber lainnya, serta mencakup tanggal konser di Jepang dari tur utama dan konser solo, juga konser SMTOWN LIVE di Jepang (konser di luar negeri, fan meeting, showcase, dan penampilan festival pada prinsipnya dikecualikan). KANGTA, Hearts2Hearts, XngHan&Xoul, dan SMTR25 tidak memiliki entri karena belum ada konser solo di Jepang yang memenuhi kriteria yang terkonfirmasi.", "Batas waktu pendaftaran acara perilisan ditampilkan dalam peringatan batas waktu, dan tanggal pengumuman hasil undian ({lotteryCount} entri) ditampilkan di bagian hasil undian terdekat. Tanggal pengumuman hasil undian hanya mencakup tanggal mendatang yang dapat dikonfirmasi melalui pengumuman resmi dan sumber serupa (yang belum terkonfirmasi tidak ditambahkan berdasarkan spekulasi). Jika batas waktu pembayaran diketahui, tanggal tersebut juga ditampilkan.", "Foto dalam perkenalan anggota hanya ditampilkan untuk orang yang dapat dikonfirmasi melalui situs resmi seperti profil resmi Jepang, dan postingan di Instagram resmi (akun resmi pribadi dan grup) serta sumber serupa (foto hasil jepretan penggemar dan gambar hasil pindaian tidak digunakan; semua anggota yang tercantum memiliki foto). Untuk f(x), Victoria, Amber, Luna, dan Krystal ditampilkan menggunakan potongan dari gambar profil resmi mereka di situs resmi Jepang (fx-jp.jp). Chen ditampilkan dari postingan ulang tahun di Instagram resmi EXO, D.O. dari poster pameran foto billboard_korea, Sulli dari foto mengenakan gaun merah muda, serta Charlie dan Jaewon dari SMTR25 dari foto dengan kredit resmi yang diterbitkan oleh Kstyle. MARK ditampilkan menggunakan foto profil resmi Jepang NCT-nya. Setiap kartu anggota juga menyertakan tautan ke Instagram resmi mereka.", "Usia dihitung secara otomatis dari tahun kelahiran sebagai \"berapa usia yang dicapai pada ulang tahun di tahun yang ditampilkan.\" Mengganti tahun juga akan mengubah usia."]};
+const descLoc = (a) => (LANG === "ja" ? a.description : ((DESC_I18N[a.description] || {})[LANG] || a.description));
+const noteLoc = (note) => (LANG === "ja" || !note ? note : ((NOTE_I18N[note] || {})[LANG] || note));
+
 const WEEK = ["日","月","火","水","木","金","土"];
 const pad = (n) => String(n).padStart(2, "0");
 const dateKey = (y, m, d) => `${y}-${pad(m)}-${pad(d)}`;
@@ -198,7 +846,7 @@ const state = {
 };
 
 const groupColor = (key) => (DATA.groups.find((g) => g.key === key) || {}).color || "#ff2e88";
-const catLabel = (c) => (DATA.categories.find((x) => x.key === c) || {}).label || c;
+const catLabel = (c) => (I18N[LANG].categories || {})[c] || (DATA.categories.find((x) => x.key === c) || {}).label || c;
 const isPastCat = (c) => c === "pastRelease" || c === "pastConcert";
 const isMemorial = (a) => a.nameEn === "JONGHYUN" || a.nameEn === "SULLI";
 const birthdayIcon = (a) => (isMemorial(a) ? "🕊" : "🎂");
@@ -229,9 +877,9 @@ function heroPhotosHtml(list, small) {
   const figs = list.map(({ a }) => {
     const photo = photos[heroPhotoKey(a)] || photos[a.photoKey];
     const visual = photo
-      ? `<img src="${photo}" alt="${esc(a.nameJa)}の公式写真">`
-      : `<div class="ph-initial" aria-hidden="true">${esc(a.nameJa.slice(0, 1))}</div>`;
-    return `<figure>${visual}<figcaption>${esc(a.nameJa)}</figcaption></figure>`;
+      ? `<img src="${photo}" alt="${esc(t("officialPhotoAlt", { name: nameOf(a) }))}">`
+      : `<div class="ph-initial" aria-hidden="true">${esc(nameOf(a).slice(0, 1))}</div>`;
+    return `<figure>${visual}<figcaption>${esc(nameOf(a))}</figcaption></figure>`;
   }).join("");
   return `<div class="hero-photos${small ? " small" : ""}">${figs}</div>`;
 }
@@ -243,7 +891,8 @@ function birthParts(a) {
 const ageInYear = (a, year) => year - birthParts(a).y;
 function ageText(a, year) {
   const age = ageInYear(a, year);
-  return isMemorial(a) ? `${year}年（${age}歳）` : `${year}年は${age}歳`;
+  // ジョンヒョン・ソルリは全言語で「（○歳）」表記を維持する
+  return isMemorial(a) ? `${year}年（${age}歳）` : t("ageTurns", { year, age });
 }
 function nextBirthday(a) {
   const { m, d } = birthParts(a);
@@ -253,7 +902,7 @@ function nextBirthday(a) {
   return { a, occ, days: Math.round((occ.getTime() - t.getTime()) / 86400000), age: ageInYear(a, occ.getFullYear()) };
 }
 function fmtDate(y, m, d) {
-  return `${y}年${m}月${d}日（${WEEK[new Date(y, m - 1, d).getDay()] || ""}）`;
+  return fmtDateLoc(y, m, d);
 }
 const fmtKey = (key) => { const [y, m, d] = key.split("-").map(Number); return fmtDate(y, m, d); };
 function daysUntil(key) {
@@ -317,26 +966,26 @@ function heroHtml(d) {
   if (heroEvent) {
     const du = daysUntil(heroEvent.date);
     inner = `
-      <p class="kicker">${esc(catLabel(heroEvent.category))}${du === 0 ? "・今日！" : "まで"}</p>
+      <p class="kicker">${esc(t(du === 0 ? "catToday" : "catUntil", { cat: catLabel(heroEvent.category) }))}</p>
       <div class="big"><span class="dday">${du === 0 ? "D-DAY" : `D-${du}`}</span>
       <span class="title">${esc(heroEvent.title)}</span></div>
-      <p class="sub">${heroEvent.groupLabel ? `${esc(heroEvent.groupLabel)}・` : ""}${fmtKey(heroEvent.date)}${heroEvent.timeText ? `・${esc(heroEvent.timeText)}` : ""}${heroEvent.note ? `・${esc(heroEvent.note)}` : ""}</p>
-      <button type="button" class="jump" data-jump="${heroEvent.date}">カレンダーで見る</button>`;
+      <p class="sub">${heroEvent.groupLabel ? `${esc(groupLabelLoc(heroEvent.groupLabel))}・` : ""}${fmtKey(heroEvent.date)}${heroEvent.timeText ? `・${esc(heroEvent.timeText)}` : ""}${heroEvent.note ? `・${esc(heroEvent.note)}` : ""}</p>
+      <button type="button" class="jump" data-jump="${heroEvent.date}">${t("viewCalendar")}</button>`;
   } else if (next) {
     const sameDay = d.upcoming.filter((u) => u.days === next.days);
     inner = `
-      <p class="kicker">${next.days === 0 ? "🎂 今日が誕生日！" : "D-DAY・次の誕生日まで"}</p>
+      <p class="kicker">${t(next.days === 0 ? "birthdayToday" : "nextBirthdayUntil")}</p>
       <div class="big"><span class="dday">${next.days === 0 ? "D-DAY" : `D-${next.days}`}</span>
-      <span class="title lg">${sameDay.map((u) => esc(u.a.nameJa)).join("、")}</span></div>
+      <span class="title lg">${sameDay.map((u) => esc(nameOf(u.a))).join(LANG === "ja" ? "、" : ", ")}</span></div>
       ${heroPhotosHtml(sameDay, false)}
-      ${sameDay.map((u) => `<p class="sub">${birthdayIcon(u.a)} ${esc(u.a.nameJa)}（${esc(u.a.nameEn)}）・${esc(u.a.groupLabel)}・${fmtDate(u.occ.getFullYear(), u.occ.getMonth() + 1, u.occ.getDate())}・${ageText(u.a, u.occ.getFullYear())}</p>`).join("")}
-      <button type="button" class="jump" data-jump="${dateKey(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}">カレンダーで見る</button>`;
+      ${sameDay.map((u) => `<p class="sub">${birthdayIcon(u.a)} ${esc(nameOf(u.a))}${LANG === "ja" ? `（${esc(u.a.nameEn)}）` : ""}・${esc(groupLabelLoc(u.a.groupLabel))}・${fmtDate(u.occ.getFullYear(), u.occ.getMonth() + 1, u.occ.getDate())}・${ageText(u.a, u.occ.getFullYear())}</p>`).join("")}
+      <button type="button" class="jump" data-jump="${dateKey(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}">${t("viewCalendar")}</button>`;
   }
   if (heroEvent && next) {
     const sameDay = d.upcoming.filter((u) => u.days === next.days);
-    inner += `<p class="sub2">${birthdayIcon(next.a)} 次の誕生日: ${sameDay.map((u) => esc(u.a.nameJa)).join("、")}（${next.days === 0 ? "今日" : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>${heroPhotosHtml(sameDay, true)}`;
+    inner += `<p class="sub2">${birthdayIcon(next.a)} ${t("nextBirthday")}: ${sameDay.map((u) => esc(nameOf(u.a))).join(LANG === "ja" ? "、" : ", ")}（${next.days === 0 ? t("todayWord") : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>${heroPhotosHtml(sameDay, true)}`;
   }
-  return `<section class="hero" aria-label="次の予定">${inner}</section>`;
+  return `<section class="hero" aria-label="${esc(t("nextEventAria"))}">${inner}</section>`;
 }
 
 function todayHtml(d) {
@@ -353,19 +1002,19 @@ function todayHtml(d) {
 
   let todayInner;
   if (todayCount === 0) {
-    todayInner = `<p class="empty">今日はありません</p>`;
+    todayInner = `<p class="empty">${t("noneToday")}</p>`;
   } else {
     const items = [];
     for (const { a, age } of todayBirthdays) {
-      items.push(`<li><button type="button" class="link-btn" data-jump="${d.todayKey}">${birthdayIcon(a)} ${esc(a.nameJa)}（${esc(a.groupLabel)}）の誕生日・${ageText(a, today.getFullYear())}${isMemorial(a) ? "" : `（${age}歳）`}</button></li>`);
+      items.push(`<li><button type="button" class="link-btn" data-jump="${d.todayKey}">${birthdayIcon(a)} ${esc(t("birthdayLine", { name: nameOf(a), group: groupLabelLoc(a.groupLabel), age: ageText(a, today.getFullYear()) }))}${isMemorial(a) ? "" : ` (${t("ageShort", { age })})`}</button></li>`);
     }
     for (const e of todayEvents) {
       items.push(`<li><button type="button" class="link-btn" data-jump="${d.todayKey}">${esc(catLabel(e.category))} ${esc(e.title)}${e.timeText ? `・${esc(e.timeText)}` : ""}</button></li>`);
     }
     for (const e of todayThisYear) {
       const label = e.category === "pastRelease"
-        ? `💿 ${esc(e.title)}（今日発売）`
-        : `🎤 ${esc(e.groupLabel)}「${esc(e.title)}」${e.note ? `（${esc(e.note)}）` : ""}（今日開催）`;
+        ? esc(t("releasedToday", { title: e.title }))
+        : esc(t("heldToday", { group: groupLabelLoc(e.groupLabel), title: e.title, note: e.note ? ` (${e.note})` : "" }));
       items.push(`<li><button type="button" class="link-btn" data-jump="${d.todayKey}">${label}</button></li>`);
     }
     todayInner = `<ul>${items.join("")}</ul>`;
@@ -373,18 +1022,18 @@ function todayHtml(d) {
 
   let pastInner;
   if (pastCount === 0) {
-    pastInner = `<p class="empty">過去の今日はありません</p>`;
+    pastInner = `<p class="empty">${t("nonePastToday")}</p>`;
   } else {
     const items = [];
     for (const e of pastReleases) {
       const y = Number(e.date.slice(0, 4));
       const yt = youtubeLink(e);
-      items.push(`<li><a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(e.title)}をYouTubeで${yt.official ? "見る" : "検索する"}">▶ 💿 ${esc(e.title)}（${y}年発売・発売${today.getFullYear() - y}周年）<span class="yt-badge">${yt.official ? "YouTube" : "YouTube検索"}</span></a></li>`);
+      items.push(`<li><a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: e.title }))}">${esc(t("releasedAnniv", { title: e.title, y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
     }
     for (const e of pastConcerts) {
       const y = Number(e.date.slice(0, 4));
       const yt = youtubeLink(e);
-      items.push(`<li><a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(e.groupLabel)}「${esc(e.title)}」をYouTubeで${yt.official ? "見る" : "検索する"}">▶ 🎤 ${esc(e.groupLabel)}「${esc(e.title)}」${e.note ? `（${esc(e.note)}）` : ""}（${y}年開催・${today.getFullYear() - y}年前）<span class="yt-badge">${yt.official ? "YouTube" : "YouTube検索"}</span></a></li>`);
+      items.push(`<li><a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: e.title }))}">${esc(t("heldYearsAgo", { group: groupLabelLoc(e.groupLabel), title: e.title, note: e.note ? ` (${e.note})` : "", y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
     }
     pastInner = `<ul>${items.join("")}</ul>`;
   }
@@ -394,15 +1043,15 @@ function todayHtml(d) {
     const next = d.upcoming[0];
     const nextEvent = d.upcomingEvents.find((e) => e.category !== "deadline");
     if (next || nextEvent) {
-      note = `<p class="next-note">${next ? `次の誕生日は${esc(next.a.nameJa)}（${next.occ.getMonth() + 1}月${next.occ.getDate()}日・D-${next.days}）` : ""}${nextEvent ? `${next ? "、" : ""}次の予定は「${esc(nextEvent.title)}」（${nextEvent.date.split("-").slice(1).join("/")}・D-${daysUntil(nextEvent.date)}）` : ""}です。</p>`;
+      note = `<p class="next-note">${next ? esc(t("nextBirthdayNote", { name: nameOf(next.a), m: next.occ.getMonth() + 1, d: next.occ.getDate(), date: fmtMonthDayLoc(next.occ.getMonth() + 1, next.occ.getDate()), n: next.days })) : ""}${nextEvent ? `${next ? (LANG === "ja" ? "、" : ", ") : ""}${esc(t("nextEventNote", { title: nextEvent.title, date: nextEvent.date.split("-").slice(1).join("/"), n: daysUntil(nextEvent.date) }))}` : ""}${t("noteEnd")}</p>`;
     }
   }
   return `
-  <section class="card" aria-label="今日は何の日">
-    <h2>📅 今日は何の日？（${today.getMonth() + 1}月${today.getDate()}日）</h2>
+  <section class="card" aria-label="${esc(t("todayIsWhatAria"))}">
+    <h2>${esc(t("todayIsWhat", { m: today.getMonth() + 1, d: today.getDate(), date: fmtMonthDayLoc(today.getMonth() + 1, today.getDate()) }))}</h2>
     <div class="today-grid">
-      <div class="today-box"><h3>今日</h3>${todayInner}</div>
-      <div class="today-box"><h3>過去の今日</h3>${pastInner}</div>
+      <div class="today-box"><h3>${t("todayHead")}</h3>${todayInner}</div>
+      <div class="today-box"><h3>${t("pastTodayHead")}</h3>${pastInner}</div>
     </div>${note}
   </section>`;
 }
@@ -410,33 +1059,33 @@ function todayHtml(d) {
 function alarmHtml(d) {
   const deadlines = d.groupEvents.filter((e) => e.category === "deadline" && e.date >= d.todayKey).slice(0, 5);
   const inner = deadlines.length === 0
-    ? `<p class="empty">近い締切はありません</p>`
+    ? `<p class="empty">${t("noDeadlines")}</p>`
     : `<ul class="alert-list">${deadlines.map((e) => {
         const du = daysUntil(e.date);
         const urgent = du <= 1;
         return `<li><button type="button" class="alert-btn${urgent ? " urgent" : ""}" data-jump="${e.date}">
-          <span class="when">${du === 0 ? "🔔 今日締切！" : du === 1 ? "🔔 明日締切！" : `D-${du}`}</span>
+          <span class="when">${du === 0 ? t("deadlineToday") : du === 1 ? t("deadlineTomorrow") : `D-${du}`}</span>
           <span>${esc(e.title)}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(e.timeText)}` : ""}</span>
         </button></li>`;
       }).join("")}</ul>`;
-  return `<section class="card alarm" aria-label="締切アラート"><h2>⏰ 締切アラート</h2>${inner}</section>`;
+  return `<section class="card alarm" aria-label="${esc(t("deadlineAlertAria"))}"><h2>${t("deadlineAlert")}</h2>${inner}</section>`;
 }
 
 function lotteryHtml(d) {
   const items = d.groupEvents.filter((e) => e.category === "lottery" && e.date >= d.todayKey).slice(0, 5);
   const inner = items.length === 0
-    ? `<p class="empty">近い当落はありません</p>`
+    ? `<p class="empty">${t("noLottery")}</p>`
     : `<ul class="alert-list">${items.map((e) => {
         const du = daysUntil(e.date);
         return `<li><button type="button" class="alert-btn" data-jump="${e.date}">
-          <span class="when">${du === 0 ? "今日発表！" : du === 1 ? "明日発表！" : `D-${du}（あと${du}日）`}</span>
+          <span class="when">${du === 0 ? t("announceToday") : du === 1 ? t("announceTomorrow") : t("daysLeft", { n: du })}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(e.timeText)}` : ""}</span>
           <span style="display:block;margin-top:.125rem">${esc(e.title)}</span>
           ${e.note ? `<span class="note">${esc(e.note)}</span>` : ""}
         </button></li>`;
       }).join("")}</ul>`;
-  return `<section class="card lottery" aria-label="近い当落"><h2>🎟 近い当落</h2>${inner}</section>`;
+  return `<section class="card lottery" aria-label="${esc(t("lotteryAria"))}"><h2>${t("lotteryHead")}</h2>${inner}</section>`;
 }
 
 function searchHtml(d) {
@@ -450,42 +1099,42 @@ function searchHtml(d) {
       e.title.toLowerCase().includes(q) || e.groupLabel.toLowerCase().includes(q)).slice(0, 20);
     const items = [];
     if (artistHits.length === 0 && eventHits.length === 0) {
-      items.push(`<li class="none">見つかりませんでした</li>`);
+      items.push(`<li class="none">${t("notFound")}</li>`);
     }
     for (const a of artistHits) {
       const p = birthParts(a);
       items.push(`<li><button type="button" data-jump="${dateKey(state.viewY, p.m, p.d)}">
         <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
-        <span class="bold">${esc(a.nameJa)}</span><span class="small dim">${esc(a.groupLabel)}</span>
-        <span class="ml-auto">${p.m}月${p.d}日・${ageText(a, state.viewY)}</span></button></li>`);
+        <span class="bold">${esc(nameOf(a))}</span><span class="small dim">${esc(groupLabelLoc(a.groupLabel))}</span>
+        <span class="ml-auto">${fmtMonthDayLoc(p.m, p.d)}・${ageText(a, state.viewY)}</span></button></li>`);
     }
     for (const e of eventHits) {
       const [y, m, dd] = e.date.split("-").map(Number);
       items.push(`<li><button type="button" data-jump="${e.date}">
         <span class="small bold" style="color:var(--accent-deep);flex:none">${esc(catLabel(e.category))}</span>
         <span class="bold truncate">${esc(e.title)}</span>
-        <span class="ml-auto" style="flex:none">${y}年${m}月${dd}日</span></button></li>`);
+        <span class="ml-auto" style="flex:none">${fmtDate(y, m, dd)}</span></button></li>`);
     }
     results = `<ul class="search-results">${items.join("")}</ul>`;
   }
   return `
   <div class="search">
-    <label for="search">検索（アーティスト・CD・公演・予定）</label>
-    <input id="search" type="search" value="${esc(state.search)}" placeholder="名前・作品名・公演名で検索（例: スンハン、Waste No Time、SMTOWN）">
+    <label for="search">${t("searchLabel")}</label>
+    <input id="search" type="search" value="${esc(state.search)}" placeholder="${esc(t("searchPlaceholder"))}">
     ${results}
   </div>`;
 }
 
 function filtersHtml() {
-  const groupChips = [`<button type="button" class="chip${state.groupFilter === "all" ? " active" : ""}" aria-pressed="${state.groupFilter === "all"}" data-group="all">すべて</button>`]
+  const groupChips = [`<button type="button" class="chip${state.groupFilter === "all" ? " active" : ""}" aria-pressed="${state.groupFilter === "all"}" data-group="all">${t("all")}</button>`]
     .concat(DATA.groups.map((g) =>
-      `<button type="button" class="chip${state.groupFilter === g.key ? " active" : ""}" aria-pressed="${state.groupFilter === g.key}" data-group="${g.key}"><span class="dot" style="background:${g.color}" aria-hidden="true"></span>${esc(g.label)}</button>`))
+      `<button type="button" class="chip${state.groupFilter === g.key ? " active" : ""}" aria-pressed="${state.groupFilter === g.key}" data-group="${g.key}"><span class="dot" style="background:${g.color}" aria-hidden="true"></span>${esc(groupLabelLoc(g.label))}</button>`))
     .join("");
   const catChips = DATA.categories.map((c) =>
     `<button type="button" class="chip${state.catFilter === c.key ? " active" : ""}" aria-pressed="${state.catFilter === c.key}" data-cat="${c.key}">${esc(c.label)}</button>`).join("");
   return `
-  <div class="filters" role="group" aria-label="グループで絞り込み"><div class="chips">${groupChips}</div></div>
-  <div class="filters" role="group" aria-label="カテゴリで絞り込み"><div class="chips">${catChips}</div></div>`;
+  <div class="filters" role="group" aria-label="${esc(t("groupFilterAria"))}"><div class="chips">${groupChips}</div></div>
+  <div class="filters" role="group" aria-label="${esc(t("catFilterAria"))}"><div class="chips">${catChips}</div></div>`;
 }
 
 function calendarHtml(d) {
@@ -498,7 +1147,7 @@ function calendarHtml(d) {
   while (cells.length % 7 !== 0) cells.push(null);
 
   const years = [];
-  for (let y = 2000; y <= 2028; y++) years.push(`<option value="${y}"${y === viewY ? " selected" : ""}>${y}年</option>`);
+  for (let y = 2000; y <= 2028; y++) years.push(`<option value="${y}"${y === viewY ? " selected" : ""}>${t("yearOption", { y })}</option>`);
 
   const dayCells = cells.map((day) => {
     if (day === null) return `<div></div>`;
@@ -510,35 +1159,35 @@ function calendarHtml(d) {
       .sort((x, y) => Number(isPastCat(x.category)) - Number(isPastCat(y.category)));
     const isToday = viewY === today.getFullYear() && viewM === today.getMonth() + 1 && day === today.getDate();
     const isSel = state.selected === key;
-    const label = `${viewY}年${viewM}月${day}日${bds.length ? ` 誕生日: ${bds.map((a) => `${a.nameJa} ${ageText(a, viewY)}`).join("、")}` : ""}${evs.length ? ` 予定${evs.length}件` : ""}`;
+    const label = t("dayAria", { date: fmtDate(viewY, viewM, day), bd: bds.length ? t("dayAriaBd", { list: bds.map((a) => `${nameOf(a)} ${ageText(a, viewY)}`).join(LANG === "ja" ? "、" : ", ") }) : "", ev: evs.length ? t("dayAriaEv", { n: evs.length }) : "" });
     return `<button type="button" class="day${bds.length || evs.length ? " has" : ""}${isSel ? " sel" : ""}${isToday ? " today-cell" : ""}"
       aria-label="${esc(label)}" aria-pressed="${isSel}" data-day="${key}">
       <span class="num">${day}</span>
-      ${bds.slice(0, 2).map((a) => `<span class="bd-pill" style="background:${groupColor(a.groupKey)}">${birthdayIcon(a)}${esc(a.nameJa)}<br>${isMemorial(a) ? `（${ageInYear(a, viewY)}歳）` : `${ageInYear(a, viewY)}歳`}</span>`).join("")}
-      ${bds.length > 2 ? `<span class="more">+${bds.length - 2}人</span>` : ""}
+      ${bds.slice(0, 2).map((a) => `<span class="bd-pill" style="background:${groupColor(a.groupKey)}">${birthdayIcon(a)}${esc(nameOf(a))}<br>${isMemorial(a) ? `（${ageInYear(a, viewY)}歳）` : t("ageShort", { age: ageInYear(a, viewY) })}</span>`).join("")}
+      ${bds.length > 2 ? `<span class="more">${t("morePeople", { n: bds.length - 2 })}</span>` : ""}
       ${evs.slice(0, 1).map((e) => `<span class="ev">${esc(catLabel(e.category).split(" ")[0])} ${esc(e.title)}</span>`).join("")}
-      ${evs.length > 1 ? `<span class="more">予定+${evs.length - 1}</span>` : ""}
+      ${evs.length > 1 ? `<span class="more">${t("moreEvents", { n: evs.length - 1 })}</span>` : ""}
     </button>`;
   }).join("");
 
   return `
-  <section class="card" aria-label="月表示カレンダー">
+  <section class="card" aria-label="${esc(t("calendarAria"))}">
     <div class="cal-head">
       <div class="cal-nav">
-        <button type="button" class="cal-btn narrow" aria-label="前の年" data-move-year="-1">«</button>
-        <button type="button" class="cal-btn" aria-label="前の月" data-move-month="-1">‹</button>
+        <button type="button" class="cal-btn narrow" aria-label="${esc(t("prevYear"))}" data-move-year="-1">«</button>
+        <button type="button" class="cal-btn" aria-label="${esc(t("prevMonth"))}" data-move-month="-1">‹</button>
       </div>
       <h2 class="cal-title">
-        <label class="sr-only" for="year-select">年を選ぶ</label>
-        <select id="year-select">${years.join("")}</select>${viewM}月
+        <label class="sr-only" for="year-select">${t("selectYear")}</label>
+        <select id="year-select">${years.join("")}</select>${esc(t("monthTitle", { m: viewM, month: (MONTH_I18N[LANG] || [])[viewM - 1] || viewM }))}
       </h2>
       <div class="cal-nav">
-        <button type="button" class="cal-btn today" data-today="1">今日</button>
-        <button type="button" class="cal-btn" aria-label="次の月" data-move-month="1">›</button>
-        <button type="button" class="cal-btn narrow" aria-label="次の年" data-move-year="1">»</button>
+        <button type="button" class="cal-btn today" data-today="1">${t("todayWord")}</button>
+        <button type="button" class="cal-btn" aria-label="${esc(t("nextMonth"))}" data-move-month="1">›</button>
+        <button type="button" class="cal-btn narrow" aria-label="${esc(t("nextYear"))}" data-move-year="1">»</button>
       </div>
     </div>
-    <div class="week">${WEEK.map((w, i) => `<div class="${i === 0 ? "sun" : i === 6 ? "sat" : ""}">${w}</div>`).join("")}</div>
+    <div class="week">${WEEK_I18N[LANG].map((w, i) => `<div class="${i === 0 ? "sun" : i === 6 ? "sat" : ""}">${w}</div>`).join("")}</div>
     <div class="days">${dayCells}</div>
   </section>`;
 }
@@ -551,16 +1200,16 @@ function eventRowHtml(e, opts) {
   if (isPastCat(e.category)) {
     const years = contextYear - y;
     anniv = `<p class="anniv">${e.category === "pastRelease"
-      ? `${y}年発売${years > 0 ? `・${contextYear}年で発売${years}周年` : years === 0 ? "・今年発売" : ""}`
-      : `${y}年開催${years > 0 ? `・${contextYear}年で${years}年前` : years === 0 ? "・今年開催" : ""}`}</p>`;
+      ? `${t("releasedIn", { y })}${years > 0 ? t("annivYears", { year: contextYear, n: years }) : years === 0 ? t("thisYearRelease") : ""}`
+      : `${t("heldIn", { y })}${years > 0 ? t("yearsAgoIn", { year: contextYear, n: years }) : years === 0 ? t("thisYearHeld") : ""}`}</p>`;
   }
   const url = safeUrl(e.url);
   return `<li class="event-row">
     <p class="t">${esc(catLabel(e.category))} ${esc(e.title)}</p>
-    <p class="meta">${showDate ? `${fmtKey(e.date)} ` : ""}${esc(e.timeText)}${e.groupLabel ? `・${esc(e.groupLabel)}` : ""}</p>
+    <p class="meta">${showDate ? `${fmtKey(e.date)} ` : ""}${esc(e.timeText)}${e.groupLabel ? `・${esc(groupLabelLoc(e.groupLabel))}` : ""}</p>
     ${e.note ? `<p class="note">${esc(e.note)}</p>` : ""}
     ${anniv}
-    ${url ? `<a class="src" href="${esc(url)}" target="_blank" rel="noreferrer">${isPastCat(e.category) ? "出典（Wikipedia等）を開く" : "出典リンクを開く"}</a>` : ""}
+    ${url ? `<a class="src" href="${esc(url)}" target="_blank" rel="noreferrer">${isPastCat(e.category) ? t("sourcePast") : t("sourceLink")}</a>` : ""}
   </li>`;
 }
 
@@ -574,7 +1223,7 @@ function detailHtml(d) {
   let body = "";
   if (state.detailOpen) {
     if (count === 0) {
-      body = `<p class="empty">この日の誕生日・予定はありません</p>`;
+      body = `<p class="empty">${t("noDetail")}</p>`;
     } else {
       const items = [];
       for (const a of selBirthdays) {
@@ -583,10 +1232,10 @@ function detailHtml(d) {
         items.push(`<li class="bd-row">
           <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
           <div>
-            <p class="name">${birthdayIcon(a)} ${esc(a.nameJa)} <span class="small dim">${esc(a.nameEn)}</span></p>
-            <p style="font-size:.875rem">${esc(a.groupLabel)}・${p.y}年${p.m}月${p.d}日生まれ・<strong>${ageText(a, selY)}</strong></p>
-            ${a.note ? `<p class="small dim">${esc(a.note)}</p>` : ""}
-            ${src ? `<a class="src" href="${esc(src)}" target="_blank" rel="noreferrer">出典: ${esc(a.sourceLabel)}</a>` : ""}
+            <p class="name">${birthdayIcon(a)} ${esc(nameOf(a))}${LANG === "ja" ? ` <span class="small dim">${esc(a.nameEn)}</span>` : ""}</p>
+            <p style="font-size:.875rem">${esc(groupLabelLoc(a.groupLabel))}・${t("born", { date: fmtDate(p.y, p.m, p.d) })}・<strong>${ageText(a, selY)}</strong></p>
+            ${a.note ? `<p class="small dim">${esc(noteLoc(a.note))}</p>` : ""}
+            ${src ? `<a class="src" href="${esc(src)}" target="_blank" rel="noreferrer">${esc(t("source", { label: a.sourceLabel }))}</a>` : ""}
           </div></li>`);
       }
       for (const e of selEvents) items.push(eventRowHtml(e, { contextYear: selY }));
@@ -595,9 +1244,9 @@ function detailHtml(d) {
     body = `<div class="collapse-body">${body}</div>`;
   }
   return `
-  <section class="card" id="selected-date-detail" aria-label="選択した日の詳細" style="scroll-margin-top:1rem">
+  <section class="card" id="selected-date-detail" aria-label="${esc(t("detailAria"))}" style="scroll-margin-top:1rem">
     <button type="button" class="collapse-head" aria-expanded="${state.detailOpen}" data-toggle-detail="1">
-      <span>${fmtDate(selY, selM, selD)}（${count}件）</span><span aria-hidden="true">${state.detailOpen ? "▾" : "▸"}</span>
+      <span>${esc(t("dateCount", { date: fmtDate(selY, selM, selD), n: count }))}</span><span aria-hidden="true">${state.detailOpen ? "▾" : "▸"}</span>
     </button>${body}
   </section>`;
 }
@@ -617,23 +1266,23 @@ function upcomingBirthdaysHtml(d) {
   const items = d.upcoming.slice(0, 12).map(({ a, occ, days }) => `
     <li><button type="button" data-jump="${dateKey(occ.getFullYear(), occ.getMonth() + 1, occ.getDate())}">
       <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
-      <span class="bold">${esc(a.nameJa)}</span><span class="small dim">${esc(a.groupLabel)}</span>
-      <span class="ml-auto" style="text-align:right;font-size:.875rem">${occ.getMonth() + 1}月${occ.getDate()}日・${ageText(a, occ.getFullYear())}<span class="dday-tag">${days === 0 ? "D-DAY" : `D-${days}`}</span></span>
+      <span class="bold">${esc(nameOf(a))}</span><span class="small dim">${esc(groupLabelLoc(a.groupLabel))}</span>
+      <span class="ml-auto" style="text-align:right;font-size:.875rem">${fmtMonthDayLoc(occ.getMonth() + 1, occ.getDate())}・${ageText(a, occ.getFullYear())}<span class="dday-tag">${days === 0 ? "D-DAY" : `D-${days}`}</span></span>
     </button></li>`).join("");
-  return collapsibleHtml("upcomingBirthdays", "今後の誕生日", `<ul class="upcoming-list">${items}</ul>`);
+  return collapsibleHtml("upcomingBirthdays", t("upcomingBirthdays"), `<ul class="upcoming-list">${items}</ul>`);
 }
 
 function upcomingEventsHtml(d) {
   const body = d.upcomingEvents.length === 0
-    ? `<p class="empty">今後の予定はありません</p>`
+    ? `<p class="empty">${t("noUpcomingEvents")}</p>`
     : `<ul class="event-list">${d.upcomingEvents.slice(0, 15).map((e) => eventRowHtml(e, { showDate: true })).join("")}</ul>`;
-  return collapsibleHtml("upcomingEvents", "今後の予定（公演・リリース・リリイベ・締切・当落・配信）", body);
+  return collapsibleHtml("upcomingEvents", t("upcomingEvents"), body);
 }
 
 function membersHtml(d) {
   let body;
   if (!state.photosLoaded) {
-    body = `<p class="empty">${state.photosLoading ? "写真を読み込み中…" : "写真を読み込んでいます…"}</p>`;
+    body = `<p class="empty">${t("photosLoading")}</p>`;
   } else {
     const photos = window.MEMBER_PHOTOS || {};
     const groups = DATA.groups.map((g) => {
@@ -644,42 +1293,38 @@ function membersHtml(d) {
         const photoKey = (a.photoKeysByUnit && a.photoKeysByUnit[g.key]) || a.photoKey;
         const photo = photos[photoKey] || photos[a.photoKey];
         const img = photo
-          ? `<img src="${photo}" alt="${esc(a.nameJa)}の公式Instagram等で確認できた写真" loading="lazy">`
-          : `<div class="member-initial" style="background:${g.color}" aria-hidden="true">${esc(a.nameJa.slice(0, 1))}</div>`;
+          ? `<img src="${photo}" alt="${esc(t("memberPhotoAlt", { name: nameOf(a) }))}" loading="lazy">`
+          : `<div class="member-initial" style="background:${g.color}" aria-hidden="true">${esc(nameOf(a).slice(0, 1))}</div>`;
         return `<li class="member-card">${img}
           <div class="member-info">
-            <button type="button" class="member-name" data-jump="${dateKey(state.viewY, p.m, p.d)}">${esc(a.nameJa)}<span class="small dim" style="margin-left:.375rem">${esc(a.nameEn)}</span></button>
-            <p>${birthdayIcon(a)} ${p.y}年${p.m}月${p.d}日生まれ・${ageText(a, today.getFullYear())}</p>
-            ${a.description ? `<p class="desc">${esc(a.description)}</p>` : ""}
-            ${a.note ? `<p class="dim">${esc(a.note)}</p>` : ""}
+            <button type="button" class="member-name" data-jump="${dateKey(state.viewY, p.m, p.d)}">${esc(nameOf(a))}${LANG === "ja" ? `<span class="small dim" style="margin-left:.375rem">${esc(a.nameEn)}</span>` : ""}</button>
+            <p>${birthdayIcon(a)} ${t("born", { date: fmtDate(p.y, p.m, p.d) })}・${ageText(a, today.getFullYear())}</p>
+            ${a.description ? `<p class="desc">${esc(descLoc(a))}</p>` : ""}
+            ${a.note ? `<p class="dim">${esc(noteLoc(a.note))}</p>` : ""}
             ${a.instagram ? `<p class="ig"><a href="https://www.instagram.com/${esc(a.instagram)}/" target="_blank" rel="noreferrer">Instagram @${esc(a.instagram)}</a></p>` : ""}
           </div></li>`;
       }).join("");
-      return `<div class="member-group"><h3 style="color:${g.color}">${esc(g.label)}（${members.filter((a) => a.nameEn !== "MARK").length}人）</h3><ul class="member-grid">${cards}</ul></div>`;
+      return `<div class="member-group"><h3 style="color:${g.color}">${esc(groupLabelLoc(g.label))}${t("peopleCount", { n: members.filter((a) => a.nameEn !== "MARK").length })}</h3><ul class="member-grid">${cards}</ul></div>`;
     }).join("");
-    body = `<p class="member-note">写真は公式サイト（日本公式プロフィール等）と公式Instagram（本人公式・グループ公式）等で確認できた人だけ掲載しています（掲載メンバー全員に写真があります）。各カードの「Instagram」から公式アカウントを開けます。</p>${groups}`;
+    body = `<p class="member-note">${t("memberNote")}</p>${groups}`;
   }
-  return collapsibleHtml("members", "メンバー紹介（写真・説明付き）", body);
+  return collapsibleHtml("members", t("membersTitle"), body);
 }
 
+const ABOUT_JA = ["このページはファンが作った<strong>非公式カレンダー</strong>です。SMエンタテインメントおよび各アーティストの公式ページではありません。予定は変更・中止されることがあるので、チケット申込や参加の前に必ず公式情報を確認してください。", "2026年12月18日時点でSMの主要グループとして活動するメンバー、KANGTA、BoA、f(x)、XngHan&amp;Xoul、公式に公開されているSMTR25練習生、SHINeeのジョンヒョン、そしてNCT 127／NCT DREAMの元メンバーMARKを収録しています。個人契約が別事務所でもグループ活動が続く人は含めています（少女時代、SHINeeの一部、EXO-CBX、Red Velvetのウェンディ・イェリ、WayVのテンなど）。BoAは2025年12月31日にSMとの契約を終了していますが、収録しています。f(x)は全員SMとの契約を終了していますが（ソルリは2015年脱退）、収録しています。ジョンヒョンとソルリの年齢は「（○歳）」とカッコで表示しています。MARKは2026年4月8日にSMとの契約を終了し、すべてのNCT活動を終了していますが、元メンバーとして収録しています（NCT 127／NCT DREAMのフィルターでも表示されます）。", "除外: ウィンウィン（2026年7月9日脱退）、活動休止中のソンミン・チョウミ、俳優・DJ・バーチャルアーティスト、子会社所属グループ、未公開の練習生。", "SMTR25は公式に氏名が公開されている練習生を収録しています。デビューメンバーや最終的な人数は未発表です。", "生年月日は公式プロフィール等で確認し、各人の詳細に「出典」リンクを付けています。シウォンは公式プロフィール表記（1987年2月10日）を採用しています。", "公演・リリース・リリイベ（サイン会・握手会・オンライントーク・特典会等）・締切・配信の予定は、SMTOWN OFFICIAL JAPANや各アーティスト日本公式、各グループ／アーティストの公式X、Weverse公式コミュニティのお知らせ・オンライン配信などの公式発表・報道で日付と出典を確認できたものを収録し、各予定に出典リンクを付けています。公式X投稿のURLを取得できないものは、同じ告知の公式サイト等を出典としてリンクしています。Xのログイン壁やWeverseの会員限定表示で直接確認できない分は、確認できた範囲だけを収録し、未確認分は推測で入れていません。日付が未発表の計画は、発表され次第追加します。", "過去CD発売日（{pastReleaseCount}件）はWikipediaのディスコグラフィを基に、グループ単位で正規・ミニ・リパッケージ・ベスト・スペシャル・シングルアルバムと日本／韓国CDシングルを収録しています（配信限定・ライブ盤・リミックス・映像作品・ソロ／ユニット作品は原則除外。KANGTA・BoA・XngHan&amp;Xoul・NCT全体は収録）。日付をタップすると発売年と周年が分かります。「過去の今日」の項目はYouTubeへリンクしています（公式動画を確認できたものは直接リンク、確認できないものは「YouTube検索」表示で検索結果へリンク）。", "過去公演（{pastConcertCount}件）はWikipedia等を基に、主要ツアー・単独コンサートの日本公演日とSMTOWN LIVE日本公演を収録しています（海外公演・ファンミーティング・ショーケース・フェス出演は原則除外）。KANGTA・Hearts2Hearts・XngHan&amp;Xoul・SMTR25は、対象となる日本での単独コンサートが確認できていないため収録がありません。", "リリイベの応募締切は締切アラートに、当落発表日（{lotteryCount}件）は近い当落枠に表示します。当落発表日は、公式発表等で確認できた今後の分だけを収録しています（確認できないものは推測で入れていません）。入金締切が分かるものは併記しています。", "メンバー紹介の写真は、日本公式プロフィール等の公式サイトと、公式Instagram（本人公式・グループ公式）の投稿等で確認できた人だけ掲載しています（ファン撮影・スキャン画像は使っていません。掲載メンバー全員に写真があります）。f(x)はビクトリア・アンバー・ルナ・クリスタルを日本公式サイト（fx-jp.jp）の公式プロフィール画像から切り出して掲載しています。チェンはEXO公式Instagramの誕生日投稿、ディオはbillboard_koreaの写真展ポスター、ソルリはピンクドレスの写真、SMTR25のチャーリーとジェウォンはKstyle掲載の公式クレジット付き写真を掲載しています。MARKはNCT日本公式プロフィール写真を掲載しています。各メンバーカードには公式Instagramへのリンクも付けています。", "年齢は「表示している年の誕生日で何歳になるか」を生年から自動計算しています。年を切り替えると年齢も変わります。"];
 function aboutHtml(d) {
-  const pastReleaseCount = d.events.filter((e) => e.category === "pastRelease").length;
-  const pastConcertCount = d.events.filter((e) => e.category === "pastConcert").length;
-  const lotteryCount = d.events.filter((e) => e.category === "lottery").length;
-  const body = `<div class="about">
-    <p>このページはファンが作った<strong>非公式カレンダー</strong>です。SMエンタテインメントおよび各アーティストの公式ページではありません。予定は変更・中止されることがあるので、チケット申込や参加の前に必ず公式情報を確認してください。</p>
-    <p>2026年12月18日時点でSMの主要グループとして活動するメンバー、KANGTA、BoA、f(x)、XngHan&amp;Xoul、公式に公開されているSMTR25練習生、SHINeeのジョンヒョン、そしてNCT 127／NCT DREAMの元メンバーMARKを収録しています。個人契約が別事務所でもグループ活動が続く人は含めています（少女時代、SHINeeの一部、EXO-CBX、Red Velvetのウェンディ・イェリ、WayVのテンなど）。BoAは2025年12月31日にSMとの契約を終了していますが、収録しています。f(x)は全員SMとの契約を終了していますが（ソルリは2015年脱退）、収録しています。ジョンヒョンとソルリの年齢は「（○歳）」とカッコで表示しています。MARKは2026年4月8日にSMとの契約を終了し、すべてのNCT活動を終了していますが、元メンバーとして収録しています（NCT 127／NCT DREAMのフィルターでも表示されます）。</p>
-    <p>除外: ウィンウィン（2026年7月9日脱退）、活動休止中のソンミン・チョウミ、俳優・DJ・バーチャルアーティスト、子会社所属グループ、未公開の練習生。</p>
-    <p>SMTR25は公式に氏名が公開されている練習生を収録しています。デビューメンバーや最終的な人数は未発表です。</p>
-    <p>生年月日は公式プロフィール等で確認し、各人の詳細に「出典」リンクを付けています。シウォンは公式プロフィール表記（1987年2月10日）を採用しています。</p>
-    <p>公演・リリース・リリイベ（サイン会・握手会・オンライントーク・特典会等）・締切・配信の予定は、SMTOWN OFFICIAL JAPANや各アーティスト日本公式、各グループ／アーティストの公式X、Weverse公式コミュニティのお知らせ・オンライン配信などの公式発表・報道で日付と出典を確認できたものを収録し、各予定に出典リンクを付けています。公式X投稿のURLを取得できないものは、同じ告知の公式サイト等を出典としてリンクしています。Xのログイン壁やWeverseの会員限定表示で直接確認できない分は、確認できた範囲だけを収録し、未確認分は推測で入れていません。日付が未発表の計画は、発表され次第追加します。</p>
-    <p>過去CD発売日（${pastReleaseCount}件）はWikipediaのディスコグラフィを基に、グループ単位で正規・ミニ・リパッケージ・ベスト・スペシャル・シングルアルバムと日本／韓国CDシングルを収録しています（配信限定・ライブ盤・リミックス・映像作品・ソロ／ユニット作品は原則除外。KANGTA・BoA・XngHan&amp;Xoul・NCT全体は収録）。日付をタップすると発売年と周年が分かります。「過去の今日」の項目はYouTubeへリンクしています（公式動画を確認できたものは直接リンク、確認できないものは「YouTube検索」表示で検索結果へリンク）。</p>
-    <p>過去公演（${pastConcertCount}件）はWikipedia等を基に、主要ツアー・単独コンサートの日本公演日とSMTOWN LIVE日本公演を収録しています（海外公演・ファンミーティング・ショーケース・フェス出演は原則除外）。KANGTA・Hearts2Hearts・XngHan&amp;Xoul・SMTR25は、対象となる日本での単独コンサートが確認できていないため収録がありません。</p>
-    <p>リリイベの応募締切は締切アラートに、当落発表日（${lotteryCount}件）は近い当落枠に表示します。当落発表日は、公式発表等で確認できた今後の分だけを収録しています（確認できないものは推測で入れていません）。入金締切が分かるものは併記しています。</p>
-    <p>メンバー紹介の写真は、日本公式プロフィール等の公式サイトと、公式Instagram（本人公式・グループ公式）の投稿等で確認できた人だけ掲載しています（ファン撮影・スキャン画像は使っていません。掲載メンバー全員に写真があります）。f(x)はビクトリア・アンバー・ルナ・クリスタルを日本公式サイト（fx-jp.jp）の公式プロフィール画像から切り出して掲載しています。チェンはEXO公式Instagramの誕生日投稿、ディオはbillboard_koreaの写真展ポスター、ソルリはピンクドレスの写真、SMTR25のチャーリーとジェウォンはKstyle掲載の公式クレジット付き写真を掲載しています。MARKはNCT日本公式プロフィール写真を掲載しています。各メンバーカードには公式Instagramへのリンクも付けています。</p>
-    <p>年齢は「表示している年の誕生日で何歳になるか」を生年から自動計算しています。年を切り替えると年齢も変わります。</p>
-  </div>`;
-  return collapsibleHtml("about", "対象範囲と出典について", body);
+  const counts = {
+    pastReleaseCount: d.events.filter((e) => e.category === "pastRelease").length,
+    pastConcertCount: d.events.filter((e) => e.category === "pastConcert").length,
+    lotteryCount: d.events.filter((e) => e.category === "lottery").length,
+  };
+  const paras = LANG === "ja" ? ABOUT_JA : ((ABOUT_I18N && ABOUT_I18N[LANG]) || ABOUT_JA);
+  const body = `<div class="about">${paras.map((p) => {
+    let html = p;
+    for (const [k, v] of Object.entries(counts)) html = html.split(`{${k}}`).join(String(v));
+    return `<p>${LANG === "ja" ? html : esc(html)}</p>`;
+  }).join("")}</div>`;
+  return collapsibleHtml("about", t("aboutTitle"), body);
 }
 
 function render() {
@@ -759,6 +1404,13 @@ document.getElementById("app").addEventListener("input", (ev) => {
 document.getElementById("app").addEventListener("change", (ev) => {
   if (ev.target.id === "year-select") { state.viewY = Number(ev.target.value); render(); }
 });
+document.getElementById("lang-select").addEventListener("change", (ev) => {
+  LANG = ev.target.value;
+  try { localStorage.setItem("sm-artists-calendar-lang", LANG); } catch (e) { /* noop */ }
+  applyStaticLang();
+  if (DATA) render();
+});
+applyStaticLang();
 
 fetch("data.json", { cache: "no-cache" })
   .then((res) => { if (!res.ok) throw new Error("load failed"); return res.json(); })
@@ -767,15 +1419,11 @@ fetch("data.json", { cache: "no-cache" })
     render();
     const footer = document.getElementById("footer");
     footer.hidden = false;
-    if (data.generatedAt) {
-      const dt = new Date(data.generatedAt);
-      document.getElementById("updated").textContent =
-        `データ更新: ${dt.getFullYear()}年${dt.getMonth() + 1}月${dt.getDate()}日`;
-    }
+    applyStaticLang();
   })
   .catch(() => {
     document.getElementById("app").innerHTML =
-      `<p class="status error">読み込めませんでした。再読み込みしてください。</p>`;
+      `<p class="status error">${t("loadError")}</p>`;
   });
 </script>
 </body>
