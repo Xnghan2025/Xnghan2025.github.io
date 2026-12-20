@@ -1,151 +1,4 @@
 {
- "generatedAt": "2026-12-20T15:43:23.379Z",
- "groups": [
-  {
-   "color": "#b45309",
-   "key": "kangta",
-   "label": "KANGTA"
-  },
-  {
-   "color": "#ca8a04",
-   "key": "boa",
-   "label": "BoA"
-  },
-  {
-   "color": "#dc2626",
-   "key": "tvxq",
-   "label": "東方神起"
-  },
-  {
-   "color": "#2563eb",
-   "key": "superjunior",
-   "label": "SUPER JUNIOR"
-  },
-  {
-   "color": "#f472b6",
-   "key": "snsd",
-   "label": "少女時代"
-  },
-  {
-   "color": "#14b8a6",
-   "key": "shinee",
-   "label": "SHINee"
-  },
-  {
-   "color": "#6366f1",
-   "key": "fx",
-   "label": "f(x)"
-  },
-  {
-   "color": "#64748b",
-   "key": "exo",
-   "label": "EXO"
-  },
-  {
-   "color": "#e11d48",
-   "key": "redvelvet",
-   "label": "Red Velvet"
-  },
-  {
-   "color": "#16a34a",
-   "key": "nct127",
-   "label": "NCT 127"
-  },
-  {
-   "color": "#65a30d",
-   "key": "nctdream",
-   "label": "NCT DREAM"
-  },
-  {
-   "color": "#0891b2",
-   "key": "wayv",
-   "label": "WayV"
-  },
-  {
-   "color": "#0ea5e9",
-   "key": "nctwish",
-   "label": "NCT WISH"
-  },
-  {
-   "color": "#7c3aed",
-   "key": "aespa",
-   "label": "aespa"
-  },
-  {
-   "color": "#f97316",
-   "key": "riize",
-   "label": "RIIZE"
-  },
-  {
-   "color": "#db2777",
-   "key": "hearts2hearts",
-   "label": "Hearts2Hearts"
-  },
-  {
-   "color": "#059669",
-   "key": "xnghan",
-   "label": "XngHan&Xoul"
-  },
-  {
-   "color": "#9333ea",
-   "key": "smtr25",
-   "label": "SMTR25"
-  }
- ],
- "categories": [
-  {
-   "key": "all",
-   "label": "すべて"
-  },
-  {
-   "key": "birthday",
-   "label": "🎂 誕生日"
-  },
-  {
-   "key": "concert",
-   "label": "🎤 公演"
-  },
-  {
-   "key": "release",
-   "label": "💿 リリース"
-  },
-  {
-   "key": "releaseEvent",
-   "label": "🤝 リリイベ"
-  },
-  {
-   "key": "deadline",
-   "label": "⏰ 締切"
-  },
-  {
-   "key": "broadcast",
-   "label": "📺 配信・放送"
-  },
-  {
-   "key": "lottery",
-   "label": "🎟 当落"
-  },
-  {
-   "key": "pastRelease",
-   "label": "💿 リリース（過去）"
-  },
-  {
-   "key": "pastConcert",
-   "label": "🎤 公演（過去）"
-  },
-  {
-   "key": "other",
-   "label": "📌 その他"
-  }
- ],
- "youtubeOfficial": {
-  "BoA THE LIVE 2018 \"X'mas\"": "https://www.youtube.com/watch?v=LsdHBUdbtEo",
-  "EXO PLANET #5 - EXplOration": "https://www.youtube.com/watch?v=a-IEBGH8U5U",
-  "GIRLS' GENERATION 4th TOUR： GIRLS' GENERATION 4th Tour -Phantasia-": "https://www.youtube.com/watch?v=ZBbkPVMxQcg",
-  "SUPER JUNIOR WORLD TOUR SUPER SHOW 6": "https://www.youtube.com/watch?v=1z81AWH6Ge8",
-  "TOHOSHINKI LIVE TOUR 2017 〜Begin Again〜": "https://www.youtube.com/watch?v=mkV2lsW3O4k",
-  "東方神起「Reboot」": "https://www.youtube.com/watch?v=sGrdxo27QJs"
- },
  "artists": [
   {
    "birthDate": "1979-10-10",
@@ -2210,6 +2063,94 @@
    "units": [
     "smtr25"
    ]
+  },
+  {
+   "birthDate": "1997-10-28",
+   "description": "WayVとNCT 127の元メンバー。中国出身のダンサーで、俳優としても活動する。",
+   "groupKey": "wayv",
+   "groupLabel": "WayV / NCT 127（元メンバー）",
+   "id": 104,
+   "instagram": "wwiinn_7",
+   "nameEn": "WINWIN",
+   "nameJa": "ウィンウィン",
+   "note": "元メンバー。2026年7月9日にSMとの契約を終了し、すべてのNCT活動を終了",
+   "photoKey": "wayv-WINWIN",
+   "photoKeysByUnit": {
+    "nct127": "nct127-WINWIN",
+    "wayv": "wayv-WINWIN"
+   },
+   "sourceLabel": "ライブドアニュース WayVプロフィール（生年月日）",
+   "sourceUrl": "https://news.livedoor.com/article/detail/28151573/",
+   "units": [
+    "wayv",
+    "nct127"
+   ]
+  },
+  {
+   "birthDate": "1996-12-16",
+   "description": "SMROOKIES出身の日本人元練習生。ラップとDJが得意で、アート活動も行う。",
+   "groupKey": "shohei",
+   "groupLabel": "SMROOKIES出身（元練習生）",
+   "id": 105,
+   "instagram": "sllollei",
+   "nameEn": "SHOHEI",
+   "nameJa": "ショウヘイ",
+   "note": "SMROOKIES出身の元練習生。2025年11月にSM C&Cと専属契約を締結",
+   "photoKey": "shohei-SHOHEI",
+   "photoKeysByUnit": {
+    "shohei": "shohei-SHOHEI"
+   },
+   "sourceLabel": "MyDaily（SM C&C公式発表・誕生日）",
+   "sourceUrl": "https://www.mydaily.co.kr/page/view/2026121614174564809",
+   "units": [
+    "shohei"
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "key": "all",
+   "label": "すべて"
+  },
+  {
+   "key": "birthday",
+   "label": "🎂 誕生日"
+  },
+  {
+   "key": "concert",
+   "label": "🎤 公演"
+  },
+  {
+   "key": "release",
+   "label": "💿 リリース"
+  },
+  {
+   "key": "releaseEvent",
+   "label": "🤝 リリイベ"
+  },
+  {
+   "key": "deadline",
+   "label": "⏰ 締切"
+  },
+  {
+   "key": "broadcast",
+   "label": "📺 配信・放送"
+  },
+  {
+   "key": "lottery",
+   "label": "🎟 当落"
+  },
+  {
+   "key": "pastRelease",
+   "label": "💿 リリース（過去）"
+  },
+  {
+   "key": "pastConcert",
+   "label": "🎤 公演（過去）"
+  },
+  {
+   "key": "other",
+   "label": "📌 その他"
   }
  ],
  "events": [
@@ -15865,6 +15806,17 @@
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
   },
   {
+   "category": "other",
+   "date": "2025-06-09",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1762,
+   "note": "7月末のソロデビューと、アーティストブランド「XngHan&Xoul」の始動が発表された。",
+   "origin": "official",
+   "timeText": "",
+   "title": "ソロデビュー発表 — XngHan&Xoul始動",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%B3%E3%83%8F%E3%83%B3"
+  },
+  {
    "category": "pastRelease",
    "date": "2025-06-27",
    "groupLabel": "aespa",
@@ -16008,6 +15960,28 @@
    "url": "https://ja.wikipedia.org/wiki/RIIZE"
   },
   {
+   "category": "pastConcert",
+   "date": "2025-07-31",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1763,
+   "note": "ソウル・「Waste No Time」発売同日のショーケース。",
+   "origin": "official",
+   "timeText": "19:00 KST",
+   "title": "XngHan&Xoul ソロデビュー・ショーケース",
+   "url": "https://moai.page/blog/wcs.damin/ja/465"
+  },
+  {
+   "category": "broadcast",
+   "date": "2025-08-01",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1764,
+   "note": "KBS・8月1日ミュージックバンク、2日Show!音楽中心、3日SBS人気歌謡と、デビュー週に音楽番組3本へ出演。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul KBS『ミュージックバンク』出演（音楽番組デビュー週）",
+   "url": "https://www.mk.co.kr/en/entertain/11381788"
+  },
+  {
    "category": "pastRelease",
    "date": "2025-08-04",
    "groupLabel": "BoA",
@@ -16017,6 +15991,17 @@
    "timeText": "",
    "title": "BoA『Crazier』",
    "url": "https://en.wikipedia.org/wiki/BoA_albums_discography"
+  },
+  {
+   "category": "broadcast",
+   "date": "2025-08-07",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1765,
+   "note": "保寧（韓国）・放送900回記念の保寧特別ステージで「Waste No Time」を披露し、M COUNTDOWNデビュー。",
+   "origin": "official",
+   "timeText": "18:00 KST",
+   "title": "XngHan&Xoul M COUNTDOWN in Boryeong 出演",
+   "url": "https://mnetjp.com/news/detail/20250813171434/"
   },
   {
    "category": "pastConcert",
@@ -16039,6 +16024,17 @@
    "timeText": "",
    "title": "SMTOWN LIVE 2025",
    "url": "https://ja.wikipedia.org/wiki/SMTOWN_LIVE_2025"
+  },
+  {
+   "category": "broadcast",
+   "date": "2025-08-19",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1766,
+   "note": "Weverse LIVEのファン字幕版（YouTube）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE",
+   "url": "https://www.youtube.com/watch?v=HaBklR66bpk"
   },
   {
    "category": "pastConcert",
@@ -16207,6 +16203,17 @@
   },
   {
    "category": "pastConcert",
+   "date": "2025-10-09",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1767,
+   "note": "Zepp Namba（大阪）・初の日本ショーケース。スピッツ「ロビンソン」、Mrs. GREEN APPLE「ライラック」のカバーも披露。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul JAPAN SHOWCASE（大阪）",
+   "url": "https://www.mk.co.kr/en/musics/11439691"
+  },
+  {
+   "category": "pastConcert",
    "date": "2025-10-11",
    "groupLabel": "aespa",
    "id": 1381,
@@ -16215,6 +16222,17 @@
    "timeText": "",
    "title": "2025 aespa LIVE TOUR - SYNK : aeXIS LINE - in JAPAN",
    "url": "https://ja.wikipedia.org/wiki/aespa"
+  },
+  {
+   "category": "pastConcert",
+   "date": "2025-10-11",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1768,
+   "note": "Zepp DiverCity（東京）・大阪・東京あわせて4公演で日本のMateと初対面。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul JAPAN SHOWCASE（東京）",
+   "url": "https://www.mk.co.kr/en/musics/11439691"
   },
   {
    "category": "pastConcert",
@@ -16547,6 +16565,17 @@
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
   },
   {
+   "category": "broadcast",
+   "date": "2026-01-12",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1769,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㄱ」",
+   "url": "https://weverse.io/xnghanandxoul/live/2-168744247"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-01-14",
    "groupLabel": "NCT WISH",
@@ -16567,6 +16596,17 @@
    "timeText": "",
    "title": "NCT WISH 1st CONCERT TOUR 'INTO THE WISH : Our WISH'",
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-01-17",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1770,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㄴ」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-218510590"
   },
   {
    "category": "pastConcert",
@@ -16591,6 +16631,39 @@
    "url": "https://en.wikipedia.org/wiki/Exo_discography"
   },
   {
+   "category": "broadcast",
+   "date": "2026-01-19",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1771,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㄷ」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-218640430"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-01-21",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1772,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㄹ」",
+   "url": "https://weverse.io/xnghanandxoul/live/1-169035678"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-01-23",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1773,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅁ」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-218936200"
+  },
+  {
    "category": "pastConcert",
    "date": "2026-01-24",
    "groupLabel": "NCT WISH",
@@ -16611,6 +16684,17 @@
    "timeText": "",
    "title": "NCT WISH 1st CONCERT TOUR 'INTO THE WISH : Our WISH'",
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-01-26",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1774,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅂ」",
+   "url": "https://weverse.io/xnghanandxoul/live/2-169221369"
   },
   {
    "category": "pastConcert",
@@ -16635,6 +16719,17 @@
    "url": "https://ja.wikipedia.org/wiki/SMTOWN_LIVE_2025"
   },
   {
+   "category": "broadcast",
+   "date": "2026-02-03",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1775,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅅ」",
+   "url": "https://weverse.io/xnghanandxoul/live/0-169471844"
+  },
+  {
    "category": "pastConcert",
    "date": "2026-02-06",
    "groupLabel": "NCT WISH",
@@ -16646,6 +16741,17 @@
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
   },
   {
+   "category": "broadcast",
+   "date": "2026-02-15",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1776,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅇ」",
+   "url": "https://weverse.io/xnghanandxoul/live/1-169983810"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-02-18",
    "groupLabel": "RIIZE",
@@ -16655,6 +16761,28 @@
    "timeText": "",
    "title": "RIIZE「All of You」",
    "url": "https://ja.wikipedia.org/wiki/RIIZE"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-02-21",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1777,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅈ」",
+   "url": "https://weverse.io/xnghanandxoul/live/0-170235941"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-02-27",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1778,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）。英語字幕版（ファン制作）: https://www.youtube.com/watch?v=yQAryfvRBIw",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅊ」",
+   "url": "https://weverse.io/xnghanandxoul/live/0-170469553"
   },
   {
    "category": "pastConcert",
@@ -16690,6 +16818,17 @@
    "url": "https://ja.wikipedia.org/wiki/SUPER_JUNIOR"
   },
   {
+   "category": "broadcast",
+   "date": "2026-03-16",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1779,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅋ」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-223425937"
+  },
+  {
    "category": "pastConcert",
    "date": "2026-03-21",
    "groupLabel": "NCT WISH",
@@ -16723,6 +16862,28 @@
    "url": "https://www.instagram.com/p/DWEf7quEY5V/"
   },
   {
+   "category": "other",
+   "date": "2026-03-25",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1780,
+   "note": "Weverse・「最も親しい友人」という意味のMateを冠した公式FC名が決定し、メンバーシップ受付開始。",
+   "origin": "official",
+   "timeText": "14:00",
+   "title": "公式ファンクラブ「XngHan&Mate」メンバーシップオープン",
+   "url": "https://weverse.io/xnghanandxoul/notice/34377?hl=ja"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-03-27",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1781,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「Dance 🕺」",
+   "url": "https://weverse.io/xnghanandxoul/live/4-224768004"
+  },
+  {
    "category": "pastConcert",
    "date": "2026-03-28",
    "groupLabel": "NCT WISH",
@@ -16732,6 +16893,17 @@
    "timeText": "",
    "title": "NCT WISH 1st CONCERT TOUR 'INTO THE WISH : Our WISH'",
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-04-06",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1782,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅌ」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-225873821"
   },
   {
    "category": "release",
@@ -16778,6 +16950,28 @@
    "url": "https://ja.wikipedia.org/wiki/aespa"
   },
   {
+   "category": "broadcast",
+   "date": "2026-04-12",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1783,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅍ」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-226499844"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-04-15",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1784,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）。英語字幕版（ファン制作）: https://www.youtube.com/watch?v=13BeVsgweZo",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅎㅎㅎㅎㅎ」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-226857626"
+  },
+  {
    "category": "pastConcert",
    "date": "2026-04-17",
    "groupLabel": "NCT WISH",
@@ -16822,6 +17016,17 @@
    "url": "https://en.wikipedia.org/wiki/NCT_Wish_discography"
   },
   {
+   "category": "broadcast",
+   "date": "2026-04-23",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1785,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「A」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-227728739"
+  },
+  {
    "category": "pastConcert",
    "date": "2026-04-25",
    "groupLabel": "aespa",
@@ -16844,6 +17049,17 @@
    "url": "https://ja.wikipedia.org/wiki/aespa"
   },
   {
+   "category": "pastConcert",
+   "date": "2026-04-26",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1786,
+   "note": "XSCALA（ソウル）・初のソロファンミーティング。発売前日に「Glow」と「Wishlist」を先行披露。",
+   "origin": "official",
+   "timeText": "14:00 / 18:00 KST",
+   "title": "2026 XngHan&Xoul Fanmeeting [Let's Glow]",
+   "url": "https://weverse.io/xnghanandxoul/notice/34461"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-04-27",
    "groupLabel": "XngHan&Xoul",
@@ -16853,6 +17069,28 @@
    "timeText": "",
    "title": "XngHan&Xoul『Glow』",
    "url": "https://en.wikipedia.org/wiki/XngHan"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-04-27",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1787,
+   "note": "オンライン・限定ボイスオンエアのオンライン特集。",
+   "origin": "official",
+   "timeText": "22:00〜22:30",
+   "title": "XngHan&Xoul 『Glow』リスニングパーティー on AWAラウンジ",
+   "url": "https://crea.bunshun.jp/ud/pressrelease/69ec15c97079c8567f000007"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-04-30",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1788,
+   "note": "Mnet・続いて5月1日・8日・15日にミュージックバンク、5月3日に人気歌謡へ出演。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul M COUNTDOWN「Glow」カムバックステージ",
+   "url": "https://ja.wikipedia.org/wiki/XngHan%26Xoul"
   },
   {
    "category": "pastConcert",
@@ -16875,6 +17113,94 @@
    "timeText": "",
    "title": "EXO PLANET #6 - EXhOrizon",
    "url": "https://ja.wikipedia.org/wiki/EXO"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-05-09",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1789,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「C」",
+   "url": "https://weverse.io/xnghanandxoul/live/4-229331676"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-05-10",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1790,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「D」",
+   "url": "https://weverse.io/xnghanandxoul/live/0-174341108"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-05-15",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1791,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「E」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-229790761"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-05-19",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1792,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「F」",
+   "url": "https://weverse.io/xnghanandxoul/live/1-174803948"
+  },
+  {
+   "category": "pastRelease",
+   "date": "2026-05-20",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1793,
+   "note": "日本限定盤を含むフィジカル商品が日本で発売。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul 『Glow』日本フィジカル発売",
+   "url": "https://ja.wikipedia.org/wiki/Glow_(XngHan%26Xoul%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-05-24",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1794,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「G」",
+   "url": "https://weverse.io/xnghanandxoul/live/0-175107111"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-05-26",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1795,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「HSH」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-231110640"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-05-28",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1796,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「💌」",
+   "url": "https://weverse.io/xnghanandxoul/live/4-231253626"
   },
   {
    "category": "pastRelease",
@@ -16921,6 +17247,28 @@
    "url": "https://ja.wikipedia.org/wiki/EXO"
   },
   {
+   "category": "broadcast",
+   "date": "2026-06-05",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1797,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「안녕」",
+   "url": "https://weverse.io/xnghanandxoul/live/4-232074147"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-06-11",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1798,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「🤭」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-232631296"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-06-15",
    "groupLabel": "RIIZE",
@@ -16932,6 +17280,17 @@
    "url": "https://en.wikipedia.org/wiki/Riize_discography"
   },
   {
+   "category": "broadcast",
+   "date": "2026-06-15",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1799,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「🫡」",
+   "url": "https://weverse.io/xnghanandxoul/live/0-176099575"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-06-22",
    "groupLabel": "Hearts2Hearts",
@@ -16941,6 +17300,28 @@
    "timeText": "",
    "title": "Hearts2Hearts『Lemon Tang』",
    "url": "https://en.wikipedia.org/wiki/Hearts2Hearts"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-06-22",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1800,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「🎮」",
+   "url": "https://weverse.io/xnghanandxoul/live/1-176490367"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-07-10",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1801,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「🌙」",
+   "url": "https://weverse.io/xnghanandxoul/live/1-177342911"
   },
   {
    "category": "pastConcert",
@@ -16976,6 +17357,17 @@
    "url": "https://ja.wikipedia.org/wiki/NCT%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3"
   },
   {
+   "category": "broadcast",
+   "date": "2026-07-20",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1802,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「😕」",
+   "url": "https://weverse.io/xnghanandxoul/live/4-236443467"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-07-24",
    "groupLabel": "aespa",
@@ -16985,6 +17377,28 @@
    "timeText": "",
    "title": "aespa『Kiss n Tell』",
    "url": "https://en.wikipedia.org/wiki/Aespa_discography"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-07-31",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1803,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）。デビュー1周年当日",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「1🤭」",
+   "url": "https://weverse.io/xnghanandxoul/live/4-237680710"
+  },
+  {
+   "category": "other",
+   "date": "2026-07-31",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1804,
+   "note": "SMTOWN &STORE・全4点（REEL HOLDER SET ₩25,000／PIN BUTTON SET ₩9,000／ACRYLIC STAND CALENDAR SET ₩28,000／MAGNETIC SMART TOK ₩18,000）。オンライン販売は2026年8月7日10:00〜。",
+   "origin": "official",
+   "timeText": "オフライン販売開始",
+   "title": "デビュー1周年記念MD「XngHan 1st ANNIVERSARY」発売",
+   "url": "https://x.com/xnghan_official/status/2082994798886371805"
   },
   {
    "category": "pastRelease",
@@ -16998,6 +17412,17 @@
    "url": "https://en.wikipedia.org/wiki/Red_Velvet_discography"
   },
   {
+   "category": "broadcast",
+   "date": "2026-08-05",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1805,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「🤦‍♂️✌️」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-238158489"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-08-10",
    "groupLabel": "WayV",
@@ -17009,6 +17434,17 @@
    "url": "https://en.wikipedia.org/wiki/WayV_discography"
   },
   {
+   "category": "other",
+   "date": "2026-08-10",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1806,
+   "note": "9月30日の日本デビューシングル『HIGH BEAM』と、10月4日の豊洲PITショーケースが発表された。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul 日本デビュー決定を発表・日本公式サイトオープン",
+   "url": "https://www.oricon.co.jp/news/2473211/full/"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-08-12",
    "groupLabel": "Hearts2Hearts",
@@ -17018,6 +17454,28 @@
    "timeText": "",
    "title": "Hearts2Hearts「ICONIC HEART」",
    "url": "https://ja.wikipedia.org/wiki/Hearts2Hearts"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-08-13",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1807,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「ㅎㅇㅎㅇ」",
+   "url": "https://weverse.io/xnghanandxoul/live/4-238836621"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-08-21",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1808,
+   "note": "テレビ東京・「Glow」を披露。日本公式Xで出演が告知された。",
+   "origin": "official",
+   "timeText": "27:15〜",
+   "title": "XngHan&Xoul テレビ東京『超超音波』出演",
+   "url": "https://x.com/XngHan_jp/status/2089204320504107373"
   },
   {
    "category": "pastRelease",
@@ -17051,6 +17509,17 @@
    "timeText": "18:00 KST",
    "title": "Girls’ Generation-HRS「Skibidi」リリース",
    "url": "https://www.instagram.com/p/Dcloo5MFIhf/"
+  },
+  {
+   "category": "pastRelease",
+   "date": "2026-09-09",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1809,
+   "note": "PSYCHIC FEVERのJIMMYがラップで参加。日本デビューシングル収録曲の先行公開。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul 「Who Knew?」先行公開",
+   "url": "https://www.xnghan-official.jp/news/"
   },
   {
    "category": "pastConcert",
@@ -17097,6 +17566,28 @@
    "url": "https://ja.wikipedia.org/wiki/XngHan%26Xoul"
   },
   {
+   "category": "broadcast",
+   "date": "2026-09-30",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1810,
+   "note": "Weverse LIVEのファン字幕版（YouTube）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE",
+   "url": "https://www.youtube.com/watch?v=1Z4F3ZcdVdQ"
+  },
+  {
+   "category": "pastConcert",
+   "date": "2026-10-04",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1811,
+   "note": "豊洲PIT（東京）・日本デビュー記念ショーケース。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul JAPAN DEBUT SHOWCASE 2026 -IGNITE-",
+   "url": "https://www.xnghan-official.jp/live/"
+  },
+  {
    "category": "release",
    "date": "2026-10-06",
    "groupLabel": "SUPER JUNIOR",
@@ -17117,6 +17608,28 @@
    "timeText": "",
    "title": "NCT WISH『I Spy』",
    "url": "https://en.wikipedia.org/wiki/NCT_Wish_discography"
+  },
+  {
+   "category": "pastConcert",
+   "date": "2026-10-12",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1812,
+   "note": "Zepp DiverCity (TOKYO)・「Glow」「Lovin' On Me」「Endless Journey」「HIGH BEAM」を披露。",
+   "origin": "official",
+   "timeText": "17:00開演",
+   "title": "XngHan&Xoul The Performance Zero",
+   "url": "https://realsound.jp/2026/07/post-2474262.html"
+  },
+  {
+   "category": "pastConcert",
+   "date": "2026-10-16",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1813,
+   "note": "Terminal 5（New York）・ニューヨーク公演に出演。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul KOOM LIVE 2026",
+   "url": "https://www.concertarchives.org/bands/xnghan-xoul"
   },
   {
    "category": "release",
@@ -17141,6 +17654,39 @@
    "url": "https://www.instagram.com/onew_griffin/"
   },
   {
+   "category": "broadcast",
+   "date": "2026-10-20",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1814,
+   "note": "Weverse LIVEのファン字幕版（YouTube）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE",
+   "url": "https://www.youtube.com/watch?v=ffwojVo1asU"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-10-23",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1815,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「✌️」",
+   "url": "https://weverse.io/xnghanandxoul/live/2-181165461"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2026-10-25",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1816,
+   "note": "あべのキューズモール 3Fスカイコート・オープンスペースでのミニライブ＆特典会。",
+   "origin": "official",
+   "timeText": "14:00〜",
+   "title": "XngHan&Xoul 『HIGH BEAM』リリースイベント（大阪）",
+   "url": "https://www.xnghan-official.jp/news/"
+  },
+  {
    "category": "release",
    "date": "2026-10-26",
    "groupLabel": "WayV",
@@ -17161,6 +17707,72 @@
    "timeText": "0:00 KST",
    "title": "RIIZE「Insomnia」リリース",
    "url": "https://www.instagram.com/riize_official/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-10-27",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1817,
+   "note": "YouTube・公式YouTubeチャンネルに投稿。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul KOOM Live「Glow」パフォーマンス映像公開",
+   "url": "https://moai.page/blog/wcs.damin/ja/465"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-10-29",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1818,
+   "note": "TBS",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul TBS『PLAYLIST』出演",
+   "url": "https://www.xnghan-official.jp/news/"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2026-10-31",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1819,
+   "note": "ららぽーと立川立飛 2Fイベント広場・ミニライブ＆特典会。",
+   "origin": "official",
+   "timeText": "12:00〜",
+   "title": "XngHan&Xoul 『HIGH BEAM』リリースイベント（東京）",
+   "url": "https://www.xnghan-official.jp/news/"
+  },
+  {
+   "category": "pastConcert",
+   "date": "2026-10-31",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1820,
+   "note": "横浜BUNTAI",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul OTRN [Sound Lab] DAY1",
+   "url": "https://www.xnghan-official.jp/live/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-02",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1821,
+   "note": "ラジオ日本・2週連続ゲスト出演。",
+   "origin": "official",
+   "timeText": "24:30〜25:00",
+   "title": "XngHan&Xoul ラジオ日本『MELONii Talkback』ゲスト（1週目）",
+   "url": "https://news.radiko.jp/article/station/JORF/140637/block/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-03",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1822,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「😎😝」",
+   "url": "https://weverse.io/xnghanandxoul/live/0-181334454"
   },
   {
    "category": "release",
@@ -17185,6 +17797,17 @@
    "url": "https://en.wikipedia.org/wiki/BoA_albums_discography"
   },
   {
+   "category": "broadcast",
+   "date": "2026-11-07",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1823,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「😏」",
+   "url": "https://weverse.io/xnghanandxoul/live/3-243510654"
+  },
+  {
    "category": "pastRelease",
    "date": "2026-11-09",
    "groupLabel": "NCT DREAM",
@@ -17194,6 +17817,39 @@
    "timeText": "",
    "title": "NCT DREAM『Dream After Dream』",
    "url": "https://en.wikipedia.org/wiki/NCT_Dream_discography"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-09",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1824,
+   "note": "ラジオ日本",
+   "origin": "official",
+   "timeText": "24:30〜25:00",
+   "title": "XngHan&Xoul ラジオ日本『MELONii Talkback』ゲスト（2週目）",
+   "url": "https://news.radiko.jp/article/station/JORF/140637/block/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-14",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1825,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「🎮」",
+   "url": "https://weverse.io/xnghanandxoul/media/0-181536219"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-21",
+   "groupLabel": "NCT DREAM",
+   "id": 1846,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "夜",
+   "title": "NCT DREAM Weverse LIVE「1위」",
+   "url": "https://weverse.io/nctdream/live"
   },
   {
    "category": "concert",
@@ -17207,6 +17863,17 @@
    "url": "https://www.billboard-japan.com/d_news/detail/167689/2"
   },
   {
+   "category": "pastConcert",
+   "date": "2026-11-22",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1826,
+   "note": "Kアリーナ横浜・11月22日公演に出演。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul 15th Anniversary テレビ朝日ドリームフェスティバル2026",
+   "url": "https://www.xnghan-official.jp/news/"
+  },
+  {
    "category": "concert",
    "date": "2026-11-23",
    "groupLabel": "Hearts2Hearts",
@@ -17218,6 +17885,39 @@
    "url": "https://www.billboard-japan.com/d_news/detail/167689/2"
   },
   {
+   "category": "pastConcert",
+   "date": "2026-11-24",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1827,
+   "note": "ICONSIAM（バンコク）・特別招待を受けて参加。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul ICONSIAM ロイクラトン（バンコク）",
+   "url": "https://moai.page/blog/wcs.damin/ja/465"
+  },
+  {
+   "category": "other",
+   "date": "2026-11-24",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1828,
+   "note": "日本デビューシングルのインタビュー掲載。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul 『韓流ぴあ』2027年1月号 発売",
+   "url": "https://toyokeizai.net/ud/pressrelease/6adf022d1262170927000022"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-26",
+   "groupLabel": "aespa",
+   "id": 1847,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "WINTER（aespa）Weverse LIVE「히」",
+   "url": "https://weverse.io/aespa/live"
+  },
+  {
    "category": "release",
    "date": "2026-11-27",
    "groupLabel": "aespa",
@@ -17227,6 +17927,50 @@
    "timeText": "",
    "title": "aespa「KISS N TELL (English Ver.)」配信リリース",
    "url": "https://news.jp/i/1499035926566781168"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-28",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1829,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「📹」",
+   "url": "https://weverse.io/xnghanandxoul/media/1-181826701"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-28",
+   "groupLabel": "NCT WISH",
+   "id": 1848,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "RYO（NCT WISH）Weverse LIVE",
+   "url": "https://weverse.io/nctwish/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-28",
+   "groupLabel": "NCT WISH",
+   "id": 1849,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "早朝",
+   "title": "SION（NCT WISH）Weverse LIVE「툐툐」",
+   "url": "https://weverse.io/nctwish/live/4-244302105"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-29",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1830,
+   "note": "YouTube・Da-iCE公式YouTubeに投稿。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Da-iCE花村想太と「うららか」ダンス動画",
+   "url": "https://moai.page/blog/wcs.damin/ja/465"
   },
   {
    "category": "release",
@@ -17251,6 +17995,28 @@
    "url": "https://www.instagram.com/p/Df06kmOE66Q/"
   },
   {
+   "category": "broadcast",
+   "date": "2026-11-30",
+   "groupLabel": "少女時代",
+   "id": 1850,
+   "note": "Weverse公式コミュニティで配信（YouTube・TikTok同時配信）。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "17:00 KST",
+   "title": "TAEYEON Weverse LIVE「Countdown Live」",
+   "url": "https://weverse.io/taeyeon/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-11-30",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1851,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "JIWOO（Hearts2Hearts）Weverse LIVE",
+   "url": "https://weverse.io/hearts2hearts/live"
+  },
+  {
    "category": "release",
    "date": "2026-12-01",
    "groupLabel": "EXO",
@@ -17260,6 +18026,94 @@
    "timeText": "18:00",
    "title": "EXO-KASE 1st Mini Album『Waking Up The City』リリース",
    "url": "https://kstyle.com/topicNews.ksn?topicNo=6293"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-01",
+   "groupLabel": "EXO",
+   "id": 1852,
+   "note": "YES24 Live Hallでの対面ショーケースをWeverseで配信（YouTube・TikTok同時配信）",
+   "origin": "official",
+   "timeText": "19:30",
+   "title": "EXO-KASE デビュー・ファンショーケース「Waking Up The City」Weverse配信",
+   "url": "https://weverse.io/exo/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-04",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1831,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「Hi」",
+   "url": "https://weverse.io/xnghanandxoul/media/1-181958636"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-04",
+   "groupLabel": "NCT DREAM",
+   "id": 1853,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "JISUNG（NCT DREAM）Weverse LIVE",
+   "url": "https://weverse.io/nctdream/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-04",
+   "groupLabel": "aespa",
+   "id": 1854,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "WINTER（aespa）Weverse LIVE「ㅊ」",
+   "url": "https://weverse.io/aespa/live/4-244582092"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2026-12-07",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1832,
+   "note": "オンライン・『Glow』Adventure Part 2 Ver.購入者対象のヨントン。",
+   "origin": "official",
+   "timeText": "19:00 KST",
+   "title": "XngHan&Xoul Whosfan Store ビデオ通話イベント",
+   "url": "https://moai.page/blog/wcs.damin/ja/465"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-09",
+   "groupLabel": "SHINee",
+   "id": 1855,
+   "note": "Weverse公式コミュニティで配信（YouTube・TikTok同時配信）。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "20:00 KST",
+   "title": "MINHO（SHINee）Weverse LIVE「MINHOLIDAY — MINHO'S BIRTHDAY LIVE」",
+   "url": "https://weverse.io/shinee/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-09",
+   "groupLabel": "aespa",
+   "id": 1856,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "KARINA（aespa）Weverse LIVE",
+   "url": "https://weverse.io/aespa/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-09",
+   "groupLabel": "RIIZE",
+   "id": 1857,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "SOHEE（RIIZE）Weverse LIVE「안녕하신가 ~~」",
+   "url": "https://weverse.io/riize/live"
   },
   {
    "category": "concert",
@@ -17273,6 +18127,28 @@
    "url": "https://prtimes.jp/main/html/rd/p/000000602.000023394.html"
   },
   {
+   "category": "releaseEvent",
+   "date": "2026-12-12",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1833,
+   "note": "オンライン・1:1オンライン写真＆通話イベント。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul MakeStar オンライン写真撮影・ビデオ通話",
+   "url": "https://moai.page/blog/wcs.damin/ja/465"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-12",
+   "groupLabel": "NCT WISH",
+   "id": 1858,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "夜",
+   "title": "YUSHI（NCT WISH）Weverse LIVE",
+   "url": "https://weverse.io/nctwish/live"
+  },
+  {
    "category": "release",
    "date": "2026-12-13",
    "groupLabel": "東方神起",
@@ -17282,6 +18158,94 @@
    "timeText": "",
    "title": "ユンホ「Midnight Magic」リリース",
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2026-12-13",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1834,
+   "note": "台北・台北での1対1写真撮影イベント。",
+   "origin": "official",
+   "timeText": "台北14:10 / 日本・韓国15:10",
+   "title": "XngHan&Xoul 台北 1:1フォトイベント（MakeStar）",
+   "url": "https://moai.page/blog/wcs.damin/ja/465"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-14",
+   "groupLabel": "NCT WISH",
+   "id": 1859,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "RIKU（NCT WISH）Weverse LIVE",
+   "url": "https://weverse.io/nctwish/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-14",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1860,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）。IAN・JUUNも登場",
+   "origin": "official",
+   "timeText": "",
+   "title": "STELLA（Hearts2Hearts）Weverse LIVE",
+   "url": "https://weverse.io/hearts2hearts/live"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-15",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1835,
+   "note": "Weverse公式コミュニティで配信。リンク先で保存動画を再視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul Weverse LIVE「🦷」",
+   "url": "https://weverse.io/xnghanandxoul/media/2-182125521"
+  },
+  {
+   "category": "other",
+   "date": "2026-12-15",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1836,
+   "note": "12月15日に結果発表。予選・決勝の合計56,041票を獲得して1位となった。",
+   "origin": "official",
+   "timeText": "",
+   "title": "XngHan&Xoul 「Kstyle AWARDS 2026」BEST SOLO ARTIST部門1位",
+   "url": "https://kstyle.com/article.ksn?articleNo=2287582"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2026-12-17",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1837,
+   "note": "オンライン・1:1ビデオ通話（KakaoTalk）。応募は12月12日23:59締切済み。",
+   "origin": "official",
+   "timeText": "19:00 KST",
+   "title": "XngHan&Xoul Everline ビデオ通話（Glow）",
+   "url": "https://weverse.io/xnghanandxoul/notice/41659"
+  },
+  {
+   "category": "deadline",
+   "date": "2026-12-17",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1838,
+   "note": "12月27日の新年フォトイベント／お守りDIYの応募・入金締切。",
+   "origin": "official",
+   "timeText": "応募23:59 / 入金22:00締切",
+   "title": "XngHan&Xoul APPLE MUSIC 12/27イベント応募締切",
+   "url": "https://kpop-love2.com/daiko"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-17",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1861,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "IAN（Hearts2Hearts）Weverse LIVE",
+   "url": "https://weverse.io/hearts2hearts/live"
   },
   {
    "category": "concert",
@@ -17326,6 +18290,17 @@
    "timeText": "20:00予定",
    "title": "2027 aespa LIVE TOUR FC2次・SMTOWN先行 当落発表",
    "url": "https://jandkfoods.com/aespa-dome-tour-japan-2027/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-19",
+   "groupLabel": "NCT 127",
+   "id": 1862,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT 127 Weverse LIVE「잠깐 시즈니 보러옴」",
+   "url": "https://weverse.io/nct127/live/0-182156937"
   },
   {
    "category": "deadline",
@@ -17425,6 +18400,28 @@
    "timeText": "23:59締切",
    "title": "MINHO CONCERT ＜MEAN：of feral＞ in TOKYO プレミアムシートアップグレード受付締切",
    "url": "https://shinee.jp/news/2026/1209_2450.html"
+  },
+  {
+   "category": "deadline",
+   "date": "2026-12-20",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1839,
+   "note": "12月30日のビデオ通話イベントの応募締切。応募期間は12月18日18:00〜12月20日17:59（入金確認時間基準）。当選発表は12月21日11:00以降。",
+   "origin": "official",
+   "timeText": "17:59締切",
+   "title": "XngHan&Xoul APPLE MUSIC 12月30日ビデオ通話 応募締切",
+   "url": "https://www.applemusic.co.kr/board/board.html?code=applemusic_board2&type=v&num1=996414&num2=00000&lock=N"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-20",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1863,
+   "note": "Weverse公式コミュニティで配信。保存動画は公式コミュニティのLIVE一覧から視聴できます（会員・ログインが必要な場合があります）",
+   "origin": "official",
+   "timeText": "",
+   "title": "A-NA（Hearts2Hearts）誕生日Weverse LIVE",
+   "url": "https://weverse.io/hearts2hearts/live"
   },
   {
    "category": "deadline",
@@ -17669,6 +18666,17 @@
    "url": "https://www.nct-jp.net/news/detail.php?id=1137067"
   },
   {
+   "category": "lottery",
+   "date": "2026-12-21",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1840,
+   "note": "12月30日のビデオ通話イベントの当選発表。入金期限は当選者案内を確認",
+   "origin": "official",
+   "timeText": "11:00以降",
+   "title": "XngHan&Xoul『Glow』ビデオ通話イベント（APPLE MUSIC）当選発表",
+   "url": "https://www.applemusic.co.kr/board/board.html?code=applemusic_board2&type=v&num1=996414&num2=00000&lock=N"
+  },
+  {
    "category": "broadcast",
    "date": "2026-12-22",
    "groupLabel": "XngHan&Xoul",
@@ -17801,6 +18809,17 @@
    "url": "https://weverse.io/nct127/notice/41934"
   },
   {
+   "category": "other",
+   "date": "2026-12-23",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1841,
+   "note": "Weverse Shop・10月19日から予約受付中の「XngHan OXOL-ING」公式MDの配送開始日（Weverse Global）。",
+   "origin": "official",
+   "timeText": "",
+   "title": "「XngHan OXOL-ING」公式MD 配送開始",
+   "url": "https://shop.weverse.io/es/shop/MXN/artists/247/notices/14639"
+  },
+  {
    "category": "broadcast",
    "date": "2026-12-24",
    "groupLabel": "東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
@@ -17821,17 +18840,6 @@
    "timeText": "16:30",
    "title": "2026 SBS歌謡大典 DAY1",
    "url": "https://kpop-journal.com/9709/"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-24",
-   "groupLabel": "BoA／東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
-   "id": 1649,
-   "note": "韓国・一山KINTEX。レッドカーペット13:30〜。日本ではU-NEXT独占生配信。東方神起はユンホ出演、RIIZEソンチャンはMCも担当",
-   "origin": "official",
-   "timeText": "本公演16:30〜予定",
-   "title": "2026 SBS歌謡大典 30th DAY1出演",
-   "url": "https://www.asahi.com/and/pressrelease/17102916"
   },
   {
    "category": "broadcast",
@@ -18131,6 +19139,28 @@
    "url": "https://riizeofficial.jp/news/2026102303/"
   },
   {
+   "category": "releaseEvent",
+   "date": "2026-12-27",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1842,
+   "note": "ソウル（当選者案内）・抽選20名。XngHanと1対1の写真・ポラロイド撮影。",
+   "origin": "official",
+   "timeText": "14:00",
+   "title": "XngHan&Xoul APPLE MUSIC 新年フォトイベント",
+   "url": "https://weverse.io/xnghanandxoul/notice/41888"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2026-12-27",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1843,
+   "note": "ソウル（当選者案内）・抽選30名。XngHanと1対1で厄除けの魚のお守りを飾るイベント。",
+   "origin": "official",
+   "timeText": "14:20",
+   "title": "XngHan&Xoul APPLE MUSIC お守りDIYイベント",
+   "url": "https://weverse.io/xnghanandxoul/notice/41888"
+  },
+  {
    "category": "other",
    "date": "2026-12-28",
    "groupLabel": "RIIZE",
@@ -18173,6 +19203,17 @@
    "timeText": "",
    "title": "『SoftBank ウインターカップ2026』男子決勝ハーフタイム出演",
    "url": "https://riizeofficial.jp/news/?category=TOPICS"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2026-12-30",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1844,
+   "note": "オンライン（APPLE MUSIC）・抽選30名。XngHanと1対1のビデオ通話（KakaoTalk FaceTalk）。対象商品は『Glow』Adventure Part 2 Ver.。応募は12月20日17:59締切（入金確認時間基準）、当選発表は12月21日11:00以降。",
+   "origin": "official",
+   "timeText": "19:00〜",
+   "title": "XngHan&Xoul 『Glow』ビデオ通話イベント（APPLE MUSIC）",
+   "url": "https://weverse.io/xnghanandxoul/notice/41951"
   },
   {
    "category": "broadcast",
@@ -19759,6 +20800,17 @@
    "url": "https://world.nol.com/ja/festas/01a1f74a-ef0b-70c7-8940-7c74ce41494b"
   },
   {
+   "category": "deadline",
+   "date": "2027-02-15",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1845,
+   "note": "U-NEXT・見逃し配信は2027年2月15日23:59まで。字幕・吹替なし。",
+   "origin": "official",
+   "timeText": "23:59まで",
+   "title": "XngHan&Xoul U-NEXT『2026 SBS歌謡大典』見逃し配信終了",
+   "url": "https://www.asahi.com/and/pressrelease/17102916"
+  },
+  {
    "category": "concert",
    "date": "2027-02-19",
    "groupLabel": "SUPER JUNIOR",
@@ -21331,5 +22383,111 @@
    "title": "ユンホ ソロツアー アンコール公演（仁川）",
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
- ]
+ ],
+ "generatedAt": "2026-12-20T16:28:12.460Z",
+ "groups": [
+  {
+   "color": "#b45309",
+   "key": "kangta",
+   "label": "KANGTA"
+  },
+  {
+   "color": "#ca8a04",
+   "key": "boa",
+   "label": "BoA"
+  },
+  {
+   "color": "#dc2626",
+   "key": "tvxq",
+   "label": "東方神起"
+  },
+  {
+   "color": "#2563eb",
+   "key": "superjunior",
+   "label": "SUPER JUNIOR"
+  },
+  {
+   "color": "#f472b6",
+   "key": "snsd",
+   "label": "少女時代"
+  },
+  {
+   "color": "#14b8a6",
+   "key": "shinee",
+   "label": "SHINee"
+  },
+  {
+   "color": "#6366f1",
+   "key": "fx",
+   "label": "f(x)"
+  },
+  {
+   "color": "#64748b",
+   "key": "exo",
+   "label": "EXO"
+  },
+  {
+   "color": "#e11d48",
+   "key": "redvelvet",
+   "label": "Red Velvet"
+  },
+  {
+   "color": "#16a34a",
+   "key": "nct127",
+   "label": "NCT 127"
+  },
+  {
+   "color": "#65a30d",
+   "key": "nctdream",
+   "label": "NCT DREAM"
+  },
+  {
+   "color": "#0891b2",
+   "key": "wayv",
+   "label": "WayV"
+  },
+  {
+   "color": "#0ea5e9",
+   "key": "nctwish",
+   "label": "NCT WISH"
+  },
+  {
+   "color": "#7c3aed",
+   "key": "aespa",
+   "label": "aespa"
+  },
+  {
+   "color": "#f97316",
+   "key": "riize",
+   "label": "RIIZE"
+  },
+  {
+   "color": "#db2777",
+   "key": "hearts2hearts",
+   "label": "Hearts2Hearts"
+  },
+  {
+   "color": "#059669",
+   "key": "xnghan",
+   "label": "XngHan&Xoul"
+  },
+  {
+   "color": "#9333ea",
+   "key": "smtr25",
+   "label": "SMTR25"
+  },
+  {
+   "color": "#0f766e",
+   "key": "shohei",
+   "label": "SHOHEI"
+  }
+ ],
+ "youtubeOfficial": {
+  "BoA THE LIVE 2018 \"X'mas\"": "https://www.youtube.com/watch?v=LsdHBUdbtEo",
+  "EXO PLANET #5 - EXplOration": "https://www.youtube.com/watch?v=a-IEBGH8U5U",
+  "GIRLS' GENERATION 4th TOUR： GIRLS' GENERATION 4th Tour -Phantasia-": "https://www.youtube.com/watch?v=ZBbkPVMxQcg",
+  "SUPER JUNIOR WORLD TOUR SUPER SHOW 6": "https://www.youtube.com/watch?v=1z81AWH6Ge8",
+  "TOHOSHINKI LIVE TOUR 2017 〜Begin Again〜": "https://www.youtube.com/watch?v=mkV2lsW3O4k",
+  "東方神起「Reboot」": "https://www.youtube.com/watch?v=sGrdxo27QJs"
+ }
 }
