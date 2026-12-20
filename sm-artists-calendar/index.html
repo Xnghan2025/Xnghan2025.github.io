@@ -267,11 +267,11 @@ const jumpKey = (key) => { const [y, m, d] = key.split("-").map(Number); jumpTo(
 function heroHtml(d) {
   const next = d.upcoming[0];
   const todayBirthdays = d.upcoming.filter((u) => u.days === 0);
-  const nextEvent = d.upcomingEvents[0];
-  const heroEvent = nextEvent && (!next || daysUntil(nextEvent.date) < next.days ||
-    (daysUntil(nextEvent.date) === next.days && nextEvent.category === "deadline")) ? nextEvent : null;
+  // D-DAYは誕生日・発売日・公演・配信など「楽しみな日」だけ。締切と当落は出さない
+  // （締切は直下の締切アラート、当落は近い当落枠で表示する）。
+  const nextEvent = d.upcomingEvents.find((e) => e.category !== "deadline" && e.category !== "lottery");
+  const heroEvent = nextEvent && (!next || daysUntil(nextEvent.date) <= next.days) ? nextEvent : null;
   if (!heroEvent && !next) return "";
-  const nextDeadline = d.upcomingEvents.find((e) => e.category === "deadline");
   let inner = "";
   if (heroEvent) {
     const du = daysUntil(heroEvent.date);
@@ -289,10 +289,6 @@ function heroHtml(d) {
       <p class="sub">${esc(next.a.groupLabel)}・${fmtDate(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}・${ageText(next.a, next.occ.getFullYear())}</p>
       ${todayBirthdays.length > 1 ? `<p class="sub2">今日は${todayBirthdays.map((u) => esc(u.a.nameJa)).join("、")}の誕生日です</p>` : ""}
       <button type="button" class="jump" data-jump="${dateKey(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}">カレンダーで見る</button>`;
-  }
-  if (nextDeadline && (!heroEvent || nextDeadline.id !== heroEvent.id)) {
-    const du = daysUntil(nextDeadline.date);
-    inner += `<p class="sub" style="margin-top:.75rem">⏰ 次の締切: ${esc(nextDeadline.title)}（${du === 0 ? "今日" : `D-${du}`}・${nextDeadline.date.split("-").slice(1).join("/")}${nextDeadline.timeText ? ` ${esc(nextDeadline.timeText)}` : ""}）</p>`;
   }
   if (heroEvent && next) {
     inner += `<p class="sub2">${birthdayIcon(next.a)} 次の誕生日: ${esc(next.a.nameJa)}（${next.days === 0 ? "今日" : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>`;
@@ -648,7 +644,7 @@ function render() {
   const searchFocused = document.activeElement && document.activeElement.id === "search";
   const selStart = searchFocused ? document.activeElement.selectionStart : null;
   document.getElementById("app").innerHTML =
-    heroHtml(d) + todayHtml(d) + alarmHtml(d) + lotteryHtml(d) +
+    heroHtml(d) + alarmHtml(d) + todayHtml(d) + lotteryHtml(d) +
     searchHtml(d) + filtersHtml() + calendarHtml(d) + detailHtml(d) +
     upcomingBirthdaysHtml(d) + upcomingEventsHtml(d) + membersHtml(d) + aboutHtml(d);
   if (searchFocused) {
