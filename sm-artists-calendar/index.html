@@ -303,7 +303,8 @@ function todayHtml(d) {
   const todayThisYear = sameDayPast.filter((e) => e.date === d.todayKey);
   const pastReleases = sameDayPast.filter((e) => e.category === "pastRelease" && Number(e.date.slice(0, 4)) < today.getFullYear());
   const pastConcerts = sameDayPast.filter((e) => e.category === "pastConcert" && Number(e.date.slice(0, 4)) < today.getFullYear());
-  const todayEvents = d.groupEvents.filter((e) => e.date === d.todayKey && !isPastCat(e.category));
+  // 締切は直上の締切アラートで表示するので「今日」枠には出さない（重複回避）。
+  const todayEvents = d.groupEvents.filter((e) => e.date === d.todayKey && !isPastCat(e.category) && e.category !== "deadline");
   const todayCount = todayBirthdays.length + todayEvents.length + todayThisYear.length;
   const pastCount = pastReleases.length + pastConcerts.length;
 
@@ -348,7 +349,7 @@ function todayHtml(d) {
   let note = "";
   if (todayCount === 0 && pastCount === 0) {
     const next = d.upcoming[0];
-    const nextEvent = d.upcomingEvents[0];
+    const nextEvent = d.upcomingEvents.find((e) => e.category !== "deadline");
     if (next || nextEvent) {
       note = `<p class="next-note">${next ? `次の誕生日は${esc(next.a.nameJa)}（${next.occ.getMonth() + 1}月${next.occ.getDate()}日・D-${next.days}）` : ""}${nextEvent ? `${next ? "、" : ""}次の予定は「${esc(nextEvent.title)}」（${nextEvent.date.split("-").slice(1).join("/")}・D-${daysUntil(nextEvent.date)}）` : ""}です。</p>`;
     }
