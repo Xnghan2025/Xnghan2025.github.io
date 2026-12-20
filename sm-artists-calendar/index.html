@@ -101,7 +101,7 @@
   .chips{display:flex;flex-wrap:wrap;gap:.375rem}
   .chip{display:flex;align-items:center;gap:.375rem;border-radius:999px;background:var(--surface);padding:.375rem .75rem;font-size:.875rem;font-weight:700}
   .chip.active{background:var(--accent);color:var(--on-accent)}
-  .chip .dot{width:.5rem;height:.5rem}
+  .chip .dot{width:.5rem;height:.5rem}.chip.active .dot{box-shadow:0 0 0 1.5px #fff}.glabel{font-weight:800}.event-row{border-left:4px solid var(--gc,transparent);padding-left:.625rem}.alert-btn{border-left:4px solid var(--gc,transparent)}
   .cal-head{display:flex;align-items:center;justify-content:space-between;gap:.25rem;flex-wrap:wrap}
   .cal-nav{display:flex;gap:.25rem;align-items:center}
   .cal-btn{border-radius:999px;background:var(--bg);padding:.25rem .75rem;font-weight:900;color:var(--accent-deep)}
@@ -864,6 +864,8 @@ const state = {
 };
 
 const groupColor = (key) => (DATA.groups.find((g) => g.key === key) || {}).color || "#ff2e88";
+const groupColorByLabel = (label) => { const parts = String(label || "").split(/[／/、,・]/).map((x) => x.trim()).filter(Boolean); for (const p of parts) { const g = DATA.groups.find((x) => x.label === p); if (g) return g.color; if (p === "NCT全体") return groupColor("nct127"); } return null; };
+const groupLabelHtml = (label) => String(label || "").split(/(／)/).map((part) => { if (part === "／") return "／"; const c = groupColorByLabel(part.trim()); const txt = esc(groupLabelLoc(part.trim())); return c ? `<span class="glabel" style="color:${c}">${txt}</span>` : txt; }).join("");
 const catLabel = (c) => (I18N[LANG].categories || {})[c] || (DATA.categories.find((x) => x.key === c) || {}).label || c;
 const isPastCat = (c) => c === "pastRelease" || c === "pastConcert";
 const isMemorial = (a) => a.nameEn === "JONGHYUN" || a.nameEn === "SULLI";
@@ -1085,7 +1087,7 @@ function alarmHtml(d) {
     : `<ul class="alert-list">${deadlines.map((e) => {
         const du = daysUntil(e.date);
         const urgent = du <= 1;
-        return `<li><button type="button" class="alert-btn${urgent ? " urgent" : ""}" data-jump="${e.date}">
+        return `<li><button type="button" class="alert-btn${urgent ? " urgent" : ""}" style="--gc:${urgent ? "#fff" : groupColorByLabel(e.groupLabel) || "transparent"}" data-jump="${e.date}">
           <span class="when">${du === 0 ? t("deadlineToday") : du === 1 ? t("deadlineTomorrow") : `D-${du}`}</span>
           <span>${esc(textLoc(e.title))}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(textLoc(e.timeText))}` : ""}</span>
@@ -1100,7 +1102,7 @@ function lotteryHtml(d) {
     ? `<p class="empty">${t("noLottery")}</p>`
     : `<ul class="alert-list">${items.map((e) => {
         const du = daysUntil(e.date);
-        return `<li><button type="button" class="alert-btn" data-jump="${e.date}">
+        return `<li><button type="button" class="alert-btn" style="--gc:${groupColorByLabel(e.groupLabel) || "transparent"}" data-jump="${e.date}">
           <span class="when">${du === 0 ? t("announceToday") : du === 1 ? t("announceTomorrow") : t("daysLeft", { n: du })}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(textLoc(e.timeText))}` : ""}</span>
           <span style="display:block;margin-top:.125rem">${esc(textLoc(e.title))}</span>
@@ -1127,7 +1129,7 @@ function searchHtml(d) {
       const p = birthParts(a);
       items.push(`<li><button type="button" data-jump="${dateKey(state.viewY, p.m, p.d)}">
         <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
-        <span class="bold">${esc(nameOf(a))}</span><span class="small dim">${esc(groupLabelLoc(a.groupLabel))}</span>
+        <span class="bold">${esc(nameOf(a))}</span><span class="small glabel" style="color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
         <span class="ml-auto">${fmtMonthDayLoc(p.m, p.d)}・${ageText(a, state.viewY)}</span></button></li>`);
     }
     for (const e of eventHits) {
@@ -1150,7 +1152,7 @@ function searchHtml(d) {
 function filtersHtml() {
   const groupChips = [`<button type="button" class="chip${state.groupFilter === "all" ? " active" : ""}" aria-pressed="${state.groupFilter === "all"}" data-group="all">${t("all")}</button>`]
     .concat(DATA.groups.map((g) =>
-      `<button type="button" class="chip${state.groupFilter === g.key ? " active" : ""}" aria-pressed="${state.groupFilter === g.key}" data-group="${g.key}"><span class="dot" style="background:${g.color}" aria-hidden="true"></span>${esc(groupLabelLoc(g.label))}</button>`))
+      `<button type="button" class="chip${state.groupFilter === g.key ? " active" : ""}" aria-pressed="${state.groupFilter === g.key}" data-group="${g.key}"><span class="dot" style="background:${g.color}" aria-hidden="true"></span><span${state.groupFilter === g.key ? "" : ` style="color:${g.color}"`}>${esc(groupLabelLoc(g.label))}</span></button>`))
     .join("");
   const catChips = DATA.categories.map((c) =>
     `<button type="button" class="chip${state.catFilter === c.key ? " active" : ""}" aria-pressed="${state.catFilter === c.key}" data-cat="${c.key}">${esc(catLabel(c.key))}</button>`).join("");
@@ -1226,9 +1228,9 @@ function eventRowHtml(e, opts) {
       : `${t("heldIn", { y })}${years > 0 ? t("yearsAgoIn", { year: contextYear, n: years }) : years === 0 ? t("thisYearHeld") : ""}`}</p>`;
   }
   const url = safeUrl(e.url);
-  return `<li class="event-row">
+  return `<li class="event-row" style="--gc:${groupColorByLabel(e.groupLabel) || "transparent"}">
     <p class="t">${esc(catLabel(e.category))} ${esc(textLoc(e.title))}</p>
-    <p class="meta">${showDate ? `${fmtKey(e.date)} ` : ""}${esc(textLoc(e.timeText))}${e.groupLabel ? `・${esc(groupLabelLoc(e.groupLabel))}` : ""}</p>
+    <p class="meta">${showDate ? `${fmtKey(e.date)} ` : ""}${esc(textLoc(e.timeText))}${e.groupLabel ? `・${groupLabelHtml(e.groupLabel)}` : ""}</p>
     ${e.note ? `<p class="note">${esc(textLoc(e.note))}</p>` : ""}
     ${anniv}
     ${url ? `<a class="src" href="${esc(url)}" target="_blank" rel="noreferrer">${isPastCat(e.category) ? t("sourcePast") : t("sourceLink")}</a>` : ""}
@@ -1255,7 +1257,7 @@ function detailHtml(d) {
           <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
           <div>
             <p class="name">${birthdayIcon(a)} ${esc(nameOf(a))}${LANG === "ja" ? ` <span class="small dim">${esc(a.nameEn)}</span>` : ""}</p>
-            <p style="font-size:.875rem">${esc(groupLabelLoc(a.groupLabel))}・${t("born", { date: fmtDate(p.y, p.m, p.d) })}・<strong>${ageText(a, selY)}</strong></p>
+            <p style="font-size:.875rem"><span class="glabel" style="color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>・${t("born", { date: fmtDate(p.y, p.m, p.d) })}・<strong>${ageText(a, selY)}</strong></p>
             ${a.note ? `<p class="small dim">${esc(noteLoc(a.note))}</p>` : ""}
             ${src ? `<a class="src" href="${esc(src)}" target="_blank" rel="noreferrer">${esc(t("source", { label: textLoc(a.sourceLabel) }))}</a>` : ""}
           </div></li>`);
@@ -1288,7 +1290,7 @@ function upcomingBirthdaysHtml(d) {
   const items = d.upcoming.slice(0, 12).map(({ a, occ, days }) => `
     <li><button type="button" data-jump="${dateKey(occ.getFullYear(), occ.getMonth() + 1, occ.getDate())}">
       <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
-      <span class="bold">${esc(nameOf(a))}</span><span class="small dim">${esc(groupLabelLoc(a.groupLabel))}</span>
+      <span class="bold">${esc(nameOf(a))}</span><span class="small glabel" style="color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
       <span class="ml-auto" style="text-align:right;font-size:.875rem">${fmtMonthDayLoc(occ.getMonth() + 1, occ.getDate())}・${ageText(a, occ.getFullYear())}<span class="dday-tag">${days === 0 ? "D-DAY" : `D-${days}`}</span></span>
     </button></li>`).join("");
   return collapsibleHtml("upcomingBirthdays", t("upcomingBirthdays"), `<ul class="upcoming-list">${items}</ul>`);
