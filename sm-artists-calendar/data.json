@@ -18811,9 +18811,9 @@
   {
    "category": "broadcast",
    "date": "2026-12-24",
-   "groupLabel": "東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
+   "groupLabel": "BoA／東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
    "id": 18,
-   "note": "U-NEXT独占生配信。SM出演: U-KNOW／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul（MC: ソンチャン）",
+   "note": "KINTEX（高陽・一山）。レッドカーペット13:30〜。日本ではU-NEXT独占生配信、見逃し配信は2027年2月15日23:59まで。MCにRIIZE SUNGCHAN",
    "origin": "official",
    "timeText": "16:30〜",
    "title": "2026 SBS歌謡大典 30th DAY1 生配信",
@@ -18972,6 +18972,17 @@
    "timeText": "12:00頃から順次",
    "title": "IRENE & SEULGI幕張公演 ぴあプレリザーブ 当落発表",
    "url": "https://t.pia.jp/pia/ticketInformation.do?afid=903&lotRlsCd=54804"
+  },
+  {
+   "category": "concert",
+   "date": "2026-12-25",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1864,
+   "note": "NTSU ARENA（台北・林口）",
+   "origin": "official",
+   "timeText": "18:00開演",
+   "title": "YESUNG 10TH ANNIVERSARY TOUR 台北公演",
+   "url": "https://weverse.io/superjunior/notice/37842"
   },
   {
    "category": "lottery",
@@ -19162,12 +19173,23 @@
   },
   {
    "category": "broadcast",
-   "date": "2026-12-29",
-   "groupLabel": "aespa",
-   "id": 21,
-   "note": "aespa／RIIZE／NCT WISH／Hearts2Hearts出演分（疑似ライブ配信）",
+   "date": "2026-12-28",
+   "groupLabel": "NCT DREAM",
+   "id": 1865,
+   "note": "フジテレビTWO ドラマ・アニメ。スカパー！番組配信あり（見逃し配信1週間）",
    "origin": "official",
-   "timeText": "20:30〜23:20",
+   "timeText": "21:00〜22:00",
+   "title": "10th Anniversary NCT DREAM CLOSE TO YOU : LIVE 放送",
+   "url": "https://otn.fujitv.co.jp/nctdream/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-29",
+   "groupLabel": "aespa／RIIZE／NCT WISH／Hearts2Hearts",
+   "id": 21,
+   "note": "aespa／RIIZE／NCT WISH／Hearts2Hearts出演分（12月12日公演の疑似ライブ配信）",
+   "origin": "official",
+   "timeText": "20:30〜",
    "title": "MUSIC BANK GLOBAL FESTIVAL in Japan DAY1 Hulu配信",
    "url": "https://prtimes.jp/main/html/rd/p/000000602.000023394.html"
   },
@@ -19425,6 +19447,17 @@
    "url": "https://withnews.co.kr/en/exos-kai-and-sehun-set-exo-kase-album-debut-and-asia-tour-en/"
   },
   {
+   "category": "other",
+   "date": "2027-01-08",
+   "groupLabel": "aespa／RIIZE",
+   "id": 1866,
+   "note": "東京・原宿 ヨドバシJ6ビル／東急プラザ原宿「ハラカド」4F。2027年3月28日まで（休館日2月18日・3月1日・3月2日）。aespa・RIIZE参加の体験型ミュージアム",
+   "origin": "official",
+   "timeText": "",
+   "title": "D'FESTA THE ORIGIN in TOKYO 開幕",
+   "url": "https://d-dfesta.com"
+  },
+  {
    "category": "concert",
    "date": "2027-01-09",
    "groupLabel": "EXO",
@@ -19645,6 +19678,17 @@
    "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
   },
   {
+   "category": "concert",
+   "date": "2027-01-12",
+   "groupLabel": "EXO",
+   "id": 1867,
+   "note": "YES24 LIVE HALL（ソウル）",
+   "origin": "official",
+   "timeText": "20:00開演",
+   "title": "2027 KAI B-day PARTY [곰일파티 2]公演",
+   "url": "https://weverse.io/exo/notice/41542"
+  },
+  {
    "category": "deadline",
    "date": "2027-01-13",
    "groupLabel": "SUPER JUNIOR",
@@ -19693,11 +19737,11 @@
    "date": "2027-01-14",
    "groupLabel": "SHINee",
    "id": 31,
-   "note": "東京ガーデンシアター",
+   "note": "東京ガーデンシアター。一般発売は2026年12月19日10:00開始",
    "origin": "official",
    "timeText": "18:30開演",
    "title": "2027 ONEW CONCERT [ONEW THE LIVE : SOAR] IN JAPAN",
-   "url": "https://kstyle.com/article.ksn?articleNo=2286599"
+   "url": "https://onew-fc.jp/contents/1139243"
   },
   {
    "category": "concert",
@@ -19759,11 +19803,11 @@
    "date": "2027-01-15",
    "groupLabel": "SHINee",
    "id": 32,
-   "note": "東京ガーデンシアター",
+   "note": "東京ガーデンシアター。一般発売は2026年12月19日10:00開始",
    "origin": "official",
    "timeText": "18:30開演",
    "title": "2027 ONEW CONCERT [ONEW THE LIVE : SOAR] IN JAPAN",
-   "url": "https://kstyle.com/article.ksn?articleNo=2286599"
+   "url": "https://onew-fc.jp/contents/1139243"
   },
   {
    "category": "concert",
@@ -19781,11 +19825,11 @@
    "date": "2027-01-15",
    "groupLabel": "少女時代",
    "id": 36,
-   "note": "KSPO DOME（アジアツアー開幕）",
+   "note": "KSPO DOME（ソウル）",
    "origin": "official",
-   "timeText": "",
+   "timeText": "19:00開演",
    "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
-   "url": "https://readmach.com/ja/a/2026-12-06-taeyeon-unspecial-first-full-album-in-nearly-five-years"
+   "url": "https://weverse.io/taeyeon/notice/41091"
   },
   {
    "category": "concert",
@@ -19825,11 +19869,11 @@
    "date": "2027-01-16",
    "groupLabel": "少女時代",
    "id": 37,
-   "note": "KSPO DOME",
+   "note": "KSPO DOME（ソウル）",
    "origin": "official",
-   "timeText": "",
+   "timeText": "17:00開演",
    "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
-   "url": "https://readmach.com/ja/a/2026-12-06-taeyeon-unspecial-first-full-album-in-nearly-five-years"
+   "url": "https://weverse.io/taeyeon/notice/41091"
   },
   {
    "category": "concert",
@@ -19924,11 +19968,11 @@
    "date": "2027-01-17",
    "groupLabel": "少女時代",
    "id": 38,
-   "note": "KSPO DOME",
+   "note": "KSPO DOME（ソウル）。オンライン配信は別途案内予定",
    "origin": "official",
-   "timeText": "",
+   "timeText": "17:00開演",
    "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
-   "url": "https://readmach.com/ja/a/2026-12-06-taeyeon-unspecial-first-full-album-in-nearly-five-years"
+   "url": "https://weverse.io/taeyeon/notice/41091"
   },
   {
    "category": "deadline",
@@ -21955,6 +21999,17 @@
    "url": "https://weverse.io/nctwish/notice/39830"
   },
   {
+   "category": "other",
+   "date": "2027-03-28",
+   "groupLabel": "aespa／RIIZE",
+   "id": 1868,
+   "note": "東京・原宿 ヨドバシJ6ビル／東急プラザ原宿「ハラカド」4F。aespa・RIIZE参加の体験型ミュージアム最終日",
+   "origin": "official",
+   "timeText": "",
+   "title": "D'FESTA THE ORIGIN in TOKYO 最終日",
+   "url": "https://d-dfesta.com"
+  },
+  {
    "category": "concert",
    "date": "2027-04-03",
    "groupLabel": "aespa",
@@ -22373,7 +22428,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-20T23:21:14.141Z",
+ "generatedAt": "2026-12-20T23:41:23.736Z",
  "groups": [
   {
    "color": "#92400e",
