@@ -18263,7 +18263,7 @@
    "date": "2026-12-19",
    "groupLabel": "aespa",
    "id": 1438,
-   "note": "入金締切 12/22 23:59／2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN",
+   "note": "入金締切 2026-12-22 23:59／2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN",
    "origin": "official",
    "timeText": "20:00予定",
    "title": "aespaドームツアー FC2次先行・SMTOWN先行 当落発表",
@@ -18281,17 +18281,6 @@
    "url": "https://www.nct-jp.net/news/detail.php?id=1137722"
   },
   {
-   "category": "lottery",
-   "date": "2026-12-19",
-   "groupLabel": "aespa",
-   "id": 1463,
-   "note": "入金締切 2026-12-22 23:59",
-   "origin": "official",
-   "timeText": "20:00予定",
-   "title": "2027 aespa LIVE TOUR FC2次・SMTOWN先行 当落発表",
-   "url": "https://jandkfoods.com/aespa-dome-tour-japan-2027/"
-  },
-  {
    "category": "broadcast",
    "date": "2026-12-19",
    "groupLabel": "NCT 127",
@@ -18301,61 +18290,6 @@
    "timeText": "",
    "title": "NCT 127 Weverse LIVE「잠깐 시즈니 보러옴」",
    "url": "https://weverse.io/nct127/live/0-182156937"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-20",
-   "groupLabel": "aespa",
-   "id": 8,
-   "note": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "aespaドームツアー 一般先行・ドコモ限定先行 締切",
-   "url": "https://aespa-today.parumenn.com/article/aespa-dome-tour-2027-ticket-presale-database"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-20",
-   "groupLabel": "SHINee",
-   "id": 9,
-   "note": "MINHO CONCERT ＜MEAN : of feral＞ in TOKYO（FC先行当選者対象）",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "MINHO公演 プレミアムシート アップグレード受付締切",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-20",
-   "groupLabel": "aespa",
-   "id": 1464,
-   "note": "東京ドーム・京セラドーム大阪公演",
-   "origin": "official",
-   "timeText": "23:59",
-   "title": "2027 aespa LIVE TOUR 一般先行・ドコモ限定 申込締切",
-   "url": "https://kansuki.com/kpop/1749"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-20",
-   "groupLabel": "SHINee",
-   "id": 1465,
-   "note": "当落確認・支払 2026-12-25 20:00予定",
-   "origin": "official",
-   "timeText": "23:59",
-   "title": "MINHO CONCERT プレミアムシート アップグレード受付締切",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-20",
-   "groupLabel": "aespa",
-   "id": 1517,
-   "note": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "ドームツアー一般先行・ドコモ限定チケット販売 申込締切",
-   "url": "https://aespa-official.jp/news/dometour2027-general/"
   },
   {
    "category": "concert",
@@ -18371,20 +18305,9 @@
   {
    "category": "deadline",
    "date": "2026-12-20",
-   "groupLabel": "SHINee",
-   "id": 1519,
-   "note": "両国国技館公演分、FC先行当選・入金済み対象",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "MINHO東京公演 プレミアムシート アップグレード受付（抽選）締切",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-20",
    "groupLabel": "aespa",
    "id": 1637,
-   "note": "一般先行はticket boardで受付",
+   "note": "一般先行はticket boardで受付／東京ドーム・京セラドーム大阪公演",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN 一般先行・ドコモ限定チケット申込締切",
@@ -18395,7 +18318,7 @@
    "date": "2026-12-20",
    "groupLabel": "SHINee",
    "id": 1638,
-   "note": "FC最速・2次先行当選／入金者対象",
+   "note": "FC最速・2次先行当選／入金者対象／MINHO CONCERT ＜MEAN : of feral＞ in TOKYO（FC先行当選者対象）／当落確認・支払 2026-12-25 20:00予定／両国国技館公演分、FC先行当選・入金済み対象",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "MINHO CONCERT ＜MEAN：of feral＞ in TOKYO プレミアムシートアップグレード受付締切",
@@ -18424,39 +18347,6 @@
    "url": "https://weverse.io/hearts2hearts/live"
   },
   {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "少女時代",
-   "id": 10,
-   "note": "京王アリーナTOKYO公演（2027/4/17・18）",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "テヨン F.L.Y. in Tokyo 一般先行（抽選）締切",
-   "url": "https://smtown-official.jp/news/detail.php?nid=BLda0ew1oZU="
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "EXO",
-   "id": 11,
-   "note": "東京ガーデンシアター公演（2027/2/4・5）",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "EXO-KASE SILENT CITY in TOKYO SMTOWN OFFICIAL JAPAN先行 締切",
-   "url": "https://smtown-official.jp/news/detail.php?nid=F6Kc1gO4IUs="
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 12,
-   "note": "KYUHYUN ASIA TOUR ‘CONTINUE’ IN TOKYO, KOBE",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "キュヒョン日本公演 FC最速先行（抽選）締切",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
    "category": "lottery",
    "date": "2026-12-21",
    "groupLabel": "NCT DREAM",
@@ -18470,31 +18360,9 @@
   {
    "category": "deadline",
    "date": "2026-12-21",
-   "groupLabel": "EXO",
-   "id": 1466,
-   "note": "2027-02-04・05 東京ガーデンシアター公演",
-   "origin": "official",
-   "timeText": "23:59",
-   "title": "EXO-KASE Fancon Tour FC2次・SMTOWN先行 申込締切",
-   "url": "https://exo-jp.net/news/"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1467,
-   "note": "東京・神戸公演",
-   "origin": "official",
-   "timeText": "23:59",
-   "title": "KYUHYUN ASIA TOUR CONTINUE FC最速先行 申込締切",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
    "groupLabel": "少女時代",
    "id": 1520,
-   "note": "2027年4月17・18日 京王アリーナTOKYO公演",
+   "note": "2027年4月17・18日 京王アリーナTOKYO公演／ticket board",
    "origin": "official",
    "timeText": "23:59まで",
    "title": "TAEYEON CONCERT - F.L.Y. in Tokyo 一般先行申込締切",
@@ -18510,39 +18378,6 @@
    "timeText": "23:59まで",
    "title": "SUPER JUNIOR-D&E日本公演 & JAPAN会員2次先行 入金締切",
    "url": "https://jigeum.media/45206/"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1522,
-   "note": "東京2月21日・神戸3月21・22日公演分",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "キュヒョン日本公演 FC最速先行（年額会員）申込締切",
-   "url": "https://news.yahoo.co.jp/articles/fb5ced0f924afe6ed1988557bd8f985fe9f40211"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "EXO",
-   "id": 1523,
-   "note": "東京ガーデンシアター公演分",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "EXO-KASE東京公演 EXO-L-JAPAN 2次先行（抽選）申込締切",
-   "url": "https://www.exo-jp.net/en/news/detail.php?id=1137820"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "NCT WISH",
-   "id": 1524,
-   "note": "当落発表12/26 12:00／入金締切12/27 23:59",
-   "origin": "official",
-   "timeText": "14:59まで",
-   "title": "『INTO THE WISH : Face Our WISH』Qoo10先行申込締切",
-   "url": "https://www.nct-jp.net/news/detail.php?id=1137792"
   },
   {
    "category": "deadline",
@@ -18593,7 +18428,7 @@
    "date": "2026-12-21",
    "groupLabel": "EXO",
    "id": 1642,
-   "note": "当落発表2026-12-26 12:00／入金締切2026-12-31 23:59",
+   "note": "当落発表2026-12-26 12:00／入金締切2026-12-31 23:59／2027-02-04・05 東京ガーデンシアター公演／SMTOWN先行／EXO-L-JAPAN 2次先行",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "EXO-KASE Fancon Tour - SILENT CITY in TOKYO FC2次先行／SMTOWN OFFICIAL JAPAN先行申込締切",
@@ -18604,33 +18439,11 @@
    "date": "2026-12-21",
    "groupLabel": "SUPER JUNIOR",
    "id": 1643,
-   "note": "年額会員限定・抽選",
+   "note": "年額会員限定・抽選／東京2月21日・神戸3月21・22日公演分",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "KYUHYUN ASIA TOUR ‘CONTINUE’ IN TOKYO, KOBE FC最速先行申込締切",
    "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1644,
-   "note": "当落は12月18日発表済み",
-   "origin": "official",
-   "timeText": "23:59締切",
-   "title": "SUPER JUNIOR-D&E 日本公演 & JAPAN会員2次先行 入金締切",
-   "url": "https://jigeum.media/45206/"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-21",
-   "groupLabel": "少女時代",
-   "id": 1645,
-   "note": "公演2027-04-17・18 京王アリーナTOKYO",
-   "origin": "official",
-   "timeText": "23:59締切",
-   "title": "TAEYEON CONCERT - F.L.Y. in Tokyo 一般先行（ticket board抽選）申込締切",
-   "url": "https://mymyin.com/articles/taeyeon-concert-2027-fly-tour-dates"
   },
   {
    "category": "deadline",
@@ -18677,17 +18490,6 @@
    "url": "https://prtimes.jp/main/html/rd/p/000000576.000030888.html"
   },
   {
-   "category": "deadline",
-   "date": "2026-12-22",
-   "groupLabel": "aespa",
-   "id": 1530,
-   "note": "当落発表は12月19日20:00予定だった分",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "ドームツアーFC2次先行・SMTOWN OFFICIAL JAPAN先行 入金締切",
-   "url": "https://jigeum.media/45116/"
-  },
-  {
    "category": "concert",
    "date": "2026-12-22",
    "groupLabel": "SUPER JUNIOR",
@@ -18719,17 +18521,6 @@
    "timeText": "23:59締切",
    "title": "『INTO THE WISH : Face Our WISH』オフィシャル先行入金締切",
    "url": "https://nct-jp.net/news/detail.php?id=1137722"
-  },
-  {
-   "category": "deadline",
-   "date": "2026-12-22",
-   "groupLabel": "Red Velvet",
-   "id": 1534,
-   "note": "12/19当落発表分",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "IRENE & SEULGI幕張公演 LAWSON TICKET先行入金締切",
-   "url": "https://l-tike.com/order/?gBaseVenueCd=3A021&gCarrierCd=01&gEntryMthd=03&gLcode=72366&gPfKey=20261109000002333027,20261109000002333028&gPfName=ＩＲＥＮＥ　＆　ＳＥＵＬＧＩ&gScheduleNo=7"
   },
   {
    "category": "other",
@@ -18769,7 +18560,7 @@
    "date": "2026-12-22",
    "groupLabel": "Red Velvet",
    "id": 1648,
-   "note": "当落は12月19日発表済み",
+   "note": "当落は12月19日発表済み／12/19当落発表分",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "IRENE & SEULGI JAPAN TOUR 2027 -blank- FINAL in Makuhari ローソンチケット先行 入金締切",
@@ -18813,98 +18604,21 @@
    "date": "2026-12-24",
    "groupLabel": "BoA／東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
    "id": 18,
-   "note": "KINTEX（高陽・一山）。レッドカーペット13:30〜。日本ではU-NEXT独占生配信、見逃し配信は2027年2月15日23:59まで。MCにRIIZE SUNGCHAN",
+   "note": "KINTEX（高陽・一山）。レッドカーペット13:30〜。日本ではU-NEXT独占生配信、見逃し配信は2027年2月15日23:59まで。MCにRIIZE SUNGCHAN／BoA・ユンホ・NCT 127・RIIZE・NCT WISH・Hearts2Hearts・XngHan&Xoulほか出演",
    "origin": "official",
    "timeText": "16:30〜",
    "title": "2026 SBS歌謡大典 30th DAY1 生配信",
    "url": "https://www.asahi.com/and/pressrelease/17102916"
   },
   {
-   "category": "broadcast",
-   "date": "2026-12-24",
-   "groupLabel": "",
-   "id": 1468,
-   "note": "一山KINTEX／BoA・ユンホ・NCT 127・RIIZE・NCT WISH・Hearts2Hearts・XngHan&Xoulほか出演",
-   "origin": "official",
-   "timeText": "16:30",
-   "title": "2026 SBS歌謡大典 DAY1",
-   "url": "https://kpop-journal.com/9709/"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-25",
-   "groupLabel": "SHINee",
-   "id": 19,
-   "note": "U-NEXT独占生配信。SHINee出演",
-   "origin": "official",
-   "timeText": "17:30〜",
-   "title": "2026 SBS歌謡大典 30th DAY2 生配信",
-   "url": "https://www.asahi.com/and/pressrelease/17102916"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-25",
-   "groupLabel": "aespa",
-   "id": 20,
-   "note": "テレビ朝日系・幕張メッセから生放送",
-   "origin": "official",
-   "timeText": "16:30〜23:10",
-   "title": "ミュージックステーション SUPER LIVE 2026 生出演",
-   "url": "https://natalie.mu/music/news/701303"
-  },
-  {
    "category": "lottery",
    "date": "2026-12-25",
    "groupLabel": "aespa",
    "id": 1440,
-   "note": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN",
+   "note": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN／東京ドーム・京セラドーム大阪公演",
    "origin": "official",
    "timeText": "20:00予定",
    "title": "aespaドームツアー 一般先行・ドコモ限定先行 当落発表",
-   "url": "https://jigeum.media/45116/"
-  },
-  {
-   "category": "lottery",
-   "date": "2026-12-25",
-   "groupLabel": "SHINee",
-   "id": 1441,
-   "note": "MINHO CONCERT ＜MEAN : of feral＞ in TOKYO（FC先行当選者対象）",
-   "origin": "official",
-   "timeText": "20:00予定",
-   "title": "MINHO公演 プレミアムシート アップグレード 当落確認・支払日",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-25",
-   "groupLabel": "",
-   "id": 1469,
-   "note": "一山KINTEX／SHINeeほか出演",
-   "origin": "official",
-   "timeText": "17:30",
-   "title": "2026 SBS歌謡大典 DAY2",
-   "url": "https://kpop-journal.com/9709/"
-  },
-  {
-   "category": "lottery",
-   "date": "2026-12-25",
-   "groupLabel": "SHINee",
-   "id": 1470,
-   "note": "東京・両国国技館公演",
-   "origin": "official",
-   "timeText": "20:00予定",
-   "title": "MINHO CONCERT プレミアムシート アップグレード当落確認",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
-  },
-  {
-   "category": "lottery",
-   "date": "2026-12-25",
-   "groupLabel": "aespa",
-   "id": 1471,
-   "note": "東京ドーム・京セラドーム大阪公演",
-   "origin": "official",
-   "timeText": "20:00予定",
-   "title": "2027 aespa LIVE TOUR 一般先行 当落発表",
    "url": "https://jigeum.media/45116/"
   },
   {
@@ -18912,51 +18626,29 @@
    "date": "2026-12-25",
    "groupLabel": "aespa",
    "id": 1538,
-   "note": "テレビ朝日系生放送／「KISS N TELL」披露／幕張メッセ",
+   "note": "テレビ朝日系生放送、幕張メッセ。披露曲「KISS N TELL」／「KISS N TELL」披露／幕張メッセ",
    "origin": "official",
    "timeText": "16:30〜23:10",
    "title": "ミュージックステーション SUPER LIVE 2026 出演",
    "url": "https://post.tv-asahi.co.jp/post-924003/"
   },
   {
-   "category": "lottery",
-   "date": "2026-12-25",
-   "groupLabel": "SHINee",
-   "id": 1539,
-   "note": "支払方法はクレジットカード等",
-   "origin": "official",
-   "timeText": "20:00予定",
-   "title": "MINHO東京公演 プレミアムシート アップグレード 当落確認・支払日",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
-  },
-  {
    "category": "broadcast",
    "date": "2026-12-25",
    "groupLabel": "SHINee",
    "id": 1650,
-   "note": "韓国・一山KINTEX。レッドカーペット14:30〜。日本ではU-NEXT独占生配信",
+   "note": "韓国・一山KINTEX。レッドカーペット14:30〜。日本ではU-NEXT独占生配信／SHINeeほか出演",
    "origin": "official",
    "timeText": "本公演17:30〜予定",
    "title": "2026 SBS歌謡大典 30th DAY2出演",
    "url": "https://www.asahi.com/and/pressrelease/17102916"
   },
   {
-   "category": "broadcast",
-   "date": "2026-12-25",
-   "groupLabel": "aespa",
-   "id": 1651,
-   "note": "テレビ朝日系生放送、幕張メッセ。披露曲「KISS N TELL」",
-   "origin": "official",
-   "timeText": "16:30〜23:10",
-   "title": "ミュージックステーション SUPER LIVE 2026出演",
-   "url": "https://post.tv-asahi.co.jp/post-924003/"
-  },
-  {
    "category": "lottery",
    "date": "2026-12-25",
    "groupLabel": "SHINee",
    "id": 1652,
-   "note": "支払いはクレジットカード・PayPay・AEON Pay",
+   "note": "支払いはクレジットカード・PayPay・AEON Pay／MINHO CONCERT ＜MEAN : of feral＞ in TOKYO（FC先行当選者対象）／東京・両国国技館公演／プレミアムシート",
    "origin": "official",
    "timeText": "20:00予定",
    "title": "MINHO CONCERT ＜MEAN：of feral＞ in TOKYO アップグレード当落確認・支払日",
@@ -18989,33 +18681,11 @@
    "date": "2026-12-26",
    "groupLabel": "EXO",
    "id": 1442,
-   "note": "入金締切 12/31 23:59／東京ガーデンシアター公演（2027/2/4・5）",
-   "origin": "official",
-   "timeText": "12:00",
-   "title": "EXO-KASE SILENT CITY in TOKYO FC2次先行・SMTOWN先行 当落発表",
-   "url": "https://exo-l-japan.smtown-fc.jp/article/2284"
-  },
-  {
-   "category": "lottery",
-   "date": "2026-12-26",
-   "groupLabel": "EXO",
-   "id": 1540,
-   "note": "入金締切 2026年12月31日23:59",
+   "note": "入金締切 2026年12月31日23:59／東京ガーデンシアター公演（2027/2/4・5）／EXO-L-JAPAN 2次先行／入金開始",
    "origin": "official",
    "timeText": "12:00〜",
-   "title": "EXO-KASE東京公演 EXO-L-JAPAN 2次先行 当落確認・入金開始",
-   "url": "https://www.exo-jp.net/en/news/detail.php?id=1137820"
-  },
-  {
-   "category": "lottery",
-   "date": "2026-12-26",
-   "groupLabel": "NCT WISH",
-   "id": 1541,
-   "note": "入金締切 12/27 23:59",
-   "origin": "official",
-   "timeText": "12:00",
-   "title": "『INTO THE WISH : Face Our WISH』Qoo10先行当落発表",
-   "url": "https://www.nct-jp.net/news/detail.php?id=1137792"
+   "title": "EXO-KASE SILENT CITY in TOKYO FC2次先行・SMTOWN先行 当落発表",
+   "url": "https://exo-l-japan.smtown-fc.jp/article/2284"
   },
   {
    "category": "lottery",
@@ -19049,17 +18719,6 @@
    "timeText": "12:00～",
    "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN Qoo10先行当落発表",
    "url": "https://www.nct-jp.net/news/detail.php?id=1137792"
-  },
-  {
-   "category": "lottery",
-   "date": "2026-12-26",
-   "groupLabel": "EXO",
-   "id": 1654,
-   "note": "入金締切2026-12-31 23:59",
-   "origin": "official",
-   "timeText": "12:00",
-   "title": "EXO-KASE Fancon Tour - SILENT CITY in TOKYO FC2次／SMTOWN先行 当落発表",
-   "url": "https://smtown-official.jp/news/detail.php?nid=F6Kc1gO4IUs%3D"
   },
   {
    "category": "concert",
@@ -19187,22 +18846,11 @@
    "date": "2026-12-29",
    "groupLabel": "aespa／RIIZE／NCT WISH／Hearts2Hearts",
    "id": 21,
-   "note": "aespa／RIIZE／NCT WISH／Hearts2Hearts出演分（12月12日公演の疑似ライブ配信）",
-   "origin": "official",
-   "timeText": "20:30〜",
-   "title": "MUSIC BANK GLOBAL FESTIVAL in Japan DAY1 Hulu配信",
-   "url": "https://prtimes.jp/main/html/rd/p/000000602.000023394.html"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-29",
-   "groupLabel": "",
-   "id": 1547,
-   "note": "aespa・RIIZE・NCT WISH・Hearts2Hearts他出演（12月12日公演分）／Hulu独占疑似ライブ配信",
+   "note": "aespa・RIIZE・NCT WISH・Hearts2Hearts他出演（12月12日公演分）／RIIZE／NCT WISH／Hearts2Hearts出演分（12月12日公演の疑似ライブ配信）／Hulu独占疑似ライブ配信",
    "origin": "official",
    "timeText": "20:30〜23:20予定",
-   "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN DAY1 配信",
-   "url": "https://news.yahoo.co.jp/articles/123e094443f78cd987687cf090e6ddcb4b29a6c4"
+   "title": "MUSIC BANK GLOBAL FESTIVAL in Japan DAY1 Hulu配信",
+   "url": "https://prtimes.jp/main/html/rd/p/000000602.000023394.html"
   },
   {
    "category": "other",
@@ -19229,46 +18877,13 @@
   {
    "category": "broadcast",
    "date": "2026-12-31",
-   "groupLabel": "aespa",
-   "id": 22,
-   "note": "カリナMC（ミンホもMC）。aespa／Hearts2Hearts／RIIZE／NCT WISH出演",
-   "origin": "official",
-   "timeText": "20:50〜",
-   "title": "2026 MBC歌謡大祭典 放送",
-   "url": "https://k-vibin.com/2026/09/24/kpop-year-end-awards-2026/"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-31",
-   "groupLabel": "",
-   "id": 1472,
-   "note": "MC：ミンホ（SHINee）・カリナ（aespa）ほか",
-   "origin": "official",
-   "timeText": "20:50",
-   "title": "2026 MBC歌謡大祭典",
-   "url": "https://kpop-journal.com/9709/"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-31",
-   "groupLabel": "",
+   "groupLabel": "SHINee／aespa／RIIZE／NCT WISH／Hearts2Hearts",
    "id": 1548,
-   "note": "aespa・RIIZE・NCT WISH・Hearts2Hearts他出演、ミンホ・KARINAはMC／U-NEXT独占生配信",
+   "note": "aespa・RIIZE・NCT WISH・Hearts2Hearts他出演、ミンホ・KARINAはMC／韓国MBC、日本ではU-NEXT独占生配信。MCはミンホ（SHINee）／ドフン（TWS）／MC：ミンホ（SHINee）・カリナ（aespa）ほか",
    "origin": "official",
    "timeText": "20:50〜予定",
    "title": "2026 MBC歌謡大祭典 生配信",
    "url": "https://www.unext.co.jp/ja/press-room/2026mbc-2026-12-18"
-  },
-  {
-   "category": "broadcast",
-   "date": "2026-12-31",
-   "groupLabel": "SHINee／aespa／RIIZE／NCT WISH／Hearts2Hearts",
-   "id": 1660,
-   "note": "韓国MBC、日本ではU-NEXT独占生配信。MCはミンホ（SHINee）／KARINA（aespa）／ドフン（TWS）",
-   "origin": "official",
-   "timeText": "20:50〜予定",
-   "title": "2026 MBC歌謡大祭典出演",
-   "url": "https://news.yahoo.co.jp/articles/7f1e03c28b7e981528a907b55b10308800db31d9"
   },
   {
    "category": "concert",
@@ -19308,62 +18923,18 @@
    "date": "2027-01-04",
    "groupLabel": "SUPER JUNIOR",
    "id": 1474,
-   "note": "タイトル曲MVも同日公開",
+   "note": "タイトル曲MVも同日公開／各種オンライン音楽サイト",
    "origin": "official",
    "timeText": "18:00 KST",
    "title": "SUPER JUNIOR-D&E 2ndフルアルバム『THE 15/15 Part 1』リリース",
    "url": "https://www.koreajoongangdaily.com/entertainment/super-juniordampe-to-release-second-fulllength-album-on-jan-4/13013745"
   },
   {
-   "category": "release",
-   "date": "2027-01-04",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1551,
-   "note": "オンライン音楽サイト",
-   "origin": "official",
-   "timeText": "18:00",
-   "title": "SUPER JUNIOR-D&E 2ndフルアルバム「THE 15/15 Part 1」発売",
-   "url": "https://news.yahoo.co.jp/articles/02cf062a1f916e08cf5caea34dcb95262cc327d6"
-  },
-  {
-   "category": "release",
-   "date": "2027-01-04",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1661,
-   "note": "各種オンライン音楽サイト",
-   "origin": "official",
-   "timeText": "18:00",
-   "title": "SUPER JUNIOR-D&E 2ndフルアルバム『THE 15/15 Part 1』発売",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287606"
-  },
-  {
-   "category": "deadline",
-   "date": "2027-01-05",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1475,
-   "note": "東京・神戸公演",
-   "origin": "official",
-   "timeText": "23:59",
-   "title": "KYUHYUN ASIA TOUR CONTINUE FC2次先行 申込締切",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
-   "category": "deadline",
-   "date": "2027-01-05",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1552,
-   "note": "東京・神戸公演分",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "キュヒョン日本公演 FC2次先行 申込締切",
-   "url": "https://news.yahoo.co.jp/articles/fb5ced0f924afe6ed1988557bd8f985fe9f40211"
-  },
-  {
    "category": "deadline",
    "date": "2027-01-05",
    "groupLabel": "SUPER JUNIOR",
    "id": 1662,
-   "note": "年額・月額会員対象・抽選",
+   "note": "年額・月額会員対象・抽選／東京・神戸公演分",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "KYUHYUN ASIA TOUR ‘CONTINUE’ IN TOKYO, KOBE FC2次先行申込締切",
@@ -19392,22 +18963,11 @@
    "url": "https://notedaily.kr/p/1285/"
   },
   {
-   "category": "release",
-   "date": "2027-01-06",
-   "groupLabel": "少女時代",
-   "id": 1553,
-   "note": "",
-   "origin": "official",
-   "timeText": "",
-   "title": "テヨン 4thフルアルバム『Unspecial』LP版発売",
-   "url": "https://www.mk.co.kr/jp/musics/12217840"
-  },
-  {
    "category": "concert",
    "date": "2027-01-08",
    "groupLabel": "EXO",
    "id": 28,
-   "note": "高麗大学ファジョンドーム",
+   "note": "高麗大学ファジョンドーム／ソウル・高麗大学校 化汀体育館、追加公演",
    "origin": "official",
    "timeText": "",
    "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL（追加公演）",
@@ -19436,17 +18996,6 @@
    "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
   },
   {
-   "category": "concert",
-   "date": "2027-01-08",
-   "groupLabel": "EXO",
-   "id": 1554,
-   "note": "ソウル・高麗大学校 化汀体育館、追加公演",
-   "origin": "official",
-   "timeText": "",
-   "title": "EXO-KASE Fancon Tour「SILENT CITY」ソウル公演",
-   "url": "https://withnews.co.kr/en/exos-kai-and-sehun-set-exo-kase-album-debut-and-asia-tour-en/"
-  },
-  {
    "category": "other",
    "date": "2027-01-08",
    "groupLabel": "aespa／RIIZE",
@@ -19462,7 +19011,7 @@
    "date": "2027-01-09",
    "groupLabel": "EXO",
    "id": 29,
-   "note": "高麗大学ファジョンドーム",
+   "note": "高麗大学ファジョンドーム／ソウル・高麗大学校 化汀体育館",
    "origin": "official",
    "timeText": "18:00開演",
    "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL",
@@ -19473,9 +19022,9 @@
    "date": "2027-01-09",
    "groupLabel": "Hearts2Hearts",
    "id": 1556,
-   "note": "ベトナム・ハノイ VEC野外特設ステージ／ABEMA日韓同時無料生中継",
+   "note": "ベトナム・ハノイ Vietnam Exposition Center（VEC）屋外特設ステージ／ABEMA日韓同時無料生中継",
    "origin": "official",
-   "timeText": "本編20:00〜",
+   "timeText": "20:00（韓国時間）",
    "title": "第41回ゴールデンディスクアワード DAY1 出演・生中継",
    "url": "https://www.oricon.co.jp/news/2497998/full/"
   },
@@ -19515,17 +19064,6 @@
   {
    "category": "concert",
    "date": "2027-01-09",
-   "groupLabel": "EXO",
-   "id": 1560,
-   "note": "ソウル・高麗大学校 化汀体育館",
-   "origin": "official",
-   "timeText": "",
-   "title": "EXO-KASE Fancon Tour「SILENT CITY」ソウル公演",
-   "url": "https://withnews.co.kr/en/exos-kai-and-sehun-set-exo-kase-album-debut-and-asia-tour-en/"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-09",
    "groupLabel": "NCT 127",
    "id": 1561,
    "note": "UNIFI ARENA",
@@ -19535,22 +19073,11 @@
    "url": "https://weverse.io/nct127/notice/37278"
   },
   {
-   "category": "other",
-   "date": "2027-01-09",
-   "groupLabel": "Hearts2Hearts",
-   "id": 1665,
-   "note": "ベトナム・ハノイ Vietnam Exposition Center（VEC）屋外特設ステージ",
-   "origin": "official",
-   "timeText": "20:00（韓国時間）",
-   "title": "第41回ゴールデンディスクアワード DAY1出演",
-   "url": "https://kchingu.net/posts/golden-disc-awards-2027/"
-  },
-  {
    "category": "concert",
    "date": "2027-01-10",
    "groupLabel": "EXO",
    "id": 30,
-   "note": "高麗大学ファジョンドーム",
+   "note": "高麗大学ファジョンドーム／ソウル・高麗大学校 化汀体育館",
    "origin": "official",
    "timeText": "17:00開演",
    "title": "EXO-KASE Fancon Tour - SILENT CITY in SEOUL",
@@ -19559,11 +19086,11 @@
   {
    "category": "broadcast",
    "date": "2027-01-10",
-   "groupLabel": "",
+   "groupLabel": "少女時代",
    "id": 1562,
-   "note": "ベトナム・ハノイ VEC野外特設ステージ／ABEMA生中継、レッドカーペット18:00〜",
+   "note": "ベトナム・ハノイ VEC野外特設ステージ／ABEMA生中継、レッドカーペット18:00〜／ベトナム・ハノイ VEC。少女時代-HRS（ヒョヨン／ユリ／スヨン）出演",
    "origin": "official",
-   "timeText": "20:00〜",
+   "timeText": "20:00（韓国時間）",
    "title": "第41回ゴールデンディスクアワード DAY2（少女時代ヒョリス出演）",
    "url": "https://www.asahi.com/and/pressrelease/17113005"
   },
@@ -19581,46 +19108,13 @@
   {
    "category": "concert",
    "date": "2027-01-10",
-   "groupLabel": "EXO",
-   "id": 1564,
-   "note": "ソウル・高麗大学校 化汀体育館",
-   "origin": "official",
-   "timeText": "",
-   "title": "EXO-KASE Fancon Tour「SILENT CITY」ソウル公演",
-   "url": "https://withnews.co.kr/en/exos-kai-and-sehun-set-exo-kase-album-debut-and-asia-tour-en/"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-10",
    "groupLabel": "NCT DREAM",
    "id": 1565,
-   "note": "パシフィコ横浜",
+   "note": "パシフィコ横浜。SUB EVENTにNCT JNJMの出演はありません",
    "origin": "official",
    "timeText": "開場15:00/開演16:00予定",
    "title": "NCT JNJM出演 K.at Walk 2027 in Japan MAIN EVENT",
    "url": "https://katwalk.jp/news/vol261126.html"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-10",
-   "groupLabel": "NCT DREAM",
-   "id": 1666,
-   "note": "パシフィコ横浜。SUB EVENTにNCT JNJMの出演はありません",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "K.at Walk 2027 in Japan（NCT JNJM出演）",
-   "url": "http://katwalk.jp/news/vol261126.html"
-  },
-  {
-   "category": "other",
-   "date": "2027-01-10",
-   "groupLabel": "少女時代",
-   "id": 1667,
-   "note": "ベトナム・ハノイ VEC。少女時代-HRS（ヒョヨン／ユリ／スヨン）出演",
-   "origin": "official",
-   "timeText": "20:00（韓国時間）",
-   "title": "第41回ゴールデンディスクアワード DAY2出演",
-   "url": "https://kchingu.net/posts/golden-disc-awards-2027/"
   },
   {
    "category": "deadline",
@@ -19648,19 +19142,8 @@
    "category": "deadline",
    "date": "2027-01-12",
    "groupLabel": "EXO",
-   "id": 15,
-   "note": "2026-2027 DOH KYUNG SOO CONCERT TOUR [DAY OFF] IN TOKYO",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "ド・ギョンス東京公演 グローバル先行（先着）締切",
-   "url": "https://jigeum.media/45188/"
-  },
-  {
-   "category": "deadline",
-   "date": "2027-01-12",
-   "groupLabel": "EXO",
    "id": 1669,
-   "note": "先着",
+   "note": "先着／2026-2027 DOH KYUNG SOO CONCERT TOUR [DAY OFF] IN TOKYO",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "DOH KYUNG SOO CONCERT TOUR [DAY OFF] IN TOKYO グローバル先行受付締切",
@@ -19692,41 +19175,8 @@
    "category": "deadline",
    "date": "2027-01-13",
    "groupLabel": "SUPER JUNIOR",
-   "id": 16,
-   "note": "YESUNG 10TH ANNIVERSARY TOUR in JAPAN（横浜BUNTAI）",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "イェソン日本公演 ローチケプレリク先行（先着）締切",
-   "url": "https://ticketcircle.jp/media/live/yesung-live-2027-application-results-date"
-  },
-  {
-   "category": "deadline",
-   "date": "2027-01-13",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1476,
-   "note": "横浜BUNTAI公演・先着",
-   "origin": "official",
-   "timeText": "23:59",
-   "title": "YESUNG 10TH ANNIVERSARY TOUR ローチケプレリク先行締切",
-   "url": "https://ticketcircle.jp/media/live/yesung-live-2027-application-results-date"
-  },
-  {
-   "category": "deadline",
-   "date": "2027-01-13",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1569,
-   "note": "横浜BUNTAI公演分",
-   "origin": "official",
-   "timeText": "23:59まで",
-   "title": "YESUNG横浜公演 ローチケ プレリク先行（先着）締切",
-   "url": "https://ticketcircle.jp/media/live/yesung-live-2027-application-results-date"
-  },
-  {
-   "category": "deadline",
-   "date": "2027-01-13",
-   "groupLabel": "SUPER JUNIOR",
    "id": 1670,
-   "note": "先着",
+   "note": "横浜BUNTAI公演・先着／YESUNG 10TH ANNIVERSARY TOUR in JAPAN（横浜BUNTAI）",
    "origin": "official",
    "timeText": "23:59締切",
    "title": "YESUNG 10TH ANNIVERSARY TOUR in JAPAN ローチケ プレリク先行受付締切",
@@ -19747,28 +19197,6 @@
    "category": "concert",
    "date": "2027-01-14",
    "groupLabel": "NCT WISH",
-   "id": 33,
-   "note": "高尺スカイドーム（追加公演）",
-   "origin": "official",
-   "timeText": "",
-   "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ ソウル公演",
-   "url": "https://jandkfoods.com/nct-wish-concert-tour-2027-seoul/"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-14",
-   "groupLabel": "aespa",
-   "id": 1570,
-   "note": "AO Arena（イギリス）",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY マンチェスター公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-14",
-   "groupLabel": "NCT WISH",
    "id": 1571,
    "note": "ソウル・高尺スカイドーム、追加公演",
    "origin": "official",
@@ -19779,20 +19207,9 @@
   {
    "category": "concert",
    "date": "2027-01-14",
-   "groupLabel": "NCT WISH",
-   "id": 1671,
-   "note": "高尺スカイドーム・ソウル",
-   "origin": "official",
-   "timeText": "19:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' ソウル公演",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261220/k-pop-acts-fill-seouls-biggest-venues-to-open-2027"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-14",
    "groupLabel": "aespa",
    "id": 1672,
-   "note": "AO Arena",
+   "note": "AO Arena（イギリス）／時刻は出典により18:30開演",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY マンチェスター公演",
@@ -19808,17 +19225,6 @@
    "timeText": "18:30開演",
    "title": "2027 ONEW CONCERT [ONEW THE LIVE : SOAR] IN JAPAN",
    "url": "https://onew-fc.jp/contents/1139243"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-15",
-   "groupLabel": "NCT WISH",
-   "id": 34,
-   "note": "高尺スカイドーム",
-   "origin": "official",
-   "timeText": "",
-   "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ ソウル公演",
-   "url": "https://jandkfoods.com/nct-wish-concert-tour-2027-seoul/"
   },
   {
    "category": "concert",
@@ -19844,28 +19250,6 @@
   },
   {
    "category": "concert",
-   "date": "2027-01-15",
-   "groupLabel": "NCT WISH",
-   "id": 1673,
-   "note": "高尺スカイドーム・ソウル",
-   "origin": "official",
-   "timeText": "18:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' ソウル公演",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261220/k-pop-acts-fill-seouls-biggest-venues-to-open-2027"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-16",
-   "groupLabel": "NCT WISH",
-   "id": 35,
-   "note": "高尺スカイドーム",
-   "origin": "official",
-   "timeText": "",
-   "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ ソウル公演",
-   "url": "https://jandkfoods.com/nct-wish-concert-tour-2027-seoul/"
-  },
-  {
-   "category": "concert",
    "date": "2027-01-16",
    "groupLabel": "少女時代",
    "id": 37,
@@ -19874,17 +19258,6 @@
    "timeText": "17:00開演",
    "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
    "url": "https://weverse.io/taeyeon/notice/41091"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-16",
-   "groupLabel": "aespa",
-   "id": 1573,
-   "note": "The O2（イギリス）",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY ロンドン公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
   },
   {
    "category": "concert",
@@ -19922,20 +19295,9 @@
   {
    "category": "concert",
    "date": "2027-01-16",
-   "groupLabel": "NCT WISH",
-   "id": 1674,
-   "note": "高尺スカイドーム・ソウル",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' ソウル公演",
-   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261220/k-pop-acts-fill-seouls-biggest-venues-to-open-2027"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-16",
    "groupLabel": "aespa",
    "id": 1675,
-   "note": "The O2",
+   "note": "The O2（イギリス）／時刻は出典により18:30開演",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY ロンドン公演",
@@ -20011,19 +19373,8 @@
    "category": "concert",
    "date": "2027-01-19",
    "groupLabel": "aespa",
-   "id": 1579,
-   "note": "Ziggo Dome（オランダ）",
-   "origin": "official",
-   "timeText": "20:00開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY アムステルダム公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-19",
-   "groupLabel": "aespa",
    "id": 1679,
-   "note": "Ziggo Dome",
+   "note": "Ziggo Dome（オランダ）",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY アムステルダム公演",
@@ -20044,19 +19395,8 @@
    "category": "concert",
    "date": "2027-01-22",
    "groupLabel": "aespa",
-   "id": 1580,
-   "note": "Avicii Arena（スウェーデン）",
-   "origin": "official",
-   "timeText": "20:00開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY ストックホルム公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-22",
-   "groupLabel": "aespa",
    "id": 1681,
-   "note": "Avicii Arena",
+   "note": "Avicii Arena（スウェーデン）",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY ストックホルム公演",
@@ -20131,17 +19471,6 @@
   {
    "category": "concert",
    "date": "2027-01-24",
-   "groupLabel": "aespa",
-   "id": 1586,
-   "note": "Royal Arena（デンマーク）",
-   "origin": "official",
-   "timeText": "20:00開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY コペンハーゲン公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-24",
    "groupLabel": "SUPER JUNIOR",
    "id": 1587,
    "note": "KBS BUSAN HALL／Weverseオンラインライブ配信あり",
@@ -20177,7 +19506,7 @@
    "date": "2027-01-24",
    "groupLabel": "aespa",
    "id": 1682,
-   "note": "Royal Arena",
+   "note": "Royal Arena（デンマーク）",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY コペンハーゲン公演",
@@ -20195,17 +19524,6 @@
    "url": "https://danmee.jp/knews/k-pop/kprogram-bscs2701/"
   },
   {
-   "category": "deadline",
-   "date": "2027-01-24",
-   "groupLabel": "EXO",
-   "id": 1684,
-   "note": "先着",
-   "origin": "official",
-   "timeText": "23:59締切",
-   "title": "DOH KYUNG SOO CONCERT TOUR [DAY OFF] IN TOKYO プレイガイド先行受付締切",
-   "url": "https://www.mapion.co.jp/news/release/000000368.000044784-all/"
-  },
-  {
    "category": "broadcast",
    "date": "2027-01-25",
    "groupLabel": "SUPER JUNIOR",
@@ -20214,17 +19532,6 @@
    "origin": "official",
    "timeText": "23:35〜",
    "title": "「SUPER JUNIOR-イトゥクのひとり旅～石川編」放送開始",
-   "url": "https://prtimes.jp/main/html/rd/p/000000728.000005358.html"
-  },
-  {
-   "category": "broadcast",
-   "date": "2027-01-25",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1685,
-   "note": "全4回・隔週月曜",
-   "origin": "official",
-   "timeText": "23:35",
-   "title": "SUPER JUNIOR-イトゥクのひとり旅～石川編 KNTV放送スタート",
    "url": "https://prtimes.jp/main/html/rd/p/000000728.000005358.html"
   },
   {
@@ -20242,19 +19549,8 @@
    "category": "concert",
    "date": "2027-01-26",
    "groupLabel": "aespa",
-   "id": 1591,
-   "note": "Uber Arena（ドイツ）",
-   "origin": "official",
-   "timeText": "20:00開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY ベルリン公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-26",
-   "groupLabel": "aespa",
    "id": 1687,
-   "note": "Uber Arena",
+   "note": "Uber Arena（ドイツ）",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY ベルリン公演",
@@ -20297,19 +19593,8 @@
    "category": "concert",
    "date": "2027-01-29",
    "groupLabel": "aespa",
-   "id": 1592,
-   "note": "Unipol Dome（イタリア）",
-   "origin": "official",
-   "timeText": "21:00開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY ミラノ公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-29",
-   "groupLabel": "aespa",
    "id": 1688,
-   "note": "Santa Giulia Arena",
+   "note": "Santa Giulia Arena／Unipol Dome（イタリア）／時刻は出典により21:00開演",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY ミラノ公演",
@@ -20371,17 +19656,6 @@
    "url": "https://weverse.io/exo/notice/40964"
   },
   {
-   "category": "broadcast",
-   "date": "2027-01-30",
-   "groupLabel": "東方神起",
-   "id": 1689,
-   "note": "WOWOWプライム。2026年12月13日東京体育館公演",
-   "origin": "official",
-   "timeText": "14:00",
-   "title": "東方神起・ユンホ U-KNOW PROJECT 26：SCENE #1-EDIT WOWOW放送",
-   "url": "https://danmee.jp/knews/k-pop/kprogram-bscs2701/"
-  },
-  {
    "category": "concert",
    "date": "2027-01-31",
    "groupLabel": "WayV",
@@ -20391,17 +19665,6 @@
    "timeText": "16:00開演",
    "title": "2026-27 WayV CONCERT TOUR [BORN THIS Way] IN JAPAN",
    "url": "https://nct-jp.net/ja/news/detail.php?id=1136430"
-  },
-  {
-   "category": "concert",
-   "date": "2027-01-31",
-   "groupLabel": "aespa",
-   "id": 1597,
-   "note": "Palau Sant Jordi（スペイン）",
-   "origin": "official",
-   "timeText": "20:00開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY バルセロナ公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
   },
   {
    "category": "concert",
@@ -20430,7 +19693,7 @@
    "date": "2027-01-31",
    "groupLabel": "aespa",
    "id": 1690,
-   "note": "Palau Sant Jordi",
+   "note": "Palau Sant Jordi（スペイン）",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY バルセロナ公演",
@@ -20448,22 +19711,11 @@
    "url": "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=421852&categ_id="
   },
   {
-   "category": "concert",
-   "date": "2027-02-02",
-   "groupLabel": "aespa",
-   "id": 1600,
-   "note": "Accor Arena（フランス）",
-   "origin": "official",
-   "timeText": "20:00開演",
-   "title": "aespa LIVE TOUR – SYNK : COMPLæXITY パリ公演",
-   "url": "https://www.ticketmaster.com/aespa-tickets/artist/2887549"
-  },
-  {
    "category": "deadline",
    "date": "2027-02-02",
    "groupLabel": "EXO",
    "id": 1601,
-   "note": "KEIO ARENA TOKYO公演分",
+   "note": "KEIO ARENA TOKYO公演分／抽選。FC先行当選・入金者対象",
    "origin": "official",
    "timeText": "23:59まで",
    "title": "ド・ギョンス東京公演 FC限定アップグレード受付（抽選）締切",
@@ -20474,22 +19726,11 @@
    "date": "2027-02-02",
    "groupLabel": "aespa",
    "id": 1691,
-   "note": "Accor Arena",
+   "note": "Accor Arena（フランス）",
    "origin": "official",
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY パリ公演",
    "url": "https://weverse.io/aespa/notice/35317"
-  },
-  {
-   "category": "deadline",
-   "date": "2027-02-02",
-   "groupLabel": "EXO",
-   "id": 1692,
-   "note": "抽選。FC先行当選・入金者対象",
-   "origin": "official",
-   "timeText": "23:59締切",
-   "title": "DOH KYUNG SOO CONCERT TOUR [DAY OFF] IN TOKYO FC限定アップグレード受付締切",
-   "url": "https://www.mapion.co.jp/news/release/000000368.000044784-all/"
   },
   {
    "category": "release",
@@ -20500,28 +19741,6 @@
    "origin": "official",
    "timeText": "",
    "title": "NCT JNJM Japan 1st Single『Toxic Heart』発売",
-   "url": "https://shop.weverse.io/ja/shop/JPY/artists/131/notices/15218"
-  },
-  {
-   "category": "release",
-   "date": "2027-02-03",
-   "groupLabel": "NCT DREAM",
-   "id": 1477,
-   "note": "日本デビューシングル",
-   "origin": "official",
-   "timeText": "",
-   "title": "NCT JNJM 日本1stシングル『Toxic Heart』発売",
-   "url": "https://shop.weverse.io/ja/shop/JPY/artists/131/notices/15218"
-  },
-  {
-   "category": "release",
-   "date": "2027-02-03",
-   "groupLabel": "NCT DREAM",
-   "id": 1693,
-   "note": "ジェノ＆ジェミンユニット",
-   "origin": "official",
-   "timeText": "",
-   "title": "NCT JNJM 日本デビューシングル『Toxic Heart』発売",
    "url": "https://shop.weverse.io/ja/shop/JPY/artists/131/notices/15218"
   },
   {
@@ -20571,17 +19790,6 @@
   {
    "category": "concert",
    "date": "2027-02-04",
-   "groupLabel": "EXO",
-   "id": 1604,
-   "note": "東京ガーデンシアター",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "EXO-KASE Fancon Tour「SILENT CITY in TOKYO」",
-   "url": "https://www.exo-jp.net/en/news/detail.php?id=1137820"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-04",
    "groupLabel": "WayV",
    "id": 1605,
    "note": "SHRINE AUDITORIUM（クン・シャオジュン・ヘンドリー・ヤンヤン出演）",
@@ -20600,17 +19808,6 @@
    "timeText": "18:00開演",
    "title": "EXO-KASE Fancon Tour - SILENT CITY in TOKYO",
    "url": "https://smtown-official.jp/news/detail.php?nid=F6Kc1gO4IUs="
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-05",
-   "groupLabel": "EXO",
-   "id": 1606,
-   "note": "東京ガーデンシアター",
-   "origin": "official",
-   "timeText": "18:00開演",
-   "title": "EXO-KASE Fancon Tour「SILENT CITY in TOKYO」",
-   "url": "https://www.exo-jp.net/en/news/detail.php?id=1137820"
   },
   {
    "category": "broadcast",
@@ -20715,33 +19912,11 @@
    "category": "concert",
    "date": "2027-02-12",
    "groupLabel": "SUPER JUNIOR",
-   "id": 44,
-   "note": "横浜BUNTAI",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "YESUNG 10TH ANNIVERSARY TOUR in JAPAN",
-   "url": "https://ticketcircle.jp/media/live/yesung-live-2027-application-results-date"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-12",
-   "groupLabel": "SUPER JUNIOR",
    "id": 1613,
    "note": "神奈川・横浜BUNTAI",
    "origin": "official",
    "timeText": "18:30開演",
    "title": "YESUNG 10TH ANNIVERSARY TOUR「ABOUT THE THINGS WE CALLED ORDINARY」in JAPAN",
-   "url": "https://ticketcircle.jp/media/live/yesung-live-2027-application-results-date"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-13",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 45,
-   "note": "横浜BUNTAI",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "YESUNG 10TH ANNIVERSARY TOUR in JAPAN",
    "url": "https://ticketcircle.jp/media/live/yesung-live-2027-application-results-date"
   },
   {
@@ -20870,7 +20045,7 @@
    "date": "2027-02-20",
    "groupLabel": "SHINee",
    "id": 50,
-   "note": "両国国技館",
+   "note": "東京・両国国技館",
    "origin": "official",
    "timeText": "17:00開演",
    "title": "MINHO CONCERT ＜MEAN : of feral＞ in TOKYO",
@@ -20892,22 +20067,11 @@
    "date": "2027-02-20",
    "groupLabel": "NCT 127",
    "id": 1508,
-   "note": "TICKETLINK LIVE ARENA",
+   "note": "Ticketlink Live Arena（オリンピック公園）・ソウル",
    "origin": "official",
    "timeText": "18:00開演 KST",
    "title": "2027 TAEYONG CONCERT <TY TRACK II – PA:JANG> ソウル公演",
    "url": "https://weverse.io/nct127/notice/41934"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-20",
-   "groupLabel": "SHINee",
-   "id": 1620,
-   "note": "東京・両国国技館",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "MINHO CONCERT ＜MEAN：of feral＞ in TOKYO",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
   },
   {
    "category": "concert",
@@ -20919,17 +20083,6 @@
    "timeText": "",
    "title": "EXO-KASE Fancon Tour「SILENT CITY」台北公演",
    "url": "https://weverse.io/exo/notice/40964"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-20",
-   "groupLabel": "NCT 127",
-   "id": 1696,
-   "note": "Ticketlink Live Arena（オリンピック公園）・ソウル",
-   "origin": "official",
-   "timeText": "18:00開演",
-   "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ – PA:JANG> ソウル公演",
-   "url": "https://www.koreajoongangdaily.com/entertainment/ncts-taeyong-to-launch-third-solo-tour-ty-track-ii-in-february/13028474"
   },
   {
    "category": "releaseEvent",
@@ -20947,7 +20100,7 @@
    "date": "2027-02-21",
    "groupLabel": "SHINee",
    "id": 51,
-   "note": "両国国技館",
+   "note": "東京・両国国技館",
    "origin": "official",
    "timeText": "16:00開演",
    "title": "MINHO CONCERT ＜MEAN : of feral＞ in TOKYO",
@@ -20967,46 +20120,13 @@
   {
    "category": "concert",
    "date": "2027-02-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 54,
-   "note": "東京ガーデンシアター",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "KYUHYUN ASIA TOUR ‘CONTINUE’ IN TOKYO",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-21",
    "groupLabel": "NCT 127",
    "id": 1509,
-   "note": "TICKETLINK LIVE ARENA",
+   "note": "Ticketlink Live Arena（オリンピック公園）・ソウル",
    "origin": "official",
    "timeText": "17:00開演 KST",
    "title": "2027 TAEYONG CONCERT <TY TRACK II – PA:JANG> ソウル公演",
    "url": "https://weverse.io/nct127/notice/41934"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1622,
-   "note": "東京ガーデンシアター",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "KYUHYUN ASIA TOUR「CONTINUE」IN TOKYO",
-   "url": "https://news.yahoo.co.jp/articles/fb5ced0f924afe6ed1988557bd8f985fe9f40211"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-21",
-   "groupLabel": "SHINee",
-   "id": 1623,
-   "note": "東京・両国国技館",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "MINHO CONCERT ＜MEAN：of feral＞ in TOKYO",
-   "url": "https://shinee.jp/news/2026/1209_2450.html"
   },
   {
    "category": "concert",
@@ -21018,17 +20138,6 @@
    "timeText": "17:00開演",
    "title": "KYUHYUN ASIA TOUR ‘CONTINUE’ IN TOKYO, KOBE",
    "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-21",
-   "groupLabel": "NCT 127",
-   "id": 1698,
-   "note": "Ticketlink Live Arena（オリンピック公園）・ソウル",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ – PA:JANG> ソウル公演",
-   "url": "https://www.koreajoongangdaily.com/entertainment/ncts-taeyong-to-launch-third-solo-tour-ty-track-ii-in-february/13028474"
   },
   {
    "category": "releaseEvent",
@@ -21051,17 +20160,6 @@
    "timeText": "18:00開演",
    "title": "CHANGMIN from 東方神起 CONCERT TOUR 〜The Second Dining〜",
    "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-22",
-   "groupLabel": "東方神起",
-   "id": 1478,
-   "note": "神奈川・パシフィコ横浜国立大ホール",
-   "origin": "official",
-   "timeText": "18:00開演",
-   "title": "CHANGMIN from 東方神起 CONCERT TOUR ～The Second Dining～",
-   "url": "https://toho-jp.net/news/detail.php?id=1136767"
   },
   {
    "category": "releaseEvent",
@@ -21087,17 +20185,6 @@
   },
   {
    "category": "concert",
-   "date": "2027-02-23",
-   "groupLabel": "東方神起",
-   "id": 1479,
-   "note": "神奈川・パシフィコ横浜国立大ホール",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "CHANGMIN from 東方神起 CONCERT TOUR ～The Second Dining～",
-   "url": "https://toho-jp.net/news/detail.php?id=1136767"
-  },
-  {
-   "category": "concert",
    "date": "2027-02-26",
    "groupLabel": "NCT WISH",
    "id": 59,
@@ -21105,17 +20192,6 @@
    "origin": "official",
    "timeText": "18:30開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-26",
-   "groupLabel": "NCT WISH",
-   "id": 1480,
-   "note": "国立代々木競技場第一体育館・東京",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
    "url": "https://smej.co.jp/topics/?p=1504"
   },
   {
@@ -21149,28 +20225,6 @@
    "origin": "official",
    "timeText": "17:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-27",
-   "groupLabel": "東方神起",
-   "id": 82,
-   "note": "福岡市民ホール 大ホール",
-   "origin": "official",
-   "timeText": "17:30開演",
-   "title": "CHANGMIN from 東方神起 CONCERT TOUR 〜The Second Dining〜",
-   "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-27",
-   "groupLabel": "NCT WISH",
-   "id": 1481,
-   "note": "国立代々木競技場第一体育館・東京",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
    "url": "https://smej.co.jp/topics/?p=1504"
   },
   {
@@ -21243,28 +20297,6 @@
    "category": "concert",
    "date": "2027-02-28",
    "groupLabel": "東方神起",
-   "id": 83,
-   "note": "福岡市民ホール 大ホール",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "CHANGMIN from 東方神起 CONCERT TOUR 〜The Second Dining〜",
-   "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-28",
-   "groupLabel": "NCT WISH",
-   "id": 1482,
-   "note": "国立代々木競技場第一体育館・東京",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-02-28",
-   "groupLabel": "東方神起",
    "id": 1484,
    "note": "福岡・福岡市民ホール 大ホール",
    "origin": "official",
@@ -21318,17 +20350,6 @@
   },
   {
    "category": "concert",
-   "date": "2027-03-05",
-   "groupLabel": "NCT WISH",
-   "id": 1485,
-   "note": "GLION ARENA KOBE・兵庫",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
    "date": "2027-03-06",
    "groupLabel": "NCT WISH",
    "id": 63,
@@ -21341,17 +20362,6 @@
   {
    "category": "concert",
    "date": "2027-03-06",
-   "groupLabel": "aespa",
-   "id": 69,
-   "note": "東京ドーム",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN",
-   "url": "https://news.jp/i/1499035926566781168"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-06",
    "groupLabel": "SHINee",
    "id": 74,
    "note": "ソウル（会場未発表）",
@@ -21359,17 +20369,6 @@
    "timeText": "",
    "title": "2027 ONEW CONCERT [ONEW THE LIVE : SOAR] ソウル公演",
    "url": "https://www.allkpop.com/article/2026/12/shinees-onew-announces-2027-solo-concert-tour-and-new-album"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-06",
-   "groupLabel": "NCT WISH",
-   "id": 1486,
-   "note": "GLION ARENA KOBE・兵庫",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
   },
   {
    "category": "concert",
@@ -21396,28 +20395,6 @@
   {
    "category": "concert",
    "date": "2027-03-06",
-   "groupLabel": "aespa",
-   "id": 1700,
-   "note": "東京ドーム。16:30開場",
-   "origin": "official",
-   "timeText": "18:30開演",
-   "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN 東京公演",
-   "url": "https://aespa-official.jp/news/dometour2027-general/"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-06",
-   "groupLabel": "NCT 127",
-   "id": 1701,
-   "note": "マカオ",
-   "origin": "official",
-   "timeText": "",
-   "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ – PA:JANG> マカオ公演",
-   "url": "https://www.koreajoongangdaily.com/entertainment/ncts-taeyong-to-launch-third-solo-tour-ty-track-ii-in-february/13028474"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-06",
    "groupLabel": "SUPER JUNIOR",
    "id": 1721,
    "note": "マカオ",
@@ -21440,17 +20417,6 @@
   {
    "category": "concert",
    "date": "2027-03-07",
-   "groupLabel": "aespa",
-   "id": 70,
-   "note": "東京ドーム",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN",
-   "url": "https://news.jp/i/1499035926566781168"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-07",
    "groupLabel": "SHINee",
    "id": 75,
    "note": "ソウル（会場未発表）",
@@ -21462,34 +20428,12 @@
   {
    "category": "concert",
    "date": "2027-03-07",
-   "groupLabel": "NCT WISH",
-   "id": 1487,
-   "note": "GLION ARENA KOBE・兵庫",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-07",
    "groupLabel": "aespa",
    "id": 1631,
    "note": "東京ドーム（14:00開場）",
    "origin": "official",
    "timeText": "16:00開演",
    "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN 東京ドーム公演",
-   "url": "https://aespa-official.jp/news/dometour2027-general/"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-07",
-   "groupLabel": "aespa",
-   "id": 1702,
-   "note": "東京ドーム。14:00開場",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN 東京公演",
    "url": "https://aespa-official.jp/news/dometour2027-general/"
   },
   {
@@ -21523,17 +20467,6 @@
    "origin": "official",
    "timeText": "17:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-13",
-   "groupLabel": "NCT WISH",
-   "id": 1488,
-   "note": "北九州メッセ・福岡",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
    "url": "https://smej.co.jp/topics/?p=1504"
   },
   {
@@ -21589,17 +20522,6 @@
    "origin": "official",
    "timeText": "16:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-14",
-   "groupLabel": "NCT WISH",
-   "id": 1489,
-   "note": "北九州メッセ・福岡",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
    "url": "https://smej.co.jp/topics/?p=1504"
   },
   {
@@ -21671,17 +20593,6 @@
   {
    "category": "concert",
    "date": "2027-03-20",
-   "groupLabel": "NCT 127",
-   "id": 1703,
-   "note": "ジャカルタ",
-   "origin": "official",
-   "timeText": "",
-   "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ – PA:JANG> ジャカルタ公演",
-   "url": "https://www.koreajoongangdaily.com/entertainment/ncts-taeyong-to-launch-third-solo-tour-ty-track-ii-in-february/13028474"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-20",
    "groupLabel": "SUPER JUNIOR",
    "id": 1724,
    "note": "高雄",
@@ -21693,17 +20604,6 @@
   {
    "category": "concert",
    "date": "2027-03-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 55,
-   "note": "神戸国際会館こくさいホール",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "KYUHYUN ASIA TOUR ‘CONTINUE’ IN KOBE",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-21",
    "groupLabel": "NCT WISH",
    "id": 67,
    "note": "ポートメッセなごや 第1展示館（愛知）",
@@ -21711,28 +20611,6 @@
    "timeText": "17:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
    "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-21",
-   "groupLabel": "NCT WISH",
-   "id": 1493,
-   "note": "ポートメッセなごや 第1展示館・愛知",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-21",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1635,
-   "note": "神戸国際会館こくさいホール",
-   "origin": "official",
-   "timeText": "17:00開演",
-   "title": "KYUHYUN ASIA TOUR「CONTINUE」IN KOBE",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
   },
   {
    "category": "concert",
@@ -21770,17 +20648,6 @@
   {
    "category": "concert",
    "date": "2027-03-22",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 56,
-   "note": "神戸国際会館こくさいホール",
-   "origin": "official",
-   "timeText": "16:30開演",
-   "title": "KYUHYUN ASIA TOUR ‘CONTINUE’ IN KOBE",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-22",
    "groupLabel": "NCT WISH",
    "id": 68,
    "note": "ポートメッセなごや 第1展示館（愛知）",
@@ -21788,28 +20655,6 @@
    "timeText": "16:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
    "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-22",
-   "groupLabel": "NCT WISH",
-   "id": 1494,
-   "note": "ポートメッセなごや 第1展示館・愛知",
-   "origin": "official",
-   "timeText": "16:00開演",
-   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN",
-   "url": "https://smej.co.jp/topics/?p=1504"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-22",
-   "groupLabel": "SUPER JUNIOR",
-   "id": 1636,
-   "note": "神戸国際会館こくさいホール",
-   "origin": "official",
-   "timeText": "16:30開演",
-   "title": "KYUHYUN ASIA TOUR「CONTINUE」IN KOBE",
-   "url": "https://kstyle.com/article.ksn?articleNo=2287430"
   },
   {
    "category": "concert",
@@ -21837,45 +20682,12 @@
    "category": "concert",
    "date": "2027-03-25",
    "groupLabel": "東方神起",
-   "id": 84,
-   "note": "カナモトホール（札幌市民ホール）",
-   "origin": "official",
-   "timeText": "18:00開演",
-   "title": "CHANGMIN from 東方神起 CONCERT TOUR 〜The Second Dining〜",
-   "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-25",
-   "groupLabel": "東方神起",
    "id": 1707,
    "note": "北海道・カナモトホール（札幌市民ホール）",
    "origin": "official",
    "timeText": "18:00開演",
    "title": "CHANGMIN from 東方神起 CONCERT TOUR ～The Second Dining～",
    "url": "https://toho-jp.net/news/detail.php?id=1136767"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-26",
-   "groupLabel": "RIIZE",
-   "id": 77,
-   "note": "モンテレイ（メキシコ）",
-   "origin": "official",
-   "timeText": "",
-   "title": "Tecate Pa’l Norte 2027 出演",
-   "url": "https://kpoplives.net/posts/riize-2027-live-festivals-album-schedule-guide/"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-26",
-   "groupLabel": "東方神起",
-   "id": 85,
-   "note": "カナモトホール（札幌市民ホール）",
-   "origin": "official",
-   "timeText": "18:00開演",
-   "title": "CHANGMIN from 東方神起 CONCERT TOUR 〜The Second Dining〜",
-   "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
   },
   {
    "category": "concert",
@@ -21909,17 +20721,6 @@
    "timeText": "",
    "title": "2027 TAEYONG CONCERT <TY TRACK II – PA:JANG> シンガポール公演",
    "url": "https://weverse.io/nct127/notice/41931"
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-27",
-   "groupLabel": "NCT 127",
-   "id": 1710,
-   "note": "シンガポール",
-   "origin": "official",
-   "timeText": "",
-   "title": "2027 TAEYONG CONCERT <TY TRACK Ⅱ – PA:JANG> シンガポール公演",
-   "url": "https://www.koreajoongangdaily.com/entertainment/ncts-taeyong-to-launch-third-solo-tour-ty-track-ii-in-february/13028474"
   },
   {
    "category": "concert",
@@ -21964,17 +20765,6 @@
    "timeText": "17:30開演",
    "title": "CHANGMIN from 東方神起 CONCERT TOUR 〜The Second Dining〜",
    "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
-  },
-  {
-   "category": "concert",
-   "date": "2027-03-28",
-   "groupLabel": "東方神起",
-   "id": 1711,
-   "note": "北海道・帯広市民文化ホール",
-   "origin": "official",
-   "timeText": "17:30開演",
-   "title": "CHANGMIN from 東方神起 CONCERT TOUR ～The Second Dining～",
-   "url": "https://toho-jp.net/news/detail.php?id=1136767"
   },
   {
    "category": "concert",
@@ -22428,7 +21218,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-20T23:41:23.736Z",
+ "generatedAt": "2026-12-20T23:50:44.076Z",
  "groups": [
   {
    "color": "#92400e",
