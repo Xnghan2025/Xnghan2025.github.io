@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SM Artists Calendar</title>
+<meta name="description" content="SMアーティストの誕生日・公演・リリース・締切・当落と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
+<meta property="og:title" content="SM Artists Calendar">
+<meta property="og:description" content="SMアーティストの誕生日・公演・リリース・締切・当落と、過去CD・過去公演のカレンダー 🩷">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    color-scheme:light dark;
+    --bg:#fff0f6; --surface:#ffffff; --text:#2b1220; --dim:#8a5a70;
+    --border:#ffd3e4; --accent:#ff2e88; --accent-deep:#d6006d; --on-accent:#ffffff;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#1d0a14; --surface:#2e1220; --text:#ffeef5; --dim:#d8a7bc;
+      --border:#55203a; --accent:#ff5ca3; --accent-deep:#ff2e88; --on-accent:#ffffff;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:"Hiragino Maru Gothic ProN","Zen Maru Gothic","Hiragino Sans",system-ui,sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;min-height:2.25rem}
+  a{color:var(--accent-deep)}
+  .wrap{max-width:48rem;margin:0 auto;padding:0 1rem 4rem}
+  header{padding:1.5rem 0 .5rem;text-align:center}
+  h1{margin:0;font-size:1.875rem;font-weight:900;letter-spacing:-.02em;color:var(--accent-deep)}
+  .intro{margin:.25rem 0 0;font-size:.875rem;color:var(--dim)}
+  .unofficial{margin:.35rem 0 0;font-size:.75rem;color:var(--dim)}
+  .card{margin-top:1rem;border-radius:1.5rem;background:var(--surface);padding:1rem;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .card h2{margin:0;font-size:1.125rem;font-weight:900}
+  .hero{margin-top:.75rem;border-radius:1.5rem;background:var(--accent);color:var(--on-accent);padding:1.25rem;box-shadow:0 10px 15px -3px rgba(0,0,0,.18)}
+  .hero .kicker{margin:0;font-size:.875rem;font-weight:700;opacity:.9}
+  .hero .big{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.25rem 1rem;margin-top:.25rem}
+  .hero .dday{font-size:3rem;font-weight:900;line-height:1}
+  .hero .title{font-size:1.25rem;font-weight:900;overflow-wrap:anywhere}
+  .hero .title.lg{font-size:1.5rem}
+  .hero .sub{margin:.5rem 0 0;font-size:.875rem;font-weight:700;opacity:.95}
+  .hero .sub2{margin:.25rem 0 0;font-size:.875rem;opacity:.95}
+  .hero .jump{margin-top:.75rem;border-radius:999px;background:rgba(255,255,255,.25);padding:.375rem 1rem;font-size:.875rem;font-weight:700;color:var(--on-accent)}
+  .today-grid{display:grid;grid-template-columns:1fr;gap:.75rem;margin-top:.75rem}
+  @media (min-width:640px){.today-grid{grid-template-columns:1fr 1fr}}
+  .today-box{border-radius:1rem;background:var(--bg);padding:.75rem}
+  .today-box h3{margin:0;font-weight:900;color:var(--accent-deep)}
+  .today-box ul{margin:.5rem 0 0;padding:0;list-style:none}
+  .today-box li{margin-top:.375rem;font-size:.875rem}
+  .today-box .empty,.empty{margin:.5rem 0 0;font-size:.875rem;color:var(--dim)}
+  .link-btn{text-align:left;font-weight:700;padding:0;min-height:0;overflow-wrap:anywhere}
+  .yt{font-weight:700;color:var(--accent-deep);text-decoration:underline dotted;text-underline-offset:2px;overflow-wrap:anywhere}
+  .yt-badge{margin-left:.375rem;border-radius:999px;background:var(--surface);padding:.125rem .375rem;font-size:10px;font-weight:900;white-space:nowrap}
+  .next-note{margin:.75rem 0 0;font-size:.875rem;color:var(--dim)}
+  .alarm{border:2px solid #f87171}
+  .alarm h2{color:#dc2626}
+  .lottery{border:2px solid var(--accent)}
+  .lottery h2{color:var(--accent-deep)}
+  .alert-list{margin:.5rem 0 0;padding:0;list-style:none}
+  .alert-list li{margin-top:.5rem}
+  .alert-btn{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem;width:100%;border-radius:1rem;background:var(--bg);padding:.5rem .75rem;text-align:left;font-size:.875rem;font-weight:700;overflow-wrap:anywhere}
+  .alert-btn .when{color:#dc2626}
+  .alert-btn .date{color:var(--dim)}
+  .alert-btn.urgent{background:#dc2626;color:#fff;font-weight:900}
+  .alert-btn.urgent .when{color:#fff}
+  .alert-btn.urgent .date{color:#fff;opacity:.9}
+  @media (prefers-reduced-motion:no-preference){
+    .alert-btn.urgent{animation:pulse 1.6s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.75}}
+  }
+  .lottery .alert-btn{display:block}
+  .lottery .when{color:var(--accent-deep)}
+  .lottery .note{display:block;margin-top:.125rem;font-size:.75rem;font-weight:400;color:var(--dim)}
+  .search{margin-top:1.25rem}
+  .search label{font-size:.875rem;font-weight:700}
+  .search input{margin-top:.25rem;width:100%;border-radius:1rem;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:.625rem 1rem;font:inherit}
+  .search-results{margin:.5rem 0 0;padding:0;list-style:none;border:1px solid var(--border);border-radius:1rem;background:var(--surface);overflow:hidden}
+  .search-results li+li{border-top:1px solid var(--border)}
+  .search-results button{display:flex;align-items:center;gap:.5rem;width:100%;padding:.625rem 1rem;text-align:left}
+  .search-results .none{padding:.75rem 1rem;font-size:.875rem;color:var(--dim)}
+  .dot{flex:none;width:.625rem;height:.625rem;border-radius:999px}
+  .dim{color:var(--dim)} .small{font-size:.75rem} .bold{font-weight:700}
+  .ml-auto{margin-left:auto} .truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .filters{margin-top:1.25rem}
+  .filters+.filters{margin-top:.5rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.375rem}
+  .chip{display:flex;align-items:center;gap:.375rem;border-radius:999px;background:var(--surface);padding:.375rem .75rem;font-size:.875rem;font-weight:700}
+  .chip.active{background:var(--accent);color:var(--on-accent)}
+  .chip .dot{width:.5rem;height:.5rem}
+  .cal-head{display:flex;align-items:center;justify-content:space-between;gap:.25rem;flex-wrap:wrap}
+  .cal-nav{display:flex;gap:.25rem;align-items:center}
+  .cal-btn{border-radius:999px;background:var(--bg);padding:.25rem .75rem;font-weight:900;color:var(--accent-deep)}
+  .cal-btn.narrow{padding:.25rem .625rem}
+  .cal-btn.today{font-size:.875rem;font-weight:700}
+  .cal-title{display:flex;align-items:center;gap:.25rem;font-size:1.25rem;font-weight:900;white-space:nowrap}
+  .cal-title select{border:none;border-radius:.75rem;background:var(--bg);color:var(--text);padding:.25rem .5rem;font:inherit;font-weight:900}
+  .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:.75rem;text-align:center;font-size:.75rem;font-weight:700;color:var(--dim)}
+  .week .sun{color:#ef4444}.week .sat{color:#3b82f6}
+  .days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.25rem;margin-top:.25rem}
+  .day{display:flex;flex-direction:column;align-items:stretch;min-height:4rem;border-radius:.75rem;padding:.25rem;text-align:left;min-width:0}
+  .day.has{background:var(--bg)}
+  .day.sel{background:var(--accent);color:var(--on-accent)}
+  .day.today-cell:not(.sel){box-shadow:inset 0 0 0 2px var(--accent)}
+  .day .num{font-size:.75rem;font-weight:900}
+  .day.today-cell:not(.sel) .num{color:var(--accent-deep)}
+  .bd-pill{margin-top:.125rem;border-radius:.25rem;padding:0 .25rem;font-size:10px;font-weight:700;line-height:1rem;color:#fff;overflow-wrap:anywhere}
+  .day .ev{margin-top:.125rem;font-size:10px;font-weight:700;line-height:1rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .day .more{font-size:10px;font-weight:700}
+  .collapse-head{display:flex;width:100%;align-items:center;justify-content:space-between;text-align:left;font-size:1rem;font-weight:900;padding:0;overflow-wrap:anywhere}
+  .collapse-body{margin-top:.5rem}
+  .detail-list,.event-list{margin:.5rem 0 0;padding:0;list-style:none}
+  .detail-list li,.event-list li{margin-top:.75rem}
+  .bd-row{display:flex;gap:.75rem}
+  .bd-row .dot{margin-top:.375rem;width:.75rem;height:.75rem}
+  .bd-row p,.event-row p{margin:0}
+  .bd-row .name{font-weight:900}
+  .src{font-size:.75rem;font-weight:700;color:var(--accent-deep)}
+  .event-row .t{font-weight:900;overflow-wrap:anywhere}
+  .event-row .meta{font-size:.875rem}
+  .event-row .note{font-size:.875rem;color:var(--dim);overflow-wrap:anywhere}
+  .event-row .anniv{font-size:.875rem;font-weight:700;color:var(--accent-deep)}
+  .upcoming-list{margin:0;padding:0;list-style:none}
+  .upcoming-list li+li{border-top:1px solid var(--border)}
+  .upcoming-list button{display:flex;align-items:center;gap:.5rem;width:100%;padding:.625rem 0;text-align:left;flex-wrap:wrap}
+  .dday-tag{margin-left:.5rem;font-weight:900;color:var(--accent-deep)}
+  .member-note{font-size:.75rem;color:var(--dim);margin:0}
+  .member-group{margin-top:1rem}
+  .member-group h3{margin:0;font-weight:900}
+  .member-grid{display:grid;grid-template-columns:1fr;gap:.75rem;margin:.5rem 0 0;padding:0;list-style:none}
+  @media (min-width:640px){.member-grid{grid-template-columns:1fr 1fr}}
+  .member-card{display:flex;gap:.75rem;border-radius:1rem;background:var(--bg);padding:.75rem;min-width:0}
+  .member-card img{flex:none;width:5rem;height:6rem;border-radius:.75rem;object-fit:cover;object-position:top}
+  .member-initial{flex:none;display:flex;align-items:center;justify-content:center;width:5rem;height:6rem;border-radius:.75rem;font-size:1.5rem;font-weight:900;color:#fff}
+  .member-info{min-width:0}
+  .member-name{font-weight:900;text-decoration:underline dotted;text-underline-offset:2px;padding:0;text-align:left;min-height:0;overflow-wrap:anywhere}
+  .member-info p{margin:.125rem 0 0;font-size:.75rem}
+  .member-info .desc{margin-top:.25rem;line-height:1.6;color:var(--dim)}
+  .member-info .ig{margin-top:.375rem}
+  .member-info .ig a{font-weight:700}
+  .about{font-size:.875rem;line-height:1.7}
+  .about p{margin:.5rem 0 0;overflow-wrap:anywhere}
+  footer{margin-top:1.5rem;text-align:center;font-size:.75rem;color:var(--dim);line-height:1.7}
+  .status{padding:2.5rem 0;text-align:center;color:var(--dim)}
+  .status.error{color:var(--accent-deep)}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>SM Artists Calendar</h1>
+    <p class="intro">SMアーティストの誕生日・公演・リリース・締切・当落と、過去CD・過去公演のカレンダー 🩷</p>
+    <p class="unofficial">非公式ファンカレンダーです（SMエンタテインメント公式ではありません）</p>
+  </header>
+  <main id="app">
+    <p class="status" id="loading">読み込み中…</p>
+  </main>
+  <footer id="footer" hidden>
+    <p>このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
+    <p id="updated"></p>
+  </footer>
+</div>
+
+<script>
+"use strict";
+const WEEK = ["日","月","火","水","木","金","土"];
+const pad = (n) => String(n).padStart(2, "0");
+const dateKey = (y, m, d) => `${y}-${pad(m)}-${pad(d)}`;
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = (u) => (/^https?:\/\//.test(u || "") ? u : "");
+
+let DATA = null;
+const today = new Date();
+const state = {
+  viewY: today.getFullYear(),
+  viewM: today.getMonth() + 1,
+  selected: dateKey(today.getFullYear(), today.getMonth() + 1, today.getDate()),
+  detailOpen: false,
+  groupFilter: "all",
+  catFilter: "all",
+  search: "",
+  open: { upcomingBirthdays: false, upcomingEvents: false, members: false, about: false },
+  photosLoaded: false,
+  photosLoading: false,
+};
+
+const groupColor = (key) => (DATA.groups.find((g) => g.key === key) || {}).color || "#ff2e88";
+const catLabel = (c) => (DATA.categories.find((x) => x.key === c) || {}).label || c;
+const isPastCat = (c) => c === "pastRelease" || c === "pastConcert";
+const isMemorial = (a) => a.nameEn === "JONGHYUN" || a.nameEn === "SULLI";
+const birthdayIcon = (a) => (isMemorial(a) ? "🕊" : "🎂");
+
+function birthParts(a) {
+  const [y, m, d] = a.birthDate.split("-").map(Number);
+  return { y, m, d };
+}
+const ageInYear = (a, year) => year - birthParts(a).y;
+function ageText(a, year) {
+  const age = ageInYear(a, year);
+  return isMemorial(a) ? `${year}年（${age}歳）` : `${year}年は${age}歳`;
+}
+function nextBirthday(a) {
+  const { m, d } = birthParts(a);
+  const t = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  let occ = new Date(t.getFullYear(), m - 1, d);
+  if (occ.getTime() < t.getTime()) occ = new Date(t.getFullYear() + 1, m - 1, d);
+  return { a, occ, days: Math.round((occ.getTime() - t.getTime()) / 86400000), age: ageInYear(a, occ.getFullYear()) };
+}
+function fmtDate(y, m, d) {
+  return `${y}年${m}月${d}日（${WEEK[new Date(y, m - 1, d).getDay()] || ""}）`;
+}
+const fmtKey = (key) => { const [y, m, d] = key.split("-").map(Number); return fmtDate(y, m, d); };
+function daysUntil(key) {
+  const [y, m, d] = key.split("-").map(Number);
+  const t = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  return Math.round((new Date(y, m - 1, d).getTime() - t.getTime()) / 86400000);
+}
+function youtubeLink(e) {
+  const direct = (DATA.youtubeOfficial || {})[e.title];
+  if (direct) return { url: direct, official: true };
+  const query = `${e.groupLabel} ${e.title}`.trim();
+  return { url: `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, official: false };
+}
+// グループフィルター選択時は、そのグループが対象として明記された予定だけを表示する。
+// グループ未設定や、出演がそのグループについて確認できない合同イベントは出さない。
+function eventMatchesGroup(e, groupFilter) {
+  if (groupFilter === "all") return true;
+  const label = (DATA.groups.find((g) => g.key === groupFilter) || {}).label || "";
+  const targets = e.groupLabel.split(/[／/、,・]/).map((s) => s.trim()).filter(Boolean);
+  if (targets.includes(label)) return true;
+  if (targets.includes("NCT全体")) return ["nct127", "nctdream", "wayv", "nctwish"].includes(groupFilter);
+  return false;
+}
+
+function derived() {
+  const artists = DATA.artists;
+  const events = DATA.events;
+  const filteredArtists = state.groupFilter === "all"
+    ? artists
+    : artists.filter((a) => a.units.includes(state.groupFilter));
+  const showBirthdays = state.catFilter === "all" || state.catFilter === "birthday";
+  const groupEvents = events.filter((e) => eventMatchesGroup(e, state.groupFilter));
+  const visibleEvents = groupEvents.filter((e) => state.catFilter === "all" || e.category === state.catFilter);
+  const upcoming = filteredArtists.map(nextBirthday)
+    .sort((x, y) => x.days - y.days || x.a.nameJa.localeCompare(y.a.nameJa, "ja"));
+  const todayKey = dateKey(today.getFullYear(), today.getMonth() + 1, today.getDate());
+  const upcomingEvents = visibleEvents.filter((e) => e.date >= todayKey && !isPastCat(e.category));
+  return { artists, events, filteredArtists, showBirthdays, groupEvents, visibleEvents, upcoming, todayKey, upcomingEvents };
+}
+
+function jumpTo(y, m, d) {
+  state.viewY = y; state.viewM = m; state.selected = dateKey(y, m, d);
+  state.detailOpen = true;
+  render();
+  requestAnimationFrame(() => {
+    const el = document.getElementById("selected-date-detail");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+}
+const jumpKey = (key) => { const [y, m, d] = key.split("-").map(Number); jumpTo(y, m, d); };
+
+function heroHtml(d) {
+  const next = d.upcoming[0];
+  const todayBirthdays = d.upcoming.filter((u) => u.days === 0);
+  const nextEvent = d.upcomingEvents[0];
+  const heroEvent = nextEvent && (!next || daysUntil(nextEvent.date) < next.days ||
+    (daysUntil(nextEvent.date) === next.days && nextEvent.category === "deadline")) ? nextEvent : null;
+  if (!heroEvent && !next) return "";
+  const nextDeadline = d.upcomingEvents.find((e) => e.category === "deadline");
+  let inner = "";
+  if (heroEvent) {
+    const du = daysUntil(heroEvent.date);
+    inner = `
+      <p class="kicker">${esc(catLabel(heroEvent.category))}${du === 0 ? "・今日！" : "まで"}</p>
+      <div class="big"><span class="dday">${du === 0 ? "D-DAY" : `D-${du}`}</span>
+      <span class="title">${esc(heroEvent.title)}</span></div>
+      <p class="sub">${heroEvent.groupLabel ? `${esc(heroEvent.groupLabel)}・` : ""}${fmtKey(heroEvent.date)}${heroEvent.timeText ? `・${esc(heroEvent.timeText)}` : ""}${heroEvent.note ? `・${esc(heroEvent.note)}` : ""}</p>
+      <button type="button" class="jump" data-jump="${heroEvent.date}">カレンダーで見る</button>`;
+  } else if (next) {
+    inner = `
+      <p class="kicker">${todayBirthdays.length > 0 ? "🎂 今日が誕生日！" : "D-DAY・次の誕生日まで"}</p>
+      <div class="big"><span class="dday">${next.days === 0 ? "D-DAY" : `D-${next.days}`}</span>
+      <span class="title lg">${esc(next.a.nameJa)}<span class="small bold" style="margin-left:.5rem;opacity:.9">${esc(next.a.nameEn)}</span></span></div>
+      <p class="sub">${esc(next.a.groupLabel)}・${fmtDate(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}・${ageText(next.a, next.occ.getFullYear())}</p>
+      ${todayBirthdays.length > 1 ? `<p class="sub2">今日は${todayBirthdays.map((u) => esc(u.a.nameJa)).join("、")}の誕生日です</p>` : ""}
+      <button type="button" class="jump" data-jump="${dateKey(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}">カレンダーで見る</button>`;
+  }
+  if (nextDeadline && (!heroEvent || nextDeadline.id !== heroEvent.id)) {
+    const du = daysUntil(nextDeadline.date);
+    inner += `<p class="sub" style="margin-top:.75rem">⏰ 次の締切: ${esc(nextDeadline.title)}（${du === 0 ? "今日" : `D-${du}`}・${nextDeadline.date.split("-").slice(1).join("/")}${nextDeadline.timeText ? ` ${esc(nextDeadline.timeText)}` : ""}）</p>`;
+  }
+  if (heroEvent && next) {
+    inner += `<p class="sub2">${birthdayIcon(next.a)} 次の誕生日: ${esc(next.a.nameJa)}（${next.days === 0 ? "今日" : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>`;
+  }
+  return `<section class="hero" aria-label="次の予定">${inner}</section>`;
+}
+
+function todayHtml(d) {
+  const todayBirthdays = d.upcoming.filter((u) => u.days === 0);
+  const todayMD = `-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+  const sameDayPast = d.groupEvents.filter((e) => isPastCat(e.category) && e.date.endsWith(todayMD));
+  const todayThisYear = sameDayPast.filter((e) => e.date === d.todayKey);
+  const pastReleases = sameDayPast.filter((e) => e.category === "pastRelease" && Number(e.date.slice(0, 4)) < today.getFullYear());
+  const pastConcerts = sameDayPast.filter((e) => e.category === "pastConcert" && Number(e.date.slice(0, 4)) < today.getFullYear());
+  const todayEvents = d.groupEvents.filter((e) => e.date === d.todayKey && !isPastCat(e.category));
+  const todayCount = todayBirthdays.length + todayEvents.length + todayThisYear.length;
+  const pastCount = pastReleases.length + pastConcerts.length;
+
+  let todayInner;
+  if (todayCount === 0) {
+    todayInner = `<p class="empty">今日はありません</p>`;
+  } else {
+    const items = [];
+    for (const { a, age } of todayBirthdays) {
+      items.push(`<li><button type="button" class="link-btn" data-jump="${d.todayKey}">${birthdayIcon(a)} ${esc(a.nameJa)}（${esc(a.groupLabel)}）の誕生日・${ageText(a, today.getFullYear())}${isMemorial(a) ? "" : `（${age}歳）`}</button></li>`);
+    }
+    for (const e of todayEvents) {
+      items.push(`<li><button type="button" class="link-btn" data-jump="${d.todayKey}">${esc(catLabel(e.category))} ${esc(e.title)}${e.timeText ? `・${esc(e.timeText)}` : ""}</button></li>`);
+    }
+    for (const e of todayThisYear) {
+      const label = e.category === "pastRelease"
+        ? `💿 ${esc(e.title)}（今日発売）`
+        : `🎤 ${esc(e.groupLabel)}「${esc(e.title)}」${e.note ? `（${esc(e.note)}）` : ""}（今日開催）`;
+      items.push(`<li><button type="button" class="link-btn" data-jump="${d.todayKey}">${label}</button></li>`);
+    }
+    todayInner = `<ul>${items.join("")}</ul>`;
+  }
+
+  let pastInner;
+  if (pastCount === 0) {
+    pastInner = `<p class="empty">過去の今日はありません</p>`;
+  } else {
+    const items = [];
+    for (const e of pastReleases) {
+      const y = Number(e.date.slice(0, 4));
+      const yt = youtubeLink(e);
+      items.push(`<li><a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(e.title)}をYouTubeで${yt.official ? "見る" : "検索する"}">▶ 💿 ${esc(e.title)}（${y}年発売・発売${today.getFullYear() - y}周年）<span class="yt-badge">${yt.official ? "YouTube" : "YouTube検索"}</span></a></li>`);
+    }
+    for (const e of pastConcerts) {
+      const y = Number(e.date.slice(0, 4));
+      const yt = youtubeLink(e);
+      items.push(`<li><a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(e.groupLabel)}「${esc(e.title)}」をYouTubeで${yt.official ? "見る" : "検索する"}">▶ 🎤 ${esc(e.groupLabel)}「${esc(e.title)}」${e.note ? `（${esc(e.note)}）` : ""}（${y}年開催・${today.getFullYear() - y}年前）<span class="yt-badge">${yt.official ? "YouTube" : "YouTube検索"}</span></a></li>`);
+    }
+    pastInner = `<ul>${items.join("")}</ul>`;
+  }
+
+  let note = "";
+  if (todayCount === 0 && pastCount === 0) {
+    const next = d.upcoming[0];
+    const nextEvent = d.upcomingEvents[0];
+    if (next || nextEvent) {
+      note = `<p class="next-note">${next ? `次の誕生日は${esc(next.a.nameJa)}（${next.occ.getMonth() + 1}月${next.occ.getDate()}日・D-${next.days}）` : ""}${nextEvent ? `${next ? "、" : ""}次の予定は「${esc(nextEvent.title)}」（${nextEvent.date.split("-").slice(1).join("/")}・D-${daysUntil(nextEvent.date)}）` : ""}です。</p>`;
+    }
+  }
+  return `
+  <section class="card" aria-label="今日は何の日">
+    <h2>📅 今日は何の日？（${today.getMonth() + 1}月${today.getDate()}日）</h2>
+    <div class="today-grid">
+      <div class="today-box"><h3>今日</h3>${todayInner}</div>
+      <div class="today-box"><h3>過去の今日</h3>${pastInner}</div>
+    </div>${note}
+  </section>`;
+}
+
+function alarmHtml(d) {
+  const deadlines = d.groupEvents.filter((e) => e.category === "deadline" && e.date >= d.todayKey).slice(0, 5);
+  const inner = deadlines.length === 0
+    ? `<p class="empty">近い締切はありません</p>`
+    : `<ul class="alert-list">${deadlines.map((e) => {
+        const du = daysUntil(e.date);
+        const urgent = du <= 1;
+        return `<li><button type="button" class="alert-btn${urgent ? " urgent" : ""}" data-jump="${e.date}">
+          <span class="when">${du === 0 ? "🔔 今日締切！" : du === 1 ? "🔔 明日締切！" : `D-${du}`}</span>
+          <span>${esc(e.title)}</span>
+          <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(e.timeText)}` : ""}</span>
+        </button></li>`;
+      }).join("")}</ul>`;
+  return `<section class="card alarm" aria-label="締切アラート"><h2>⏰ 締切アラート</h2>${inner}</section>`;
+}
+
+function lotteryHtml(d) {
+  const items = d.groupEvents.filter((e) => e.category === "lottery" && e.date >= d.todayKey).slice(0, 5);
+  const inner = items.length === 0
+    ? `<p class="empty">近い当落はありません</p>`
+    : `<ul class="alert-list">${items.map((e) => {
+        const du = daysUntil(e.date);
+        return `<li><button type="button" class="alert-btn" data-jump="${e.date}">
+          <span class="when">${du === 0 ? "今日発表！" : du === 1 ? "明日発表！" : `D-${du}（あと${du}日）`}</span>
+          <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(e.timeText)}` : ""}</span>
+          <span style="display:block;margin-top:.125rem">${esc(e.title)}</span>
+          ${e.note ? `<span class="note">${esc(e.note)}</span>` : ""}
+        </button></li>`;
+      }).join("")}</ul>`;
+  return `<section class="card lottery" aria-label="近い当落"><h2>🎟 近い当落</h2>${inner}</section>`;
+}
+
+function searchHtml(d) {
+  const q = state.search.trim().toLowerCase();
+  let results = "";
+  if (q) {
+    const artistHits = d.artists.filter((a) =>
+      a.nameJa.toLowerCase().includes(q) || a.nameEn.toLowerCase().includes(q) ||
+      a.groupLabel.toLowerCase().includes(q)).slice(0, 20);
+    const eventHits = d.events.filter((e) =>
+      e.title.toLowerCase().includes(q) || e.groupLabel.toLowerCase().includes(q)).slice(0, 20);
+    const items = [];
+    if (artistHits.length === 0 && eventHits.length === 0) {
+      items.push(`<li class="none">見つかりませんでした</li>`);
+    }
+    for (const a of artistHits) {
+      const p = birthParts(a);
+      items.push(`<li><button type="button" data-jump="${dateKey(state.viewY, p.m, p.d)}">
+        <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
+        <span class="bold">${esc(a.nameJa)}</span><span class="small dim">${esc(a.groupLabel)}</span>
+        <span class="ml-auto">${p.m}月${p.d}日・${ageText(a, state.viewY)}</span></button></li>`);
+    }
+    for (const e of eventHits) {
+      const [y, m, dd] = e.date.split("-").map(Number);
+      items.push(`<li><button type="button" data-jump="${e.date}">
+        <span class="small bold" style="color:var(--accent-deep);flex:none">${esc(catLabel(e.category))}</span>
+        <span class="bold truncate">${esc(e.title)}</span>
+        <span class="ml-auto" style="flex:none">${y}年${m}月${dd}日</span></button></li>`);
+    }
+    results = `<ul class="search-results">${items.join("")}</ul>`;
+  }
+  return `
+  <div class="search">
+    <label for="search">検索（アーティスト・CD・公演・予定）</label>
+    <input id="search" type="search" value="${esc(state.search)}" placeholder="名前・作品名・公演名で検索（例: スンハン、Waste No Time、SMTOWN）">
+    ${results}
+  </div>`;
+}
+
+function filtersHtml() {
+  const groupChips = [`<button type="button" class="chip${state.groupFilter === "all" ? " active" : ""}" aria-pressed="${state.groupFilter === "all"}" data-group="all">すべて</button>`]
+    .concat(DATA.groups.map((g) =>
+      `<button type="button" class="chip${state.groupFilter === g.key ? " active" : ""}" aria-pressed="${state.groupFilter === g.key}" data-group="${g.key}"><span class="dot" style="background:${g.color}" aria-hidden="true"></span>${esc(g.label)}</button>`))
+    .join("");
+  const catChips = DATA.categories.map((c) =>
+    `<button type="button" class="chip${state.catFilter === c.key ? " active" : ""}" aria-pressed="${state.catFilter === c.key}" data-cat="${c.key}">${esc(c.label)}</button>`).join("");
+  return `
+  <div class="filters" role="group" aria-label="グループで絞り込み"><div class="chips">${groupChips}</div></div>
+  <div class="filters" role="group" aria-label="カテゴリで絞り込み"><div class="chips">${catChips}</div></div>`;
+}
+
+function calendarHtml(d) {
+  const { viewY, viewM } = state;
+  const firstDay = new Date(viewY, viewM - 1, 1).getDay();
+  const daysInMonth = new Date(viewY, viewM, 0).getDate();
+  const cells = [];
+  for (let i = 0; i < firstDay; i++) cells.push(null);
+  for (let day = 1; day <= daysInMonth; day++) cells.push(day);
+  while (cells.length % 7 !== 0) cells.push(null);
+
+  const years = [];
+  for (let y = 2000; y <= 2028; y++) years.push(`<option value="${y}"${y === viewY ? " selected" : ""}>${y}年</option>`);
+
+  const dayCells = cells.map((day) => {
+    if (day === null) return `<div></div>`;
+    const key = dateKey(viewY, viewM, day);
+    const bds = d.showBirthdays ? d.filteredArtists.filter((a) => {
+      const p = birthParts(a); return p.m === viewM && p.d === day;
+    }) : [];
+    const evs = d.visibleEvents.filter((e) => e.date === key)
+      .sort((x, y) => Number(isPastCat(x.category)) - Number(isPastCat(y.category)));
+    const isToday = viewY === today.getFullYear() && viewM === today.getMonth() + 1 && day === today.getDate();
+    const isSel = state.selected === key;
+    const label = `${viewY}年${viewM}月${day}日${bds.length ? ` 誕生日: ${bds.map((a) => `${a.nameJa} ${ageText(a, viewY)}`).join("、")}` : ""}${evs.length ? ` 予定${evs.length}件` : ""}`;
+    return `<button type="button" class="day${bds.length || evs.length ? " has" : ""}${isSel ? " sel" : ""}${isToday ? " today-cell" : ""}"
+      aria-label="${esc(label)}" aria-pressed="${isSel}" data-day="${key}">
+      <span class="num">${day}</span>
+      ${bds.slice(0, 2).map((a) => `<span class="bd-pill" style="background:${groupColor(a.groupKey)}">${birthdayIcon(a)}${esc(a.nameJa)}<br>${isMemorial(a) ? `（${ageInYear(a, viewY)}歳）` : `${ageInYear(a, viewY)}歳`}</span>`).join("")}
+      ${bds.length > 2 ? `<span class="more">+${bds.length - 2}人</span>` : ""}
+      ${evs.slice(0, 1).map((e) => `<span class="ev">${esc(catLabel(e.category).split(" ")[0])} ${esc(e.title)}</span>`).join("")}
+      ${evs.length > 1 ? `<span class="more">予定+${evs.length - 1}</span>` : ""}
+    </button>`;
+  }).join("");
+
+  return `
+  <section class="card" aria-label="月表示カレンダー">
+    <div class="cal-head">
+      <div class="cal-nav">
+        <button type="button" class="cal-btn narrow" aria-label="前の年" data-move-year="-1">«</button>
+        <button type="button" class="cal-btn" aria-label="前の月" data-move-month="-1">‹</button>
+      </div>
+      <h2 class="cal-title">
+        <label class="sr-only" for="year-select">年を選ぶ</label>
+        <select id="year-select">${years.join("")}</select>${viewM}月
+      </h2>
+      <div class="cal-nav">
+        <button type="button" class="cal-btn today" data-today="1">今日</button>
+        <button type="button" class="cal-btn" aria-label="次の月" data-move-month="1">›</button>
+        <button type="button" class="cal-btn narrow" aria-label="次の年" data-move-year="1">»</button>
+      </div>
+    </div>
+    <div class="week">${WEEK.map((w, i) => `<div class="${i === 0 ? "sun" : i === 6 ? "sat" : ""}">${w}</div>`).join("")}</div>
+    <div class="days">${dayCells}</div>
+  </section>`;
+}
+
+function eventRowHtml(e, opts) {
+  const [y] = e.date.split("-").map(Number);
+  const showDate = opts && opts.showDate;
+  const contextYear = (opts && opts.contextYear) || today.getFullYear();
+  let anniv = "";
+  if (isPastCat(e.category)) {
+    const years = contextYear - y;
+    anniv = `<p class="anniv">${e.category === "pastRelease"
+      ? `${y}年発売${years > 0 ? `・${contextYear}年で発売${years}周年` : years === 0 ? "・今年発売" : ""}`
+      : `${y}年開催${years > 0 ? `・${contextYear}年で${years}年前` : years === 0 ? "・今年開催" : ""}`}</p>`;
+  }
+  const url = safeUrl(e.url);
+  return `<li class="event-row">
+    <p class="t">${esc(catLabel(e.category))} ${esc(e.title)}</p>
+    <p class="meta">${showDate ? `${fmtKey(e.date)} ` : ""}${esc(e.timeText)}${e.groupLabel ? `・${esc(e.groupLabel)}` : ""}</p>
+    ${e.note ? `<p class="note">${esc(e.note)}</p>` : ""}
+    ${anniv}
+    ${url ? `<a class="src" href="${esc(url)}" target="_blank" rel="noreferrer">${isPastCat(e.category) ? "出典（Wikipedia等）を開く" : "出典リンクを開く"}</a>` : ""}
+  </li>`;
+}
+
+function detailHtml(d) {
+  const [selY, selM, selD] = state.selected.split("-").map(Number);
+  const selBirthdays = d.showBirthdays ? d.filteredArtists.filter((a) => {
+    const p = birthParts(a); return p.m === selM && p.d === selD;
+  }) : [];
+  const selEvents = d.visibleEvents.filter((e) => e.date === state.selected);
+  const count = selBirthdays.length + selEvents.length;
+  let body = "";
+  if (state.detailOpen) {
+    if (count === 0) {
+      body = `<p class="empty">この日の誕生日・予定はありません</p>`;
+    } else {
+      const items = [];
+      for (const a of selBirthdays) {
+        const p = birthParts(a);
+        const src = safeUrl(a.sourceUrl);
+        items.push(`<li class="bd-row">
+          <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
+          <div>
+            <p class="name">${birthdayIcon(a)} ${esc(a.nameJa)} <span class="small dim">${esc(a.nameEn)}</span></p>
+            <p style="font-size:.875rem">${esc(a.groupLabel)}・${p.y}年${p.m}月${p.d}日生まれ・<strong>${ageText(a, selY)}</strong></p>
+            ${a.note ? `<p class="small dim">${esc(a.note)}</p>` : ""}
+            ${src ? `<a class="src" href="${esc(src)}" target="_blank" rel="noreferrer">出典: ${esc(a.sourceLabel)}</a>` : ""}
+          </div></li>`);
+      }
+      for (const e of selEvents) items.push(eventRowHtml(e, { contextYear: selY }));
+      body = `<ul class="detail-list">${items.join("")}</ul>`;
+    }
+    body = `<div class="collapse-body">${body}</div>`;
+  }
+  return `
+  <section class="card" id="selected-date-detail" aria-label="選択した日の詳細" style="scroll-margin-top:1rem">
+    <button type="button" class="collapse-head" aria-expanded="${state.detailOpen}" data-toggle-detail="1">
+      <span>${fmtDate(selY, selM, selD)}（${count}件）</span><span aria-hidden="true">${state.detailOpen ? "▾" : "▸"}</span>
+    </button>${body}
+  </section>`;
+}
+
+function collapsibleHtml(key, title, bodyHtml) {
+  const open = state.open[key];
+  return `
+  <section class="card">
+    <button type="button" class="collapse-head" aria-expanded="${open}" data-toggle="${key}">
+      <span>${esc(title)}</span><span aria-hidden="true">${open ? "▾" : "▸"}</span>
+    </button>
+    ${open ? `<div class="collapse-body">${bodyHtml}</div>` : ""}
+  </section>`;
+}
+
+function upcomingBirthdaysHtml(d) {
+  const items = d.upcoming.slice(0, 12).map(({ a, occ, days }) => `
+    <li><button type="button" data-jump="${dateKey(occ.getFullYear(), occ.getMonth() + 1, occ.getDate())}">
+      <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
+      <span class="bold">${esc(a.nameJa)}</span><span class="small dim">${esc(a.groupLabel)}</span>
+      <span class="ml-auto" style="text-align:right;font-size:.875rem">${occ.getMonth() + 1}月${occ.getDate()}日・${ageText(a, occ.getFullYear())}<span class="dday-tag">${days === 0 ? "D-DAY" : `D-${days}`}</span></span>
+    </button></li>`).join("");
+  return collapsibleHtml("upcomingBirthdays", "今後の誕生日", `<ul class="upcoming-list">${items}</ul>`);
+}
+
+function upcomingEventsHtml(d) {
+  const body = d.upcomingEvents.length === 0
+    ? `<p class="empty">今後の予定はありません</p>`
+    : `<ul class="event-list">${d.upcomingEvents.slice(0, 15).map((e) => eventRowHtml(e, { showDate: true })).join("")}</ul>`;
+  return collapsibleHtml("upcomingEvents", "今後の予定（公演・リリース・締切・当落・配信）", body);
+}
+
+function membersHtml(d) {
+  let body;
+  if (!state.photosLoaded) {
+    body = `<p class="empty">${state.photosLoading ? "写真を読み込み中…" : "写真を読み込んでいます…"}</p>`;
+  } else {
+    const photos = window.MEMBER_PHOTOS || {};
+    const groups = DATA.groups.map((g) => {
+      const members = d.artists.filter((a) => a.units.includes(g.key));
+      if (members.length === 0) return "";
+      const cards = members.map((a) => {
+        const p = birthParts(a);
+        const photoKey = (a.photoKeysByUnit && a.photoKeysByUnit[g.key]) || a.photoKey;
+        const photo = photos[photoKey] || photos[a.photoKey];
+        const img = photo
+          ? `<img src="${photo}" alt="${esc(a.nameJa)}の公式Instagram等で確認できた写真" loading="lazy">`
+          : `<div class="member-initial" style="background:${g.color}" aria-hidden="true">${esc(a.nameJa.slice(0, 1))}</div>`;
+        return `<li class="member-card">${img}
+          <div class="member-info">
+            <button type="button" class="member-name" data-jump="${dateKey(state.viewY, p.m, p.d)}">${esc(a.nameJa)}<span class="small dim" style="margin-left:.375rem">${esc(a.nameEn)}</span></button>
+            <p>${birthdayIcon(a)} ${p.y}年${p.m}月${p.d}日生まれ・${ageText(a, today.getFullYear())}</p>
+            ${a.description ? `<p class="desc">${esc(a.description)}</p>` : ""}
+            ${a.note ? `<p class="dim">${esc(a.note)}</p>` : ""}
+            ${a.instagram ? `<p class="ig"><a href="https://www.instagram.com/${esc(a.instagram)}/" target="_blank" rel="noreferrer">Instagram @${esc(a.instagram)}</a></p>` : ""}
+          </div></li>`;
+      }).join("");
+      return `<div class="member-group"><h3 style="color:${g.color}">${esc(g.label)}（${members.filter((a) => a.nameEn !== "MARK").length}人）</h3><ul class="member-grid">${cards}</ul></div>`;
+    }).join("");
+    body = `<p class="member-note">写真は公式サイト（日本公式プロフィール等）と公式Instagram（本人公式・グループ公式）等で確認できた人だけ掲載しています（掲載メンバー全員に写真があります）。各カードの「Instagram」から公式アカウントを開けます。</p>${groups}`;
+  }
+  return collapsibleHtml("members", "メンバー紹介（写真・説明付き）", body);
+}
+
+function aboutHtml(d) {
+  const pastReleaseCount = d.events.filter((e) => e.category === "pastRelease").length;
+  const pastConcertCount = d.events.filter((e) => e.category === "pastConcert").length;
+  const lotteryCount = d.events.filter((e) => e.category === "lottery").length;
+  const body = `<div class="about">
+    <p>このページはファンが作った<strong>非公式カレンダー</strong>です。SMエンタテインメントおよび各アーティストの公式ページではありません。予定は変更・中止されることがあるので、チケット申込や参加の前に必ず公式情報を確認してください。</p>
+    <p>2026年12月18日時点でSMの主要グループとして活動するメンバー、KANGTA、BoA、f(x)、XngHan&amp;Xoul、公式に公開されているSMTR25練習生、SHINeeのジョンヒョン、そしてNCT 127／NCT DREAMの元メンバーMARKを収録しています。個人契約が別事務所でもグループ活動が続く人は含めています（少女時代、SHINeeの一部、EXO-CBX、Red Velvetのウェンディ・イェリ、WayVのテンなど）。BoAは2025年12月31日にSMとの契約を終了していますが、収録しています。f(x)は全員SMとの契約を終了していますが（ソルリは2015年脱退）、収録しています。ジョンヒョンとソルリの年齢は「（○歳）」とカッコで表示しています。MARKは2026年4月8日にSMとの契約を終了し、すべてのNCT活動を終了していますが、元メンバーとして収録しています（NCT 127／NCT DREAMのフィルターでも表示されます）。</p>
+    <p>除外: ウィンウィン（2026年7月9日脱退）、活動休止中のソンミン・チョウミ、俳優・DJ・バーチャルアーティスト、子会社所属グループ、未公開の練習生。</p>
+    <p>SMTR25は公式に氏名が公開されている練習生を収録しています。デビューメンバーや最終的な人数は未発表です。</p>
+    <p>生年月日は公式プロフィール等で確認し、各人の詳細に「出典」リンクを付けています。シウォンは公式プロフィール表記（1987年2月10日）を採用しています。</p>
+    <p>公演・リリース・締切・配信の予定は、SMTOWN OFFICIAL JAPANや各アーティスト日本公式、各グループ／アーティストの公式X、Weverse公式コミュニティのお知らせ・オンライン配信などの公式発表・報道で日付と出典を確認できたものを収録し、各予定に出典リンクを付けています。公式X投稿のURLを取得できないものは、同じ告知の公式サイト等を出典としてリンクしています。Xのログイン壁やWeverseの会員限定表示で直接確認できない分は、確認できた範囲だけを収録し、未確認分は推測で入れていません。日付が未発表の計画は、発表され次第追加します。</p>
+    <p>過去CD発売日（${pastReleaseCount}件）はWikipediaのディスコグラフィを基に、グループ単位で正規・ミニ・リパッケージ・ベスト・スペシャル・シングルアルバムと日本／韓国CDシングルを収録しています（配信限定・ライブ盤・リミックス・映像作品・ソロ／ユニット作品は原則除外。KANGTA・BoA・XngHan&amp;Xoul・NCT全体は収録）。日付をタップすると発売年と周年が分かります。「過去の今日」の項目はYouTubeへリンクしています（公式動画を確認できたものは直接リンク、確認できないものは「YouTube検索」表示で検索結果へリンク）。</p>
+    <p>過去公演（${pastConcertCount}件）はWikipedia等を基に、主要ツアー・単独コンサートの日本公演日とSMTOWN LIVE日本公演を収録しています（海外公演・ファンミーティング・ショーケース・フェス出演は原則除外）。KANGTA・Hearts2Hearts・XngHan&amp;Xoul・SMTR25は、対象となる日本での単独コンサートが確認できていないため収録がありません。</p>
+    <p>当落発表日（${lotteryCount}件）は、公式発表等で確認できた今後の分だけを収録しています（確認できないものは推測で入れていません）。入金締切が分かるものは併記しています。</p>
+    <p>メンバー紹介の写真は、日本公式プロフィール等の公式サイトと、公式Instagram（本人公式・グループ公式）の投稿等で確認できた人だけ掲載しています（ファン撮影・スキャン画像は使っていません。掲載メンバー全員に写真があります）。f(x)はビクトリア・アンバー・ルナ・クリスタルを日本公式サイト（fx-jp.jp）の公式プロフィール画像から切り出して掲載しています。チェンはEXO公式Instagramの誕生日投稿、ディオはbillboard_koreaの写真展ポスター、ソルリはピンクドレスの写真、SMTR25のチャーリーとジェウォンはKstyle掲載の公式クレジット付き写真を掲載しています。MARKはNCT日本公式プロフィール写真を掲載しています。各メンバーカードには公式Instagramへのリンクも付けています。</p>
+    <p>年齢は「表示している年の誕生日で何歳になるか」を生年から自動計算しています。年を切り替えると年齢も変わります。</p>
+  </div>`;
+  return collapsibleHtml("about", "対象範囲と出典について", body);
+}
+
+function render() {
+  const d = derived();
+  const searchValue = state.search;
+  const searchFocused = document.activeElement && document.activeElement.id === "search";
+  const selStart = searchFocused ? document.activeElement.selectionStart : null;
+  document.getElementById("app").innerHTML =
+    heroHtml(d) + todayHtml(d) + alarmHtml(d) + lotteryHtml(d) +
+    searchHtml(d) + filtersHtml() + calendarHtml(d) + detailHtml(d) +
+    upcomingBirthdaysHtml(d) + upcomingEventsHtml(d) + membersHtml(d) + aboutHtml(d);
+  if (searchFocused) {
+    const input = document.getElementById("search");
+    if (input) {
+      input.focus();
+      try { input.setSelectionRange(selStart, selStart); } catch (e) { /* noop */ }
+    }
+  }
+  void searchValue;
+}
+
+function loadPhotos() {
+  if (state.photosLoaded || state.photosLoading) return;
+  state.photosLoading = true;
+  const files = ["member-photos-1.js", "member-photos-2.js", "member-photos-3.js", "member-photos-4.js", "member-photos-5.js", "member-photos-6.js", "member-photos-7.js"];
+  let idx = 0;
+  const next = () => {
+    if (idx >= files.length) { state.photosLoading = false; state.photosLoaded = true; render(); return; }
+    const script = document.createElement("script");
+    script.src = files[idx++];
+    script.onload = next;
+    script.onerror = next;
+    document.head.appendChild(script);
+  };
+  next();
+}
+
+document.getElementById("app").addEventListener("click", (ev) => {
+  const btn = ev.target.closest("button");
+  if (!btn) return;
+  if (btn.dataset.jump) { jumpKey(btn.dataset.jump); return; }
+  if (btn.dataset.day) {
+    state.selected = btn.dataset.day;
+    const [y, m] = btn.dataset.day.split("-").map(Number);
+    state.viewY = y; state.viewM = m;
+    state.detailOpen = true;
+    render();
+    requestAnimationFrame(() => {
+      const el = document.getElementById("selected-date-detail");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    return;
+  }
+  if (btn.dataset.group) { state.groupFilter = btn.dataset.group; render(); return; }
+  if (btn.dataset.cat) { state.catFilter = btn.dataset.cat; render(); return; }
+  if (btn.dataset.moveMonth) {
+    const dt = new Date(state.viewY, state.viewM - 1 + Number(btn.dataset.moveMonth), 1);
+    state.viewY = dt.getFullYear(); state.viewM = dt.getMonth() + 1; render(); return;
+  }
+  if (btn.dataset.moveYear) { state.viewY += Number(btn.dataset.moveYear); render(); return; }
+  if (btn.dataset.today) { jumpTo(today.getFullYear(), today.getMonth() + 1, today.getDate()); return; }
+  if (btn.dataset.toggleDetail) { state.detailOpen = !state.detailOpen; render(); return; }
+  if (btn.dataset.toggle) {
+    const key = btn.dataset.toggle;
+    state.open[key] = !state.open[key];
+    if (key === "members" && state.open[key]) loadPhotos();
+    render();
+  }
+});
+document.getElementById("app").addEventListener("input", (ev) => {
+  if (ev.target.id === "search") { state.search = ev.target.value; render(); }
+});
+document.getElementById("app").addEventListener("change", (ev) => {
+  if (ev.target.id === "year-select") { state.viewY = Number(ev.target.value); render(); }
+});
+
+fetch("data.json", { cache: "no-cache" })
+  .then((res) => { if (!res.ok) throw new Error("load failed"); return res.json(); })
+  .then((data) => {
+    DATA = data;
+    render();
+    const footer = document.getElementById("footer");
+    footer.hidden = false;
+    if (data.generatedAt) {
+      const dt = new Date(data.generatedAt);
+      document.getElementById("updated").textContent =
+        `データ更新: ${dt.getFullYear()}年${dt.getMonth() + 1}月${dt.getDate()}日`;
+    }
+  })
+  .catch(() => {
+    document.getElementById("app").innerHTML =
+      `<p class="status error">読み込めませんでした。再読み込みしてください。</p>`;
+  });
+</script>
+</body>
+</html>
