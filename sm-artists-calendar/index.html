@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache">
-<meta name="build-version" content="20261221-0825">
+<meta name="build-version" content="20261221-0840">
 <title>SM Artists Calendar</title>
 <meta name="description" content="SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
 <meta property="og:title" content="SM Artists Calendar">
@@ -33,11 +33,11 @@
   button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;min-height:2.25rem}
   a{color:var(--accent-deep)}
   .wrap{max-width:48rem;margin:0 auto;padding:0 1rem 4rem}
-  header{position:relative;padding:1.5rem 0 .5rem;text-align:center}
+  header{position:relative;padding:max(1.5rem,env(safe-area-inset-top)) 0 .5rem;text-align:center}
   .lang-wrap{position:absolute;top:.75rem;right:0;display:flex;align-items:center;gap:.25rem}
   .lang-wrap select{border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);padding:.375rem .625rem;font:inherit;font-size:.8125rem;font-weight:700;max-width:9.5rem}
   h1{margin:0;font-size:1.875rem;font-weight:900;letter-spacing:-.02em;color:var(--accent-deep)}
-  .intro{margin:.25rem 0 0;font-size:.875rem;color:var(--dim)}
+  .intro{margin:.25rem 0 0;font-size:.875rem;line-height:1.6;color:var(--dim)}
   .unofficial{margin:.35rem 0 0;font-size:.75rem;color:var(--dim)}
   .card{margin-top:1rem;border-radius:1.5rem;background:var(--surface);padding:1rem;box-shadow:0 1px 3px rgba(0,0,0,.08)}
   .card h2{margin:0;font-size:1.125rem;font-weight:900}
@@ -199,12 +199,12 @@
   <footer id="footer" hidden>
     <p id="footer-note">このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
     <p id="updated"></p>
-      <p style="opacity:.65">ver. 20261221-0825</p>
+      <p style="opacity:.65">ver. 20261221-0840</p>
   </footer>
 </div>
 
 <script>
-const BUILD_VERSION = "20261221-0825";
+const BUILD_VERSION = "20261221-0840";
 (function checkForUpdate() {
   try {
     const params = new URLSearchParams(location.search);
@@ -902,6 +902,18 @@ const groupColor = (key) => (DATA.groups.find((g) => g.key === key) || {}).color
 const groupColorByLabel = (label) => { const parts = String(label || "").split(/[／/、,・]/).map((x) => x.trim()).filter(Boolean); for (const p of parts) { const g = DATA.groups.find((x) => x.label === p); if (g) return g.color; if (p === "NCT全体") return groupColor("nct127"); } return null; };
 const groupLabelHtml = (label) => String(label || "").split(/(／)/).map((part) => { if (part === "／") return "／"; const c = groupColorByLabel(part.trim()); const txt = esc(groupLabelLoc(part.trim())); return c ? `<span class="glabel" style="--gc:${c};color:${c}">${txt}</span>` : txt; }).join("");
 const eventColor = (e) => groupColorByLabel(e.groupLabel) || "#6b7280";
+// グループ名ラベルと並ぶ表示では、タイトル先頭のグループ名の重複を取り除く
+const titleNoGroup = (e) => {
+  let title = textLoc(e.title);
+  const labels = [groupLabelLoc(e.groupLabel || ""), ...String(e.groupLabel || "").split(/[／/]/).map((x) => groupLabelLoc(x.trim()))].filter(Boolean);
+  for (const label of labels) {
+    if (title.startsWith(label)) {
+      const rest = title.slice(label.length).replace(/^[\s・:：\-—]+/, "");
+      if (rest) { title = rest; break; }
+    }
+  }
+  return title;
+};
 const dotHtml = (c) => `<span class="gdot" style="background:${c}" aria-hidden="true"></span>`;
 const catLabel = (c) => (I18N[LANG].categories || {})[c] || (DATA.categories.find((x) => x.key === c) || {}).label || c;
 const isPastCat = (c) => c === "pastRelease" || c === "pastConcert";
@@ -1070,12 +1082,12 @@ function todayHtml(d) {
       items.push(`<li style="--gc:${groupColor(a.groupKey)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(groupColor(a.groupKey))}${birthdayIcon(a)} ${esc(t("birthdayLine", { name: nameOf(a), group: groupLabelLoc(a.groupLabel), age: ageText(a, today.getFullYear()) }))}${isMemorial(a) ? "" : ` (${t("ageShort", { age })})`}</button></li>`);
     }
     for (const e of todayEvents) {
-      items.push(`<li style="--gc:${eventColor(e)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(eventColor(e))}${e.groupLabel ? `${groupLabelHtml(e.groupLabel)} ` : ""}${esc(catLabel(e.category))} ${esc(textLoc(e.title))}${e.timeText ? `・${esc(textLoc(e.timeText))}` : ""}</button></li>`);
+      items.push(`<li style="--gc:${eventColor(e)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(eventColor(e))}${e.groupLabel ? `${groupLabelHtml(e.groupLabel)} ` : ""}${esc(catLabel(e.category))} ${esc(titleNoGroup(e))}${e.timeText ? `・${esc(textLoc(e.timeText))}` : ""}</button></li>`);
     }
     for (const e of todayThisYear) {
       const label = e.category === "pastRelease"
         ? esc(t("releasedToday", { title: textLoc(e.title) }))
-        : esc(t("heldToday", { group: groupLabelLoc(e.groupLabel), title: textLoc(e.title), note: e.note ? ` (${textLoc(e.note)})` : "" }));
+        : esc(t("heldToday", { group: groupLabelLoc(e.groupLabel), title: titleNoGroup(e), note: e.note ? ` (${textLoc(e.note)})` : "" }));
       items.push(`<li style="--gc:${eventColor(e)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(eventColor(e))}${label}</button></li>`);
     }
     todayInner = `<ul>${items.join("")}</ul>`;
@@ -1094,7 +1106,7 @@ function todayHtml(d) {
     for (const e of pastConcerts) {
       const y = Number(e.date.slice(0, 4));
       const yt = youtubeLink(e);
-      items.push(`<li style="--gc:${eventColor(e)}">${dotHtml(eventColor(e))}<a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: textLoc(e.title) }))}">${esc(t("heldYearsAgo", { group: groupLabelLoc(e.groupLabel), title: textLoc(e.title), note: e.note ? ` (${textLoc(e.note)})` : "", y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
+      items.push(`<li style="--gc:${eventColor(e)}">${dotHtml(eventColor(e))}<a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: textLoc(e.title) }))}">${esc(t("heldYearsAgo", { group: groupLabelLoc(e.groupLabel), title: titleNoGroup(e), note: e.note ? ` (${textLoc(e.note)})` : "", y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
     }
     pastInner = `<ul>${items.join("")}</ul>`;
   }
@@ -1127,7 +1139,7 @@ function alarmHtml(d) {
         return `<li><button type="button" class="alert-btn${urgent ? " urgent" : ""}" style="--gc:${urgent ? "#fff" : groupColorByLabel(e.groupLabel) || "transparent"}" data-jump="${e.date}">
           <span class="when">${du === 0 ? t("deadlineToday") : du === 1 ? t("deadlineTomorrow") : `D-${du}`}</span>
           ${e.groupLabel ? (urgent ? `<span class="gchip" style="border-radius:999px;background:#fff;padding:.0625rem .5rem;color:${eventColor(e)}">${esc(groupLabelLoc(e.groupLabel))}</span>` : groupLabelHtml(e.groupLabel)) : ""}
-          <span>${esc(textLoc(e.title))}</span>
+          <span>${esc(titleNoGroup(e))}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(textLoc(e.timeText))}` : ""}</span>
         </button></li>`;
       }).join("")}</ul>`;
@@ -1143,7 +1155,7 @@ function lotteryHtml(d) {
         return `<li><button type="button" class="alert-btn" style="--gc:${groupColorByLabel(e.groupLabel) || "transparent"}" data-jump="${e.date}">
           <span class="when">${du === 0 ? t("announceToday") : du === 1 ? t("announceTomorrow") : t("daysLeft", { n: du })}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(textLoc(e.timeText))}` : ""}</span>
-          <span style="display:block;margin-top:.125rem">${e.groupLabel ? `${groupLabelHtml(e.groupLabel)} ` : ""}${esc(textLoc(e.title))}</span>
+          <span style="display:block;margin-top:.125rem">${e.groupLabel ? `${groupLabelHtml(e.groupLabel)} ` : ""}${esc(titleNoGroup(e))}</span>
           ${e.note ? `<span class="note">${esc(textLoc(e.note))}</span>` : ""}
         </button></li>`;
       }).join("")}</ul>`;
@@ -1176,7 +1188,7 @@ function searchHtml(d) {
         <span class="dot" style="background:${eventColor(e)}" aria-hidden="true"></span>
         ${e.groupLabel ? `<span class="small glabel" style="--gc:${eventColor(e)};color:${eventColor(e)};flex:none">${esc(groupLabelLoc(e.groupLabel))}</span>` : ""}
         <span class="small bold" style="color:var(--accent-deep);flex:none">${esc(catLabel(e.category))}</span>
-        <span class="bold truncate">${esc(textLoc(e.title))}</span>
+        <span class="bold truncate">${esc(titleNoGroup(e))}</span>
         <span class="ml-auto" style="flex:none">${fmtDate(y, m, dd)}</span></button></li>`);
     }
     results = `<ul class="search-results">${items.join("")}</ul>`;
@@ -1269,7 +1281,7 @@ function eventRowHtml(e, opts) {
   }
   const url = safeUrl(e.url);
   return `<li class="event-row" style="--gc:${groupColorByLabel(e.groupLabel) || "transparent"}">
-    <p class="t">${esc(catLabel(e.category))} ${esc(textLoc(e.title))}</p>
+    <p class="t">${esc(catLabel(e.category))} ${esc(titleNoGroup(e))}</p>
     <p class="meta">${showDate ? `${fmtKey(e.date)} ` : ""}${esc(textLoc(e.timeText))}${e.groupLabel ? `・${groupLabelHtml(e.groupLabel)}` : ""}</p>
     ${e.note ? `<p class="note">${esc(textLoc(e.note))}</p>` : ""}
     ${anniv}
