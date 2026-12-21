@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache">
-<meta name="build-version" content="20261221-1440">
+<meta name="build-version" content="20261221-1450">
 <title>SM Artists Calendar</title>
 <meta name="description" content="SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
 <meta property="og:title" content="SM Artists Calendar">
@@ -124,7 +124,7 @@
   .day .ev{margin-top:.125rem;font-size:10px;font-weight:700;line-height:1rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .day .more{font-size:10px;font-weight:700}
   .collapse-head{display:flex;width:100%;align-items:center;justify-content:space-between;text-align:left;font-size:1rem;font-weight:900;padding:0;overflow-wrap:anywhere}
-  .collapse-body{margin-top:.5rem}
+  .collapse-body{margin-top:.5rem}.lottery .collapse-head{color:var(--accent-deep);font-size:1.125rem}.today-card .collapse-head{font-size:1.125rem}
   .detail-list,.event-list{margin:.5rem 0 0;padding:0;list-style:none}
   .detail-list li,.event-list li{margin-top:.75rem}
   .bd-row{display:flex;gap:.75rem}
@@ -199,12 +199,12 @@
   <footer id="footer" hidden>
     <p id="footer-note">このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
     <p id="updated"></p>
-      <p style="opacity:.65">ver. 20261221-1440</p>
+      <p style="opacity:.65">ver. 20261221-1450</p>
   </footer>
 </div>
 
 <script>
-const BUILD_VERSION = "20261221-1440";
+const BUILD_VERSION = "20261221-1450";
 (function checkForUpdate() {
   try {
     const params = new URLSearchParams(location.search);
@@ -311,7 +311,7 @@ const I18N = {
     thisYearRelease: "・今年発売",
     thisYearHeld: "・今年開催",
     detailAria: "選択した日の詳細",
-    dateCount: "{date}（{n}件）",
+    dateCount: "{date}（{n}件）", itemsCount: "（{n}件）",
     noDetail: "この日の誕生日・予定はありません",
     born: "{date}生まれ",
     source: "出典: {label}",
@@ -402,7 +402,7 @@ const I18N = {
     thisYearRelease: " · released this year",
     thisYearHeld: " · held this year",
     detailAria: "Details for the selected day",
-    dateCount: "{date} ({n})",
+    dateCount: "{date} ({n})", itemsCount: " ({n} items)",
     noDetail: "No birthdays or events on this day",
     born: "Born {date}",
     source: "Source: {label}",
@@ -493,7 +493,7 @@ const I18N = {
     thisYearRelease: " · 올해 발매",
     thisYearHeld: " · 올해 개최",
     detailAria: "선택한 날의 상세",
-    dateCount: "{date} ({n}건)",
+    dateCount: "{date} ({n}건)", itemsCount: " ({n}건)",
     noDetail: "이 날의 생일·일정이 없습니다",
     born: "{date} 출생",
     source: "출처: {label}",
@@ -584,7 +584,7 @@ const I18N = {
     thisYearRelease: "·今年发行",
     thisYearHeld: "·今年举行",
     detailAria: "所选日期详情",
-    dateCount: "{date}（{n}项）",
+    dateCount: "{date}（{n}项）", itemsCount: "（{n}项）",
     noDetail: "这一天没有生日或日程",
     born: "{date}出生",
     source: "出处：{label}",
@@ -675,7 +675,7 @@ const I18N = {
     thisYearRelease: " · วางจำหน่ายปีนี้",
     thisYearHeld: " · จัดปีนี้",
     detailAria: "รายละเอียดวันที่เลือก",
-    dateCount: "{date} ({n} รายการ)",
+    dateCount: "{date} ({n} รายการ)", itemsCount: " ({n} รายการ)",
     noDetail: "วันนี้ไม่มีวันเกิดหรือกำหนดการ",
     born: "เกิด {date}",
     source: "แหล่งที่มา: {label}",
@@ -766,7 +766,7 @@ const I18N = {
     thisYearRelease: " · rilis tahun ini",
     thisYearHeld: " · diadakan tahun ini",
     detailAria: "Detail hari yang dipilih",
-    dateCount: "{date} ({n})",
+    dateCount: "{date} ({n})", itemsCount: " ({n} item)",
     noDetail: "Tidak ada ulang tahun atau jadwal pada hari ini",
     born: "Lahir {date}",
     source: "Sumber: {label}",
@@ -893,7 +893,7 @@ const state = {
   groupFilter: "all",
   catFilter: "all",
   search: "",
-  open: { upcomingBirthdays: false, upcomingEvents: false, members: false, about: false },
+  open: { todayIsWhat: false, lottery: false, upcomingBirthdays: false, upcomingEvents: false, members: false, about: false },
   photosLoaded: false,
   photosLoading: false,
 };
@@ -1119,13 +1119,16 @@ function todayHtml(d) {
       note = `<p class="next-note">${next ? esc(t("nextBirthdayNote", { name: nameOf(next.a), m: next.occ.getMonth() + 1, d: next.occ.getDate(), date: fmtMonthDayLoc(next.occ.getMonth() + 1, next.occ.getDate()), n: next.days })) : ""}${nextEvent ? `${next ? (LANG === "ja" ? "、" : ", ") : ""}${esc(t("nextEventNote", { title: textLoc(nextEvent.title), date: nextEvent.date.split("-").slice(1).join("/"), n: daysUntil(nextEvent.date) }))}` : ""}${t("noteEnd")}</p>`;
     }
   }
+  const todayOpen = state.open.todayIsWhat;
   return `
-  <section class="card" aria-label="${esc(t("todayIsWhatAria"))}">
-    <h2>${esc(t("todayIsWhat", { m: today.getMonth() + 1, d: today.getDate(), date: fmtMonthDayLoc(today.getMonth() + 1, today.getDate()) }))}</h2>
-    <div class="today-grid">
+  <section class="card today-card" aria-label="${esc(t("todayIsWhatAria"))}">
+    <button type="button" class="collapse-head" aria-expanded="${todayOpen}" data-toggle="todayIsWhat">
+      <span>${esc(t("todayIsWhat", { m: today.getMonth() + 1, d: today.getDate(), date: fmtMonthDayLoc(today.getMonth() + 1, today.getDate()) }))}${esc(t("itemsCount", { n: todayCount + pastCount }))}</span><span aria-hidden="true">${todayOpen ? "▾" : "▸"}</span>
+    </button>
+    ${todayOpen ? `<div class="collapse-body"><div class="today-grid">
       <div class="today-box"><h3>${t("todayHead")}</h3>${todayInner}</div>
       <div class="today-box"><h3>${t("pastTodayHead")}</h3>${pastInner}</div>
-    </div>${note}
+    </div>${note}</div>` : ""}
   </section>`;
 }
 
@@ -1159,7 +1162,8 @@ function lotteryHtml(d) {
           ${e.note ? `<span class="note">${esc(textLoc(e.note))}</span>` : ""}
         </button></li>`;
       }).join("")}</ul>`;
-  return `<section class="card lottery" aria-label="${esc(t("lotteryAria"))}"><h2>${t("lotteryHead")}</h2>${inner}</section>`;
+  const lotteryOpen = state.open.lottery;
+  return `<section class="card lottery" aria-label="${esc(t("lotteryAria"))}"><button type="button" class="collapse-head" aria-expanded="${lotteryOpen}" data-toggle="lottery"><span>${t("lotteryHead")}${esc(t("itemsCount", { n: items.length }))}</span><span aria-hidden="true">${lotteryOpen ? "▾" : "▸"}</span></button>${lotteryOpen ? `<div class="collapse-body">${inner}</div>` : ""}</section>`;
 }
 
 function searchHtml(d) {
