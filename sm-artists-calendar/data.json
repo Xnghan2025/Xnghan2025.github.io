@@ -18502,6 +18502,17 @@
   },
   {
    "category": "broadcast",
+   "date": "2026-12-21",
+   "groupLabel": "EXO",
+   "id": 1885,
+   "note": "メイキング全5編のVol.1（MV撮影編）／EXO-L-JAPAN会員向け",
+   "origin": "official",
+   "timeText": "",
+   "title": "CHANYEOL Japan 2nd Mini Album『旅』MV撮影メイキングムービーVol.1公開",
+   "url": "https://exo-l-japan.smtown-fc.jp/contents/information/article/2287"
+  },
+  {
+   "category": "broadcast",
    "date": "2026-12-22",
    "groupLabel": "XngHan&Xoul",
    "id": 17,
@@ -19007,6 +19018,17 @@
    "url": "https://www.sportschosun.com/entertainment/2026-12-15/202612150100086720006697"
   },
   {
+   "category": "deadline",
+   "date": "2027-01-05",
+   "groupLabel": "NCT WISH",
+   "id": 1886,
+   "note": "12/21 15:00受付開始（抽選）／対象はステージサイド席14,800円・立見14,300円（兵庫のみ）／全席指定の取扱なし・プレミアムシートアップグレード抽選なし／当落発表1/9 12:00〜",
+   "origin": "official",
+   "timeText": "23:59まで",
+   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN ローソンチケット先行申込締切",
+   "url": "https://l-tike.com/nctwish/"
+  },
+  {
    "category": "release",
    "date": "2027-01-06",
    "groupLabel": "少女時代",
@@ -19128,6 +19150,17 @@
    "url": "https://weverse.io/nct127/notice/37278"
   },
   {
+   "category": "lottery",
+   "date": "2027-01-09",
+   "groupLabel": "NCT WISH",
+   "id": 1888,
+   "note": "入金締切1/13 23:59／対象はステージサイド席・立見（兵庫のみ）",
+   "origin": "official",
+   "timeText": "12:00〜",
+   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN ローソンチケット先行当落発表",
+   "url": "https://l-tike.com/nctwish/"
+  },
+  {
    "category": "concert",
    "date": "2027-01-10",
    "groupLabel": "EXO",
@@ -19236,6 +19269,17 @@
    "timeText": "23:59締切",
    "title": "YESUNG 10TH ANNIVERSARY TOUR in JAPAN ローチケ プレリク先行受付締切",
    "url": "https://ticketcircle.jp/media/live/yesung-live-2027-application-results-date"
+  },
+  {
+   "category": "deadline",
+   "date": "2027-01-13",
+   "groupLabel": "NCT WISH",
+   "id": 1887,
+   "note": "当落発表1/9 12:00〜／対象はステージサイド席・立見（兵庫のみ）",
+   "origin": "official",
+   "timeText": "23:59まで",
+   "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN ローソンチケット先行入金締切",
+   "url": "https://l-tike.com/nctwish/"
   },
   {
    "category": "concert",
@@ -20364,7 +20408,7 @@
    "date": "2027-02-26",
    "groupLabel": "NCT WISH",
    "id": 59,
-   "note": "国立代々木競技場第一体育館（東京）",
+   "note": "国立代々木競技場第一体育館（東京）／開場17:30",
    "origin": "official",
    "timeText": "18:30開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20397,7 +20441,7 @@
    "date": "2027-02-27",
    "groupLabel": "NCT WISH",
    "id": 60,
-   "note": "国立代々木競技場第一体育館（東京）",
+   "note": "国立代々木競技場第一体育館（東京）／開場16:00",
    "origin": "official",
    "timeText": "17:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20463,7 +20507,7 @@
    "date": "2027-02-28",
    "groupLabel": "NCT WISH",
    "id": 61,
-   "note": "国立代々木競技場第一体育館（東京）",
+   "note": "国立代々木競技場第一体育館（東京）／開場15:00",
    "origin": "official",
    "timeText": "16:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20507,7 +20551,7 @@
    "date": "2027-03-05",
    "groupLabel": "NCT WISH",
    "id": 62,
-   "note": "GLION ARENA KOBE（兵庫）",
+   "note": "GLION ARENA KOBE（兵庫）／開場17:30",
    "origin": "official",
    "timeText": "18:30開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20529,7 +20573,7 @@
    "date": "2027-03-06",
    "groupLabel": "NCT WISH",
    "id": 63,
-   "note": "GLION ARENA KOBE（兵庫）",
+   "note": "GLION ARENA KOBE（兵庫）／開場16:00",
    "origin": "official",
    "timeText": "17:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20584,7 +20628,7 @@
    "date": "2027-03-07",
    "groupLabel": "NCT WISH",
    "id": 64,
-   "note": "GLION ARENA KOBE（兵庫）",
+   "note": "GLION ARENA KOBE（兵庫）／開場15:00",
    "origin": "official",
    "timeText": "16:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20639,7 +20683,7 @@
    "date": "2027-03-13",
    "groupLabel": "NCT WISH",
    "id": 65,
-   "note": "北九州メッセ（福岡）",
+   "note": "北九州メッセ（福岡）／開場16:00",
    "origin": "official",
    "timeText": "17:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20694,7 +20738,7 @@
    "date": "2027-03-14",
    "groupLabel": "NCT WISH",
    "id": 66,
-   "note": "北九州メッセ（福岡）",
+   "note": "北九州メッセ（福岡）／開場15:00",
    "origin": "official",
    "timeText": "16:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20782,7 +20826,7 @@
    "date": "2027-03-21",
    "groupLabel": "NCT WISH",
    "id": 67,
-   "note": "ポートメッセなごや 第1展示館（愛知）",
+   "note": "ポートメッセなごや 第1展示館（愛知）／開場16:00",
    "origin": "official",
    "timeText": "17:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -20826,7 +20870,7 @@
    "date": "2027-03-22",
    "groupLabel": "NCT WISH",
    "id": 68,
-   "note": "ポートメッセなごや 第1展示館（愛知）",
+   "note": "ポートメッセなごや 第1展示館（愛知）／開場15:00",
    "origin": "official",
    "timeText": "16:00開演",
    "title": "NCT WISH 2nd CONCERT TOUR ‘INTO THE WISH : Face Our WISH’ IN JAPAN",
@@ -21394,7 +21438,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-21T11:37:14.682Z",
+ "generatedAt": "2026-12-21T11:48:45.865Z",
  "groups": [
   {
    "color": "#92400e",
