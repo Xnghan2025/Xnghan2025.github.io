@@ -21394,7 +21394,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-21T11:31:11.764Z",
+ "generatedAt": "2026-12-21T11:37:14.682Z",
  "groups": [
   {
    "color": "#92400e",
@@ -21430,10 +21430,13 @@
    "label": "少女時代"
   },
   {
+   "accent": "#6fe3d4",
+   "accentDark": "#6fe3d4",
    "color": "#0f766e",
-   "colorDark": "#5eead4",
+   "colorDark": "#99f6e4",
    "key": "shinee",
-   "label": "SHINee"
+   "label": "SHINee",
+   "onColor": "#042f2e"
   },
   {
    "color": "#4f46e5",
@@ -21457,28 +21460,40 @@
    "onColor": "#431407"
   },
   {
-   "color": "#15803d",
-   "colorDark": "#86efac",
+   "accent": "#00e639",
+   "accentDark": "#00ff4d",
+   "color": "#007f2e",
+   "colorDark": "#57ff8a",
    "key": "nct127",
-   "label": "NCT 127"
+   "label": "NCT 127",
+   "onColor": "#042b12"
   },
   {
-   "color": "#4d7c0f",
-   "colorDark": "#bef264",
+   "accent": "#aef200",
+   "accentDark": "#c8ff00",
+   "color": "#527a00",
+   "colorDark": "#d8ff5c",
    "key": "nctdream",
-   "label": "NCT DREAM"
+   "label": "NCT DREAM",
+   "onColor": "#2a3d00"
   },
   {
-   "color": "#0e7490",
-   "colorDark": "#67e8f9",
+   "accent": "#00cc66",
+   "accentDark": "#00e673",
+   "color": "#006b3f",
+   "colorDark": "#3dff9e",
    "key": "wayv",
-   "label": "WayV"
+   "label": "WayV",
+   "onColor": "#002914"
   },
   {
-   "color": "#0369a1",
-   "colorDark": "#7dd3fc",
+   "accent": "#4dffd2",
+   "accentDark": "#4dffd2",
+   "color": "#007a63",
+   "colorDark": "#7dffdc",
    "key": "nctwish",
-   "label": "NCT WISH"
+   "label": "NCT WISH",
+   "onColor": "#00332a"
   },
   {
    "color": "#6d28d9",
@@ -21496,16 +21511,22 @@
    "onColor": "#431407"
   },
   {
-   "color": "#a21caf",
-   "colorDark": "#f0abfc",
+   "accent": "#7dd3fc",
+   "accentDark": "#7dd3fc",
+   "color": "#0369a1",
+   "colorDark": "#bae6fd",
    "key": "hearts2hearts",
-   "label": "Hearts2Hearts"
+   "label": "Hearts2Hearts",
+   "onColor": "#082f49"
   },
   {
-   "color": "#047857",
-   "colorDark": "#6ee7b7",
+   "accent": "#027ab8",
+   "accentDark": "#0ea5e9",
+   "color": "#075985",
+   "colorDark": "#38bdf8",
    "key": "xnghan",
-   "label": "XngHan&Xoul"
+   "label": "XngHan&Xoul",
+   "onColor": "#ffffff"
   },
   {
    "color": "#86198f",
