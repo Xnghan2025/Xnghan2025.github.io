@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache">
-<meta name="build-version" content="20261221-1755">
+<meta name="build-version" content="20261221-1800">
 <title>SM Artists Calendar</title>
 <meta name="description" content="SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
 <meta property="og:title" content="SM Artists Calendar">
@@ -78,7 +78,7 @@
   .alert-btn{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem;width:100%;border-radius:1rem;background:var(--bg);padding:.5rem .75rem;text-align:left;font-size:.875rem;font-weight:700;overflow-wrap:anywhere}
   .alert-btn .when{color:#dc2626}
   .alert-btn .date{color:var(--dim)}
-  .alert-btn.urgent{background:linear-gradient(to right,var(--gc,#fff) 0 10px,#fff 10px 13px,#dc2626 13px);border-left-width:0;padding-left:1.375rem;color:#fff;font-weight:900}
+  .alert-btn.urgent{background:linear-gradient(to right,var(--ga,var(--gc,#fff)) 0 10px,#fff 10px 13px,#dc2626 13px);border-left-width:0;padding-left:1.375rem;color:#fff;font-weight:900}
   .alert-btn.urgent .when{color:#fff}
   .alert-btn.urgent .date{color:#fff;opacity:.9}
   @media (prefers-reduced-motion:no-preference){
@@ -103,7 +103,7 @@
   .chips{display:flex;flex-wrap:wrap;gap:.375rem}
   .chip{display:flex;align-items:center;gap:.375rem;border-radius:999px;background:var(--surface);padding:.375rem .75rem;font-size:.875rem;font-weight:700}
   .chip.active{background:var(--accent);color:var(--on-accent)}
-  .chip .dot{width:.5rem;height:.5rem}.chip.active .dot{box-shadow:0 0 0 1.5px #fff}.glabel{font-weight:800}.event-row{border-left:4px solid var(--gc,transparent);padding-left:.625rem}.alert-btn{border-left:8px solid var(--gc,transparent)}
+  .chip .dot{width:.5rem;height:.5rem}.chip.active .dot{box-shadow:0 0 0 1.5px #fff}.glabel{font-weight:800}.event-row{border-left:4px solid var(--ga,var(--gc,transparent));padding-left:.625rem}.alert-btn{border-left:8px solid var(--ga,var(--gc,transparent))}
   .cal-head{display:flex;align-items:center;justify-content:space-between;gap:.25rem;flex-wrap:wrap}
   .cal-nav{display:flex;gap:.25rem;align-items:center}
   .cal-btn{border-radius:999px;background:var(--bg);padding:.25rem .75rem;font-weight:900;color:var(--accent-deep)}
@@ -163,16 +163,20 @@
   .gdot{display:inline-block;flex:none;width:.625rem;height:.625rem;border-radius:999px;vertical-align:baseline;margin-right:.375rem}
   .hero .gchip{display:inline-block;border-radius:999px;background:#fff;padding:.125rem .625rem;font-weight:900}
   .hero .name-pill{display:inline-block;border-radius:999px;background:#fff;padding:.125rem .75rem;font-weight:900;margin:.125rem .125rem 0 0}
-  .today-box li{border-left:4px solid var(--gc,transparent);padding-left:.5rem;border-radius:.25rem}
-  .member-card{border-left:5px solid var(--gc,transparent)}
-  .member-group h3{border-bottom:3px solid var(--gc,transparent);padding-bottom:.25rem}
-  .chip{border:1.5px solid var(--gc,var(--border))}
+  .today-box li{border-left:4px solid var(--ga,var(--gc,transparent));padding-left:.5rem;border-radius:.25rem}
+  .member-card{border-left:5px solid var(--ga,var(--gc,transparent))}
+  .member-group h3{border-bottom:3px solid var(--ga,var(--gc,transparent));padding-bottom:.25rem}
+  .chip{border:1.5px solid var(--ga,var(--gc,var(--border)))}
+  .chip[data-group].active{background:var(--ga,var(--accent));color:var(--gon,var(--on-accent))}
+  .chip[data-group].active .glabel{color:var(--gon,var(--on-accent))!important}
+  .chip[data-group].active .dot{box-shadow:0 0 0 1.5px var(--gon,#fff)}
   .day .ev{background:var(--surface);border-radius:.25rem;padding:0 .25rem}
   .day.sel .ev{color:#fff!important;background:transparent}
   .today-box .glabel{background:var(--surface);border-radius:999px;padding:0 .375rem}
   @media (prefers-color-scheme:dark){
-    .glabel,.member-name,.member-group h3,.day .ev{color:color-mix(in srgb,var(--gc,#fff) 40%,#fff)!important}
-    .today-box li,.member-card,.event-row,.alert-btn{border-left-color:color-mix(in srgb,var(--gc,transparent) 55%,#fff)}
+    .glabel,.member-name,.member-group h3,.day .ev{color:var(--gcd,color-mix(in srgb,var(--gc,#fff) 40%,#fff))!important}
+    .today-box li,.member-card,.event-row,.alert-btn{border-left-color:var(--gad,var(--ga,color-mix(in srgb,var(--gc,transparent) 55%,#fff)))}
+    .alert-btn.urgent{background:linear-gradient(to right,var(--gad,var(--ga,#fff)) 0 10px,#fff 10px 13px,#dc2626 13px)}
   }
 </style>
 </head>
@@ -199,12 +203,12 @@
   <footer id="footer" hidden>
     <p id="footer-note">このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
     <p id="updated"></p>
-      <p style="opacity:.65">ver. 20261221-1755</p>
+      <p style="opacity:.65">ver. 20261221-1800</p>
   </footer>
 </div>
 
 <script>
-const BUILD_VERSION = "20261221-1755";
+const BUILD_VERSION = "20261221-1800";
 (function checkForUpdate() {
   try {
     const params = new URLSearchParams(location.search);
@@ -898,10 +902,18 @@ const state = {
   photosLoading: false,
 };
 
-const groupColor = (key) => (DATA.groups.find((g) => g.key === key) || {}).color || "#ff2e88";
-const groupColorByLabel = (label) => { const parts = String(label || "").split(/[／/、,・]/).map((x) => x.trim()).filter(Boolean); for (const p of parts) { const g = DATA.groups.find((x) => x.label === p); if (g) return g.color; if (p === "NCT全体") return groupColor("nct127"); } return null; };
-const groupLabelHtml = (label) => String(label || "").split(/(／)/).map((part) => { if (part === "／") return "／"; const c = groupColorByLabel(part.trim()); const txt = esc(groupLabelLoc(part.trim())); return c ? `<span class="glabel" style="--gc:${c};color:${c}">${txt}</span>` : txt; }).join("");
+const groupByKey = (key) => DATA.groups.find((g) => g.key === key) || null;
+const groupByLabel = (label) => { const parts = String(label || "").split(/[／/、,・]/).map((x) => x.trim()).filter(Boolean); for (const p of parts) { const g = DATA.groups.find((x) => x.label === p); if (g) return g; if (p === "NCT全体") return groupByKey("nct127"); } return null; };
+const groupColor = (key) => (groupByKey(key) || {}).color || "#ff2e88";
+const groupAccent = (key) => { const g = groupByKey(key) || {}; return g.accent || g.color || "#ff2e88"; };
+const groupOnColor = (key) => (groupByKey(key) || {}).onColor || "#ffffff";
+const groupColorByLabel = (label) => { const g = groupByLabel(label); return g ? g.color : null; };
+const groupVars = (g) => g ? `--gc:${g.color};--ga:${g.accent || g.color};--gon:${g.onColor || "#ffffff"};--gcd:${g.colorDark || g.color};--gad:${g.accentDark || g.accent || g.colorDark || g.color}` : "--gc:transparent;--ga:transparent";
+const groupVarsByKey = (key) => groupVars(groupByKey(key));
+const groupVarsByLabel = (label) => groupVars(groupByLabel(label));
+const groupLabelHtml = (label) => String(label || "").split(/(／)/).map((part) => { if (part === "／") return "／"; const g = groupByLabel(part.trim()); const txt = esc(groupLabelLoc(part.trim())); return g ? `<span class="glabel" style="${groupVars(g)};color:${g.color}">${txt}</span>` : txt; }).join("");
 const eventColor = (e) => groupColorByLabel(e.groupLabel) || "#6b7280";
+const eventAccent = (e) => { const g = groupByLabel(e.groupLabel); return g ? (g.accent || g.color) : "#6b7280"; };
 // グループ名ラベルと並ぶ表示では、タイトル先頭のグループ名の重複を取り除く
 const titleNoGroup = (e) => {
   let title = textLoc(e.title);
@@ -946,9 +958,9 @@ function heroPhotosHtml(list, small) {
   const figs = list.map(({ a }) => {
     const photo = photos[heroPhotoKey(a)] || photos[a.photoKey];
     const visual = photo
-      ? `<img src="${photo}" style="border-color:${groupColor(a.groupKey)}" alt="${esc(t("officialPhotoAlt", { name: nameOf(a) }))}">`
-      : `<div class="ph-initial" style="background:${groupColor(a.groupKey)};border-color:${groupColor(a.groupKey)}" aria-hidden="true">${esc(nameOf(a).slice(0, 1))}</div>`;
-    return `<figure>${visual}<figcaption><span class="gchip" style="color:${groupColor(a.groupKey)}">${esc(nameOf(a))}</span></figcaption></figure>`;
+      ? `<img src="${photo}" style="border-color:${groupAccent(a.groupKey)}" alt="${esc(t("officialPhotoAlt", { name: nameOf(a) }))}">`
+      : `<div class="ph-initial" style="background:${groupAccent(a.groupKey)};border-color:${groupAccent(a.groupKey)};color:${groupOnColor(a.groupKey)}" aria-hidden="true">${esc(nameOf(a).slice(0, 1))}</div>`;
+    return `<figure>${visual}<figcaption><span class="gchip" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(nameOf(a))}</span></figcaption></figure>`;
   }).join("");
   return `<div class="hero-photos${small ? " small" : ""}">${figs}</div>`;
 }
@@ -1042,21 +1054,21 @@ function heroHtml(d) {
       <p class="kicker">${esc(t(du === 0 ? "catToday" : "catUntil", { cat: catLabel(heroEvent.category) }))}</p>
       <div class="big"><span class="dday">${du === 0 ? "D-DAY" : `D-${du}`}</span>
       <span class="title">${esc(textLoc(heroEvent.title))}</span></div>
-      <p class="sub">${heroEvent.groupLabel ? `<span class="gchip" style="color:${eventColor(heroEvent)}">${esc(groupLabelLoc(heroEvent.groupLabel))}</span> ` : ""}${fmtKey(heroEvent.date)}${heroEvent.timeText ? `・${esc(textLoc(heroEvent.timeText))}` : ""}${heroEvent.note ? `・${esc(textLoc(heroEvent.note))}` : ""}</p>
+      <p class="sub">${heroEvent.groupLabel ? `<span class="gchip" style="${groupVarsByLabel(heroEvent.groupLabel)};color:${eventColor(heroEvent)}">${esc(groupLabelLoc(heroEvent.groupLabel))}</span> ` : ""}${fmtKey(heroEvent.date)}${heroEvent.timeText ? `・${esc(textLoc(heroEvent.timeText))}` : ""}${heroEvent.note ? `・${esc(textLoc(heroEvent.note))}` : ""}</p>
       <button type="button" class="jump" data-jump="${heroEvent.date}">${t("viewCalendar")}</button>`;
   } else if (next) {
     const sameDay = d.upcoming.filter((u) => u.days === next.days);
     inner = `
       <p class="kicker">${t(next.days === 0 ? "birthdayToday" : "nextBirthdayUntil")}</p>
       <div class="big"><span class="dday">${next.days === 0 ? "D-DAY" : `D-${next.days}`}</span>
-      <span class="title lg">${sameDay.map((u) => `<span class="name-pill" style="color:${groupColor(u.a.groupKey)}">${esc(nameOf(u.a))}</span>`).join("")}</span></div>
+      <span class="title lg">${sameDay.map((u) => `<span class="name-pill" style="${groupVarsByKey(u.a.groupKey)};color:${groupColor(u.a.groupKey)}">${esc(nameOf(u.a))}</span>`).join("")}</span></div>
       ${heroPhotosHtml(sameDay, false)}
-      ${sameDay.map((u) => `<p class="sub">${birthdayIcon(u.a)} ${esc(nameOf(u.a))}${LANG === "ja" ? `（${esc(u.a.nameEn)}）` : ""}・<span class="gchip" style="color:${groupColor(u.a.groupKey)}">${esc(groupLabelLoc(u.a.groupLabel))}</span>・${fmtDate(u.occ.getFullYear(), u.occ.getMonth() + 1, u.occ.getDate())}・${ageText(u.a, u.occ.getFullYear())}</p>`).join("")}
+      ${sameDay.map((u) => `<p class="sub">${birthdayIcon(u.a)} ${esc(nameOf(u.a))}${LANG === "ja" ? `（${esc(u.a.nameEn)}）` : ""}・<span class="gchip" style="${groupVarsByKey(u.a.groupKey)};color:${groupColor(u.a.groupKey)}">${esc(groupLabelLoc(u.a.groupLabel))}</span>・${fmtDate(u.occ.getFullYear(), u.occ.getMonth() + 1, u.occ.getDate())}・${ageText(u.a, u.occ.getFullYear())}</p>`).join("")}
       <button type="button" class="jump" data-jump="${dateKey(next.occ.getFullYear(), next.occ.getMonth() + 1, next.occ.getDate())}">${t("viewCalendar")}</button>`;
   }
   if (heroEvent && next) {
     const sameDay = d.upcoming.filter((u) => u.days === next.days);
-    inner += `<p class="sub2">${birthdayIcon(next.a)} ${t("nextBirthday")}: ${sameDay.map((u) => `<span class="name-pill" style="color:${groupColor(u.a.groupKey)}">${esc(nameOf(u.a))}</span>`).join("")}（${next.days === 0 ? t("todayWord") : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>${heroPhotosHtml(sameDay, true)}`;
+    inner += `<p class="sub2">${birthdayIcon(next.a)} ${t("nextBirthday")}: ${sameDay.map((u) => `<span class="name-pill" style="${groupVarsByKey(u.a.groupKey)};color:${groupColor(u.a.groupKey)}">${esc(nameOf(u.a))}</span>`).join("")}（${next.days === 0 ? t("todayWord") : `D-${next.days}`}・${next.occ.getMonth() + 1}/${next.occ.getDate()}）</p>${heroPhotosHtml(sameDay, true)}`;
   }
   return `<section class="hero" aria-label="${esc(t("nextEventAria"))}">${inner}</section>`;
 }
@@ -1079,16 +1091,16 @@ function todayHtml(d) {
   } else {
     const items = [];
     for (const { a, age } of todayBirthdays) {
-      items.push(`<li style="--gc:${groupColor(a.groupKey)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(groupColor(a.groupKey))}${birthdayIcon(a)} ${esc(t("birthdayLine", { name: nameOf(a), group: groupLabelLoc(a.groupLabel), age: ageText(a, today.getFullYear()) }))}${isMemorial(a) ? "" : ` (${t("ageShort", { age })})`}</button></li>`);
+      items.push(`<li style="${groupVarsByKey(a.groupKey)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(groupAccent(a.groupKey))}${birthdayIcon(a)} ${esc(t("birthdayLine", { name: nameOf(a), group: groupLabelLoc(a.groupLabel), age: ageText(a, today.getFullYear()) }))}${isMemorial(a) ? "" : ` (${t("ageShort", { age })})`}</button></li>`);
     }
     for (const e of todayEvents) {
-      items.push(`<li style="--gc:${eventColor(e)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(eventColor(e))}${e.groupLabel ? `${groupLabelHtml(e.groupLabel)} ` : ""}${esc(catLabel(e.category))} ${esc(titleNoGroup(e))}${e.timeText ? `・${esc(textLoc(e.timeText))}` : ""}</button></li>`);
+      items.push(`<li style="${groupVarsByLabel(e.groupLabel)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(eventAccent(e))}${e.groupLabel ? `${groupLabelHtml(e.groupLabel)} ` : ""}${esc(catLabel(e.category))} ${esc(titleNoGroup(e))}${e.timeText ? `・${esc(textLoc(e.timeText))}` : ""}</button></li>`);
     }
     for (const e of todayThisYear) {
       const label = e.category === "pastRelease"
         ? esc(t("releasedToday", { title: textLoc(e.title) }))
         : esc(t("heldToday", { group: groupLabelLoc(e.groupLabel), title: titleNoGroup(e), note: e.note ? ` (${textLoc(e.note)})` : "" }));
-      items.push(`<li style="--gc:${eventColor(e)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(eventColor(e))}${label}</button></li>`);
+      items.push(`<li style="${groupVarsByLabel(e.groupLabel)}"><button type="button" class="link-btn" data-jump="${d.todayKey}">${dotHtml(eventAccent(e))}${label}</button></li>`);
     }
     todayInner = `<ul>${items.join("")}</ul>`;
   }
@@ -1101,12 +1113,12 @@ function todayHtml(d) {
     for (const e of pastReleases) {
       const y = Number(e.date.slice(0, 4));
       const yt = youtubeLink(e);
-      items.push(`<li style="--gc:${eventColor(e)}">${dotHtml(eventColor(e))}<a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: textLoc(e.title) }))}">${esc(t("releasedAnniv", { title: textLoc(e.title), y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
+      items.push(`<li style="${groupVarsByLabel(e.groupLabel)}">${dotHtml(eventAccent(e))}<a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: textLoc(e.title) }))}">${esc(t("releasedAnniv", { title: textLoc(e.title), y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
     }
     for (const e of pastConcerts) {
       const y = Number(e.date.slice(0, 4));
       const yt = youtubeLink(e);
-      items.push(`<li style="--gc:${eventColor(e)}">${dotHtml(eventColor(e))}<a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: textLoc(e.title) }))}">${esc(t("heldYearsAgo", { group: groupLabelLoc(e.groupLabel), title: titleNoGroup(e), note: e.note ? ` (${textLoc(e.note)})` : "", y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
+      items.push(`<li style="${groupVarsByLabel(e.groupLabel)}">${dotHtml(eventAccent(e))}<a class="yt" href="${esc(yt.url)}" target="_blank" rel="noreferrer" aria-label="${esc(t(yt.official ? "ytViewAria" : "ytSearchAria", { title: textLoc(e.title) }))}">${esc(t("heldYearsAgo", { group: groupLabelLoc(e.groupLabel), title: titleNoGroup(e), note: e.note ? ` (${textLoc(e.note)})` : "", y, n: today.getFullYear() - y }))}<span class="yt-badge">${yt.official ? "YouTube" : t("ytSearch")}</span></a></li>`);
     }
     pastInner = `<ul>${items.join("")}</ul>`;
   }
@@ -1139,9 +1151,9 @@ function alarmHtml(d) {
     : `<ul class="alert-list">${deadlines.map((e) => {
         const du = daysUntil(e.date);
         const urgent = du <= 1;
-        return `<li><button type="button" class="alert-btn${urgent ? " urgent" : ""}" style="--gc:${groupColorByLabel(e.groupLabel) || "transparent"}" data-jump="${e.date}">
+        return `<li><button type="button" class="alert-btn${urgent ? " urgent" : ""}" style="${groupVarsByLabel(e.groupLabel)}" data-jump="${e.date}">
           <span class="when">${du === 0 ? t("deadlineToday") : du === 1 ? t("deadlineTomorrow") : `D-${du}`}</span>
-          ${e.groupLabel ? (urgent ? `<span class="gchip" style="border-radius:999px;background:#fff;padding:.0625rem .5rem;color:${eventColor(e)}">${esc(groupLabelLoc(e.groupLabel))}</span>` : groupLabelHtml(e.groupLabel)) : ""}
+          ${e.groupLabel ? (urgent ? `<span class="gchip" style="${groupVarsByLabel(e.groupLabel)};border-radius:999px;background:#fff;padding:.0625rem .5rem;color:${eventColor(e)}">${esc(groupLabelLoc(e.groupLabel))}</span>` : groupLabelHtml(e.groupLabel)) : ""}
           <span>${esc(titleNoGroup(e))}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(textLoc(e.timeText))}` : ""}</span>
         </button></li>`;
@@ -1155,7 +1167,7 @@ function lotteryHtml(d) {
     ? `<p class="empty">${t("noLottery")}</p>`
     : `<ul class="alert-list">${items.map((e) => {
         const du = daysUntil(e.date);
-        return `<li><button type="button" class="alert-btn" style="--gc:${groupColorByLabel(e.groupLabel) || "transparent"}" data-jump="${e.date}">
+        return `<li><button type="button" class="alert-btn" style="${groupVarsByLabel(e.groupLabel)}" data-jump="${e.date}">
           <span class="when">${du === 0 ? t("announceToday") : du === 1 ? t("announceTomorrow") : t("daysLeft", { n: du })}</span>
           <span class="date">${e.date.split("-").slice(1).join("/")}${e.timeText ? ` ${esc(textLoc(e.timeText))}` : ""}</span>
           <span style="display:block;margin-top:.125rem">${e.groupLabel ? `${groupLabelHtml(e.groupLabel)} ` : ""}${esc(titleNoGroup(e))}</span>
@@ -1182,15 +1194,15 @@ function searchHtml(d) {
     for (const a of artistHits) {
       const p = birthParts(a);
       items.push(`<li><button type="button" data-jump="${dateKey(state.viewY, p.m, p.d)}">
-        <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
-        <span class="bold">${esc(nameOf(a))}</span><span class="small glabel" style="--gc:${groupColor(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
+        <span class="dot" style="background:${groupAccent(a.groupKey)}" aria-hidden="true"></span>
+        <span class="bold">${esc(nameOf(a))}</span><span class="small glabel" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
         <span class="ml-auto">${fmtMonthDayLoc(p.m, p.d)}・${ageText(a, state.viewY)}</span></button></li>`);
     }
     for (const e of eventHits) {
       const [y, m, dd] = e.date.split("-").map(Number);
       items.push(`<li><button type="button" data-jump="${e.date}">
-        <span class="dot" style="background:${eventColor(e)}" aria-hidden="true"></span>
-        ${e.groupLabel ? `<span class="small glabel" style="--gc:${eventColor(e)};color:${eventColor(e)};flex:none">${esc(groupLabelLoc(e.groupLabel))}</span>` : ""}
+        <span class="dot" style="background:${eventAccent(e)}" aria-hidden="true"></span>
+        ${e.groupLabel ? `<span class="small glabel" style="${groupVarsByLabel(e.groupLabel)};color:${eventColor(e)};flex:none">${esc(groupLabelLoc(e.groupLabel))}</span>` : ""}
         <span class="small bold" style="color:var(--accent-deep);flex:none">${esc(catLabel(e.category))}</span>
         <span class="bold truncate">${esc(titleNoGroup(e))}</span>
         <span class="ml-auto" style="flex:none">${fmtDate(y, m, dd)}</span></button></li>`);
@@ -1208,7 +1220,7 @@ function searchHtml(d) {
 function filtersHtml() {
   const groupChips = [`<button type="button" class="chip${state.groupFilter === "all" ? " active" : ""}" aria-pressed="${state.groupFilter === "all"}" data-group="all">${t("all")}</button>`]
     .concat(DATA.groups.map((g) =>
-      `<button type="button" class="chip${state.groupFilter === g.key ? " active" : ""}" style="--gc:${g.color}" aria-pressed="${state.groupFilter === g.key}" data-group="${g.key}"><span class="dot" style="background:${g.color}" aria-hidden="true"></span><span class="glabel" style="--gc:${g.color}${state.groupFilter === g.key ? "" : `;color:${g.color}`}">${esc(groupLabelLoc(g.label))}</span></button>`))
+      `<button type="button" class="chip${state.groupFilter === g.key ? " active" : ""}" style="${groupVars(g)}" aria-pressed="${state.groupFilter === g.key}" data-group="${g.key}"><span class="dot" style="background:${g.accent || g.color}" aria-hidden="true"></span><span class="glabel" style="${groupVars(g)}${state.groupFilter === g.key ? "" : `;color:${g.color}`}">${esc(groupLabelLoc(g.label))}</span></button>`))
     .join("");
   const catChips = DATA.categories.map((c) =>
     `<button type="button" class="chip${state.catFilter === c.key ? " active" : ""}" aria-pressed="${state.catFilter === c.key}" data-cat="${c.key}">${esc(catLabel(c.key))}</button>`).join("");
@@ -1243,9 +1255,9 @@ function calendarHtml(d) {
     return `<button type="button" class="day${bds.length || evs.length ? " has" : ""}${isSel ? " sel" : ""}${isToday ? " today-cell" : ""}"
       aria-label="${esc(label)}" aria-pressed="${isSel}" data-day="${key}">
       <span class="num">${day}</span>
-      ${bds.slice(0, 2).map((a) => `<span class="bd-pill" style="background:${groupColor(a.groupKey)}">${birthdayIcon(a)}${esc(nameOf(a))}<br>${isMemorial(a) ? ({ ja: `（${ageInYear(a, viewY)}歳）`, en: `(${ageInYear(a, viewY)} y/o)`, ko: `(${ageInYear(a, viewY)}세)`, zh: `（${ageInYear(a, viewY)}岁）`, th: `(${ageInYear(a, viewY)} ปี)`, id: `(${ageInYear(a, viewY)} thn)` })[LANG] : t("ageShort", { age: ageInYear(a, viewY) })}</span>`).join("")}
+      ${bds.slice(0, 2).map((a) => `<span class="bd-pill" style="background:${groupAccent(a.groupKey)};color:${groupOnColor(a.groupKey)}">${birthdayIcon(a)}${esc(nameOf(a))}<br>${isMemorial(a) ? ({ ja: `（${ageInYear(a, viewY)}歳）`, en: `(${ageInYear(a, viewY)} y/o)`, ko: `(${ageInYear(a, viewY)}세)`, zh: `（${ageInYear(a, viewY)}岁）`, th: `(${ageInYear(a, viewY)} ปี)`, id: `(${ageInYear(a, viewY)} thn)` })[LANG] : t("ageShort", { age: ageInYear(a, viewY) })}</span>`).join("")}
       ${bds.length > 2 ? `<span class="more">${t("morePeople", { n: bds.length - 2 })}</span>` : ""}
-      ${evs.slice(0, 1).map((e) => `<span class="ev" style="--gc:${eventColor(e)};color:${eventColor(e)}">● ${esc(catLabel(e.category).split(" ")[0])} ${esc(textLoc(e.title))}</span>`).join("")}
+      ${evs.slice(0, 1).map((e) => `<span class="ev" style="${groupVarsByLabel(e.groupLabel)};color:${eventColor(e)}">● ${esc(catLabel(e.category).split(" ")[0])} ${esc(textLoc(e.title))}</span>`).join("")}
       ${evs.length > 1 ? `<span class="more">${t("moreEvents", { n: evs.length - 1 })}</span>` : ""}
     </button>`;
   }).join("");
@@ -1284,7 +1296,7 @@ function eventRowHtml(e, opts) {
       : `${t("heldIn", { y })}${years > 0 ? t("yearsAgoIn", { year: contextYear, n: years }) : years === 0 ? t("thisYearHeld") : ""}`}</p>`;
   }
   const url = safeUrl(e.url);
-  return `<li class="event-row" style="--gc:${groupColorByLabel(e.groupLabel) || "transparent"}">
+  return `<li class="event-row" style="${groupVarsByLabel(e.groupLabel)}">
     <p class="t">${esc(catLabel(e.category))} ${esc(titleNoGroup(e))}</p>
     <p class="meta">${showDate ? `${fmtKey(e.date)} ` : ""}${esc(textLoc(e.timeText))}${e.groupLabel ? `・${groupLabelHtml(e.groupLabel)}` : ""}</p>
     ${e.note ? `<p class="note">${esc(textLoc(e.note))}</p>` : ""}
@@ -1310,10 +1322,10 @@ function detailHtml(d) {
         const p = birthParts(a);
         const src = safeUrl(a.sourceUrl);
         items.push(`<li class="bd-row">
-          <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
+          <span class="dot" style="background:${groupAccent(a.groupKey)}" aria-hidden="true"></span>
           <div>
-            <p class="name" style="--gc:${groupColor(a.groupKey)};color:${groupColor(a.groupKey)}">${birthdayIcon(a)} ${esc(nameOf(a))}${LANG === "ja" ? ` <span class="small dim">${esc(a.nameEn)}</span>` : ""}</p>
-            <p style="font-size:.875rem"><span class="glabel" style="--gc:${groupColor(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>・${t("born", { date: fmtDate(p.y, p.m, p.d) })}・<strong>${ageText(a, selY)}</strong></p>
+            <p class="name" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${birthdayIcon(a)} ${esc(nameOf(a))}${LANG === "ja" ? ` <span class="small dim">${esc(a.nameEn)}</span>` : ""}</p>
+            <p style="font-size:.875rem"><span class="glabel" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>・${t("born", { date: fmtDate(p.y, p.m, p.d) })}・<strong>${ageText(a, selY)}</strong></p>
             ${a.note ? `<p class="small dim">${esc(noteLoc(a.note))}</p>` : ""}
             ${src ? `<a class="src" href="${esc(src)}" target="_blank" rel="noreferrer">${esc(t("source", { label: textLoc(a.sourceLabel) }))}</a>` : ""}
           </div></li>`);
@@ -1345,8 +1357,8 @@ function collapsibleHtml(key, title, bodyHtml) {
 function upcomingBirthdaysHtml(d) {
   const items = d.upcoming.slice(0, 12).map(({ a, occ, days }) => `
     <li><button type="button" data-jump="${dateKey(occ.getFullYear(), occ.getMonth() + 1, occ.getDate())}">
-      <span class="dot" style="background:${groupColor(a.groupKey)}" aria-hidden="true"></span>
-      <span class="bold glabel" style="--gc:${groupColor(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(nameOf(a))}</span><span class="small glabel" style="--gc:${groupColor(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
+      <span class="dot" style="background:${groupAccent(a.groupKey)}" aria-hidden="true"></span>
+      <span class="bold glabel" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(nameOf(a))}</span><span class="small glabel" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
       <span class="ml-auto" style="text-align:right;font-size:.875rem">${fmtMonthDayLoc(occ.getMonth() + 1, occ.getDate())}・${ageText(a, occ.getFullYear())}<span class="dday-tag">${days === 0 ? "D-DAY" : `D-${days}`}</span></span>
     </button></li>`).join("");
   return collapsibleHtml("upcomingBirthdays", t("upcomingBirthdays"), `<ul class="upcoming-list">${items}</ul>`);
@@ -1374,17 +1386,17 @@ function membersHtml(d) {
         const photo = photos[photoKey] || photos[a.photoKey];
         const img = photo
           ? `<img src="${photo}" alt="${esc(t("memberPhotoAlt", { name: nameOf(a) }))}" loading="lazy">`
-          : `<div class="member-initial" style="background:${g.color}" aria-hidden="true">${esc(nameOf(a).slice(0, 1))}</div>`;
-        return `<li class="member-card" style="--gc:${g.color}">${img}
+          : `<div class="member-initial" style="background:${g.accent || g.color};color:${g.onColor || "#ffffff"}" aria-hidden="true">${esc(nameOf(a).slice(0, 1))}</div>`;
+        return `<li class="member-card" style="${groupVars(g)}">${img}
           <div class="member-info">
-            <button type="button" class="member-name" style="--gc:${g.color};color:${g.color}" data-jump="${dateKey(state.viewY, p.m, p.d)}">${esc(nameOf(a))}${LANG === "ja" ? `<span class="small dim" style="margin-left:.375rem">${esc(a.nameEn)}</span>` : ""}</button>
+            <button type="button" class="member-name" style="${groupVars(g)};color:${g.color}" data-jump="${dateKey(state.viewY, p.m, p.d)}">${esc(nameOf(a))}${LANG === "ja" ? `<span class="small dim" style="margin-left:.375rem">${esc(a.nameEn)}</span>` : ""}</button>
             <p>${birthdayIcon(a)} ${t("born", { date: fmtDate(p.y, p.m, p.d) })}・${ageText(a, today.getFullYear())}</p>
             ${a.description ? `<p class="desc">${esc(descLoc(a))}</p>` : ""}
             ${a.note ? `<p class="dim">${esc(noteLoc(a.note))}</p>` : ""}
             ${a.instagram ? `<p class="ig"><a href="https://www.instagram.com/${esc(a.instagram)}/" target="_blank" rel="noreferrer">Instagram @${esc(a.instagram)}</a></p>` : ""}
           </div></li>`;
       }).join("");
-      return `<div class="member-group"><h3 style="--gc:${g.color};color:${g.color}">${esc(groupLabelLoc(g.label))}${(() => { const n = members.filter((a) => !["MARK", "WINWIN", "SHOHEI"].includes(a.nameEn)).length; return n > 0 ? t("peopleCount", { n }) : ""; })()}</h3><ul class="member-grid">${cards}</ul></div>`;
+      return `<div class="member-group"><h3 style="${groupVars(g)};color:${g.color}">${esc(groupLabelLoc(g.label))}${(() => { const n = members.filter((a) => !["MARK", "WINWIN", "SHOHEI"].includes(a.nameEn)).length; return n > 0 ? t("peopleCount", { n }) : ""; })()}</h3><ul class="member-grid">${cards}</ul></div>`;
     }).join("");
     body = `<p class="member-note">${t("memberNote")}</p>${groups}`;
   }

@@ -21394,100 +21394,122 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-21T05:46:53.301Z",
+ "generatedAt": "2026-12-21T08:55:57.817Z",
  "groups": [
   {
    "color": "#92400e",
+   "colorDark": "#fcd34d",
    "key": "kangta",
    "label": "KANGTA"
   },
   {
-   "color": "#a16207",
+   "accent": "#facc15",
+   "accentDark": "#facc15",
+   "color": "#96660a",
+   "colorDark": "#fde047",
    "key": "boa",
-   "label": "BoA"
+   "label": "BoA",
+   "onColor": "#422006"
   },
   {
    "color": "#b91c1c",
+   "colorDark": "#fca5a5",
    "key": "tvxq",
    "label": "東方神起"
   },
   {
    "color": "#1d4ed8",
+   "colorDark": "#93c5fd",
    "key": "superjunior",
    "label": "SUPER JUNIOR"
   },
   {
    "color": "#be185d",
+   "colorDark": "#f9a8d4",
    "key": "snsd",
    "label": "少女時代"
   },
   {
    "color": "#0f766e",
+   "colorDark": "#5eead4",
    "key": "shinee",
    "label": "SHINee"
   },
   {
    "color": "#4f46e5",
+   "colorDark": "#a5b4fc",
    "key": "fx",
    "label": "f(x)"
   },
   {
    "color": "#475569",
+   "colorDark": "#cbd5e1",
    "key": "exo",
    "label": "EXO"
   },
   {
    "color": "#c21847",
+   "colorDark": "#fda4af",
    "key": "redvelvet",
    "label": "Red Velvet"
   },
   {
    "color": "#15803d",
+   "colorDark": "#86efac",
    "key": "nct127",
    "label": "NCT 127"
   },
   {
    "color": "#4d7c0f",
+   "colorDark": "#bef264",
    "key": "nctdream",
    "label": "NCT DREAM"
   },
   {
    "color": "#0e7490",
+   "colorDark": "#67e8f9",
    "key": "wayv",
    "label": "WayV"
   },
   {
    "color": "#0369a1",
+   "colorDark": "#7dd3fc",
    "key": "nctwish",
    "label": "NCT WISH"
   },
   {
    "color": "#6d28d9",
+   "colorDark": "#c4b5fd",
    "key": "aespa",
    "label": "aespa"
   },
   {
    "color": "#c2410c",
+   "colorDark": "#fb923c",
    "key": "riize",
    "label": "RIIZE"
   },
   {
    "color": "#a21caf",
+   "colorDark": "#f0abfc",
    "key": "hearts2hearts",
    "label": "Hearts2Hearts"
   },
   {
    "color": "#047857",
+   "colorDark": "#6ee7b7",
    "key": "xnghan",
    "label": "XngHan&Xoul"
   },
   {
    "color": "#86198f",
+   "colorDark": "#f5d0fe",
    "key": "smtr25",
    "label": "SMTR25"
   },
   {
    "color": "#111827",
+   "colorDark": "#e5e7eb",
    "key": "shohei",
    "label": "SHOHEI"
   }
