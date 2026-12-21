@@ -21394,7 +21394,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-21T08:55:57.817Z",
+ "generatedAt": "2026-12-21T11:31:11.764Z",
  "groups": [
   {
    "color": "#92400e",
@@ -21448,10 +21448,13 @@
    "label": "EXO"
   },
   {
-   "color": "#c21847",
-   "colorDark": "#fda4af",
+   "accent": "#ff7a5a",
+   "accentDark": "#ff8a6b",
+   "color": "#bf3b26",
+   "colorDark": "#ffa08f",
    "key": "redvelvet",
-   "label": "Red Velvet"
+   "label": "Red Velvet",
+   "onColor": "#431407"
   },
   {
    "color": "#15803d",
@@ -21484,10 +21487,13 @@
    "label": "aespa"
   },
   {
-   "color": "#c2410c",
-   "colorDark": "#fb923c",
+   "accent": "#ff8a00",
+   "accentDark": "#ff9a1f",
+   "color": "#a84e04",
+   "colorDark": "#ffb26b",
    "key": "riize",
-   "label": "RIIZE"
+   "label": "RIIZE",
+   "onColor": "#431407"
   },
   {
    "color": "#a21caf",
