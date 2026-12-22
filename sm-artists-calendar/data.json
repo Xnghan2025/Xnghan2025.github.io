@@ -19532,11 +19532,11 @@
    "date": "2027-01-16",
    "groupLabel": "NCT WISH",
    "id": 1876,
-   "note": "KNTV／日本語字幕予定／ソウル公演（1/16）",
+   "note": "KNTV／韓国から生中継／公演最終日／日本語字幕予定／ソウル公演（1/16）／出典：KNTV公式X https://x.com/kntv_info/status/2134876596444291138",
    "origin": "official",
    "timeText": "17:00〜",
    "title": "NCT WISH『INTO THE WISH : Face Our WISH』IN SEOUL KNTV生中継",
-   "url": "https://api-liveviewing.com/nctwish-faceourwish/"
+   "url": "https://kntv.jp/kntvspecial/kntv-live-lineup/"
   },
   {
    "category": "deadline",
@@ -19669,6 +19669,17 @@
    "timeText": "20:00開演（現地）",
    "title": "aespa LIVE TOUR – SYNK : COMPLaeXITY ストックホルム公演",
    "url": "https://weverse.io/aespa/notice/35317"
+  },
+  {
+   "category": "broadcast",
+   "date": "2027-01-22",
+   "groupLabel": "NCT WISH",
+   "id": 1897,
+   "note": "KNTV／再放送／日本語字幕予定／ソウル公演（1/16）",
+   "origin": "official",
+   "timeText": "10:30〜",
+   "title": "NCT WISH『INTO THE WISH : Face Our WISH』IN SEOUL KNTV再放送",
+   "url": "https://kntv.jp/kntvspecial/kntv-live-lineup/"
   },
   {
    "category": "concert",
@@ -21530,7 +21541,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-22T01:43:40.506Z",
+ "generatedAt": "2026-12-22T02:59:06.386Z",
  "groups": [
   {
    "color": "#92400e",
