@@ -2141,6 +2141,10 @@
    "label": "🎟 当落"
   },
   {
+   "key": "discharge",
+   "label": "🪖 除隊"
+  },
+  {
    "key": "pastRelease",
    "label": "💿 リリース（過去）"
   },
@@ -18600,6 +18604,17 @@
    "url": "https://redvelvet-jp.net/en/news/detail.php?id=1137636"
   },
   {
+   "category": "release",
+   "date": "2026-12-22",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1894,
+   "note": "KWANGYA@SEOULのウォームホールトンネルとXngHanキャラクターのコラボMD。KWANGYA@SEOUL店舗のみ、店舗オープン時から販売。終了日・価格は投稿に記載なし。",
+   "origin": "user",
+   "timeText": "10:30〜20:00 (KST)",
+   "title": "XngHan x KWANGYA@SEOUL MD 販売開始",
+   "url": "https://x.com/kwangya_seoul/status/2135178512340603105"
+  },
+  {
    "category": "concert",
    "date": "2026-12-23",
    "groupLabel": "SUPER JUNIOR",
@@ -21471,6 +21486,28 @@
    "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
   },
   {
+   "category": "discharge",
+   "date": "2027-06-07",
+   "groupLabel": "NCT 127",
+   "id": 1895,
+   "note": "2025年12月8日に陸軍現役兵として入隊。除隊予定日",
+   "origin": "official",
+   "timeText": "",
+   "title": "ドヨン 除隊",
+   "url": "https://kstyle.com/article.ksn?articleNo=2272139"
+  },
+  {
+   "category": "discharge",
+   "date": "2027-06-07",
+   "groupLabel": "NCT 127",
+   "id": 1896,
+   "note": "2025年12月8日に陸軍軍楽隊として入隊。除隊予定日",
+   "origin": "official",
+   "timeText": "",
+   "title": "ジョンウ 除隊",
+   "url": "https://kstyle.com/article.ksn?articleNo=2272139"
+  },
+  {
    "category": "concert",
    "date": "2027-06-12",
    "groupLabel": "東方神起",
@@ -21493,7 +21530,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-21T23:41:17.558Z",
+ "generatedAt": "2026-12-22T01:43:40.506Z",
  "groups": [
   {
    "color": "#92400e",
