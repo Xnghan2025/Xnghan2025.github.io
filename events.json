@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T20:20:00+09:00",
+ "updatedAt": "2026-12-23T08:20:00+09:00",
  "events": [
   {
    "slug": "2025-06-09-solo-debut-announced",
@@ -912,10 +912,10 @@
    "timeText": "",
    "category": "content",
    "title": "Weverse LIVE「🦷」",
-   "detail": "Weverse LIVEのアーカイブ動画が視聴できます。",
+   "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
    "venue": "Weverse",
    "sourceLabel": "Weverse公式",
-   "sourceUrl": "https://weverse.io/xnghanandxoul/media/2-182125521"
+   "sourceUrl": "https://weverse.io/xnghanandxoul/live/2-182125521"
   },
   {
    "slug": "2026-12-15-kstyle-awards-best-solo",
@@ -931,10 +931,10 @@
   {
    "slug": "2026-12-17-everline-fancall",
    "date": "2026-12-17",
-   "timeText": "19:00 KST",
+   "timeText": "19:00〜",
    "category": "schedule",
    "title": "Everline ビデオ通話（Glow）",
-   "detail": "1:1ビデオ通話（KakaoTalk）。応募は12月12日23:59締切済み。",
+   "detail": "1対1ビデオ通話（KakaoTalk）。応募は12月12日23:59締切済み。",
    "venue": "オンライン",
    "sourceLabel": "Weverse公式",
    "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41659"
@@ -942,9 +942,9 @@
   {
    "slug": "2026-12-17-applemusic-deadline",
    "date": "2026-12-17",
-   "timeText": "応募23:59 / 入金22:00締切",
+   "timeText": "応募23:59締切／入金22:00締切",
    "category": "deadline",
-   "title": "APPLE MUSIC 12/27イベント応募締切",
+   "title": "APPLE MUSIC 12月27日イベント応募締切",
    "detail": "12月27日の新年フォトイベント／お守りDIYの応募・入金締切。",
    "venue": "",
    "sourceLabel": "イベントガイド",
@@ -988,8 +988,8 @@
    "date": "2026-12-23",
    "timeText": "",
    "category": "md",
-   "title": "「XngHan OXOL-ING」公式MD 配送開始",
-   "detail": "10月19日から予約受付中の「XngHan OXOL-ING」公式MDの配送開始日（Weverse Global）。",
+   "title": "「XngHan OXOL-ING」公式MD発送開始",
+   "detail": "10月19日から予約販売された公式MDの発送開始日（Weverse Global）。",
    "venue": "Weverse Shop",
    "sourceLabel": "Weverse Shop",
    "sourceUrl": "https://shop.weverse.io/es/shop/MXN/artists/247/notices/14639"
@@ -997,7 +997,7 @@
   {
    "slug": "2026-12-24-sbs-gayo",
    "date": "2026-12-24",
-   "timeText": "本公演16:30 / レッドカーペット13:30",
+   "timeText": "レッドカーペット13:30〜／本公演16:30〜",
    "category": "content",
    "title": "2026 SBS歌謡大典 30th DAY1 出演",
    "detail": "DAY1出演。日本ではU-NEXTで独占生配信（見逃しは2027年2月15日23:59まで）。",
@@ -1008,7 +1008,7 @@
   {
    "slug": "2026-12-27-applemusic-photo",
    "date": "2026-12-27",
-   "timeText": "14:00",
+   "timeText": "14:00〜",
    "category": "schedule",
    "title": "APPLE MUSIC 新年フォトイベント",
    "detail": "抽選20名。XngHanと1対1の写真・ポラロイド撮影。",
@@ -1019,7 +1019,7 @@
   {
    "slug": "2026-12-27-applemusic-omamori",
    "date": "2026-12-27",
-   "timeText": "14:20",
+   "timeText": "14:20〜",
    "category": "schedule",
    "title": "APPLE MUSIC お守りDIYイベント",
    "detail": "抽選30名。XngHanと1対1で厄除けの魚のお守りを飾るイベント。",
@@ -1044,7 +1044,7 @@
    "timeText": "12:00〜",
    "category": "content",
    "title": "ドリームフェスティバル2026 特別版（CSテレ朝チャンネル1）",
-   "detail": "CSテレ朝チャンネル1で特別版を放送。",
+   "detail": "特別版放送（2月6日・7日）。",
    "venue": "CSテレ朝チャンネル1",
    "sourceLabel": "産経ニュース",
    "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
@@ -1055,7 +1055,7 @@
    "timeText": "12:00〜",
    "category": "content",
    "title": "ドリームフェスティバル2026 特別版 2日目（CS）",
-   "detail": "CSテレ朝チャンネル1で特別版を放送。",
+   "detail": "特別版放送2日目。",
    "venue": "CSテレ朝チャンネル1",
    "sourceLabel": "産経ニュース",
    "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
