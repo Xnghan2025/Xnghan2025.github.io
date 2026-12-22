@@ -18633,11 +18633,22 @@
    "url": "https://shop.weverse.io/es/shop/MXN/artists/247/notices/14639"
   },
   {
+   "category": "releaseEvent",
+   "date": "2026-12-23",
+   "groupLabel": "NCT WISH",
+   "id": 1889,
+   "note": "オンライン・1:1ビデオ通話サイン会（メンバー別抽選）／応募終了・当選発表済み（12/17発表）",
+   "origin": "official",
+   "timeText": "19:00〜",
+   "title": "NCT WISH『I SPY』ビデオ通話イベント（APPLE MUSIC）",
+   "url": "https://www.applemusic.co.kr/board/board.html?code=applemusic_board2&num1=996425"
+  },
+  {
    "category": "broadcast",
    "date": "2026-12-24",
-   "groupLabel": "東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
+   "groupLabel": "BoA／東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
    "id": 18,
-   "note": "U-NEXT独占生配信。SM出演: U-KNOW／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul（MC: ソンチャン）",
+   "note": "U-NEXT独占生配信。SM出演: BoA／U-KNOW／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul（MC: ソンチャン）／レッドカーペット13:30〜",
    "origin": "official",
    "timeText": "16:30〜",
    "title": "2026 SBS歌謡大典 30th DAY1 生配信",
@@ -18939,6 +18950,17 @@
    "timeText": "20:50〜予定",
    "title": "2026 MBC歌謡大祭典 生配信",
    "url": "https://www.unext.co.jp/ja/press-room/2026mbc-2026-12-18"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-31",
+   "groupLabel": "BoA",
+   "id": 1890,
+   "note": "TBS系・生放送（5時間15分）／総勢75組出演",
+   "origin": "official",
+   "timeText": "23:45〜翌5:00",
+   "title": "BoA CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027出演",
+   "url": "https://www.tbs.co.jp/cdtv_livelive/"
   },
   {
    "category": "concert",
@@ -19280,6 +19302,17 @@
    "timeText": "23:59まで",
    "title": "NCT WISH 2nd CONCERT TOUR 'INTO THE WISH : Face Our WISH' IN JAPAN ローソンチケット先行入金締切",
    "url": "https://l-tike.com/nctwish/"
+  },
+  {
+   "category": "lottery",
+   "date": "2027-01-13",
+   "groupLabel": "NCT WISH",
+   "id": 1891,
+   "note": "1/16ソウル公演ライブビューイング（全国映画館）／プレリクエスト先着は1/13 18:00〜1/14 22:00",
+   "origin": "official",
+   "timeText": "15:00",
+   "title": "NCT WISH『INTO THE WISH : Face Our WISH』ライブビューイング プレリクエスト抽選 当選発表",
+   "url": "https://avex-pictures.co.jp/topic/92554/"
   },
   {
    "category": "concert",
@@ -20977,6 +21010,17 @@
   },
   {
    "category": "concert",
+   "date": "2027-03-27",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1892,
+   "note": "高雄（台湾）",
+   "origin": "official",
+   "timeText": "",
+   "title": "KYUHYUN ASIA TOUR「CONTINUE」高雄公演",
+   "url": "https://www.sportschosun.com/en/celebrity/2026-12-17/202612170100099930007685"
+  },
+  {
+   "category": "concert",
    "date": "2027-03-28",
    "groupLabel": "東方神起",
    "id": 86,
@@ -21018,6 +21062,17 @@
    "timeText": "",
    "title": "D'FESTA THE ORIGIN in TOKYO 最終日",
    "url": "https://d-dfesta.com"
+  },
+  {
+   "category": "concert",
+   "date": "2027-03-28",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1893,
+   "note": "高雄（台湾）",
+   "origin": "official",
+   "timeText": "",
+   "title": "KYUHYUN ASIA TOUR「CONTINUE」高雄公演",
+   "url": "https://www.sportschosun.com/en/celebrity/2026-12-17/202612170100099930007685"
   },
   {
    "category": "concert",
@@ -21438,7 +21493,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-21T11:48:45.865Z",
+ "generatedAt": "2026-12-21T23:41:17.558Z",
  "groups": [
   {
    "color": "#92400e",
