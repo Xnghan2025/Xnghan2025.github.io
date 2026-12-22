@@ -18736,6 +18736,17 @@
    "url": "https://weverse.io/superjunior/notice/37842"
   },
   {
+   "category": "broadcast",
+   "date": "2026-12-25",
+   "groupLabel": "aespa",
+   "id": 1898,
+   "note": "米ABC放送。Disney+/Hulu/YouTube配信は日本時間12/26 1:00〜2027年1月3日まで。Magic Kingdom（フロリダ）から「Jingle Bell Rock」披露",
+   "origin": "official",
+   "timeText": "日本時間12/26 0:00〜放送",
+   "title": "aespa「Disney Parks Magical Christmas Day Parade」出演",
+   "url": "https://disneyparksblog.com/disney-experiences/disney-parks-magical-christmas-day-parade/"
+  },
+  {
    "category": "lottery",
    "date": "2026-12-26",
    "groupLabel": "EXO",
@@ -21541,7 +21552,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-22T02:59:06.386Z",
+ "generatedAt": "2026-12-22T23:41:21.048Z",
  "groups": [
   {
    "color": "#92400e",
