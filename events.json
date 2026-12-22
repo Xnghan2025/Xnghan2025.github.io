@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:20:00+09:00",
+ "updatedAt": "2026-12-22T20:20:00+09:00",
  "events": [
   {
    "slug": "2025-06-09-solo-debut-announced",
@@ -971,6 +971,17 @@
    "venue": "テレビ朝日",
    "sourceLabel": "産経ニュース",
    "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
+  },
+  {
+   "slug": "xnghan-kwangya-seoul-md-2026-12-22",
+   "date": "2026-12-22",
+   "timeText": "10:30〜20:00 (KST)",
+   "category": "md",
+   "title": "XngHan x KWANGYA@SEOUL MD 販売開始",
+   "detail": "ウォームホールトンネルとXngHanキャラクターのコラボMD。KWANGYA@SEOUL店舗のみ、店舗オープン時から販売。終了日・価格は投稿に記載なし。",
+   "venue": "KWANGYA@SEOUL",
+   "sourceLabel": "KWANGYA@SEOUL 公式X",
+   "sourceUrl": "https://x.com/kwangya_seoul/status/2135178512340603105"
   },
   {
    "slug": "2026-12-23-oxol-ing-md-shipping",
