@@ -19077,6 +19077,28 @@
    "url": "https://l-tike.com/nctwish/"
   },
   {
+   "category": "deadline",
+   "date": "2027-01-05",
+   "groupLabel": "EXO",
+   "id": 1899,
+   "note": "東京ガーデンシアター公演（2027/2/4・5）／オフィシャル先行（抽選）応募締切",
+   "origin": "official",
+   "timeText": "23:59",
+   "title": "EXO-KASE Fancon Tour - SILENT CITY in TOKYO オフィシャル先行申込締切",
+   "url": "https://smej.co.jp/topics/?p=1817"
+  },
+  {
+   "category": "deadline",
+   "date": "2027-01-05",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1901,
+   "note": "日本オリジナルツアー公演（福岡・愛知・大阪・東京）／E.L.F-JAPAN最速先行（抽選）応募締切",
+   "origin": "official",
+   "timeText": "23:59",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> E.L.F-JAPAN最速先行申込締切",
+   "url": "https://smej.co.jp/topics/?p=1815"
+  },
+  {
    "category": "release",
    "date": "2027-01-06",
    "groupLabel": "少女時代",
@@ -19209,6 +19231,17 @@
    "url": "https://l-tike.com/nctwish/"
   },
   {
+   "category": "lottery",
+   "date": "2027-01-09",
+   "groupLabel": "EXO",
+   "id": 1900,
+   "note": "東京ガーデンシアター公演（2027/2/4・5）／入金締切 1/12 23:59",
+   "origin": "official",
+   "timeText": "12:00",
+   "title": "EXO-KASE Fancon Tour - SILENT CITY in TOKYO オフィシャル先行 当落発表",
+   "url": "https://smej.co.jp/topics/?p=1817"
+  },
+  {
    "category": "concert",
    "date": "2027-01-10",
    "groupLabel": "EXO",
@@ -19339,6 +19372,17 @@
    "timeText": "15:00",
    "title": "NCT WISH『INTO THE WISH : Face Our WISH』ライブビューイング プレリクエスト抽選 当選発表",
    "url": "https://avex-pictures.co.jp/topic/92554/"
+  },
+  {
+   "category": "lottery",
+   "date": "2027-01-13",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1902,
+   "note": "日本オリジナルツアー公演（福岡・愛知・大阪・東京）／入金締切 1/17 23:59",
+   "origin": "official",
+   "timeText": "12:00",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> E.L.F-JAPAN最速先行 当落発表",
+   "url": "https://smej.co.jp/topics/?p=1815"
   },
   {
    "category": "concert",
@@ -21552,7 +21596,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-22T23:41:21.048Z",
+ "generatedAt": "2026-12-23T23:41:16.578Z",
  "groups": [
   {
    "color": "#92400e",
