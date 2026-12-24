@@ -18748,6 +18748,17 @@
   },
   {
    "category": "lottery",
+   "date": "2026-12-25",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1907,
+   "note": "入金締切 12/28 23:59／2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 IN JAPAN（横浜・神戸公演）",
+   "origin": "official",
+   "timeText": "20:00〜順次",
+   "title": "SUPER JUNIOR-D&E日本公演 ticket board先行 当落発表",
+   "url": "https://jigeum.media/45206/"
+  },
+  {
+   "category": "lottery",
    "date": "2026-12-26",
    "groupLabel": "EXO",
    "id": 1442,
@@ -19045,6 +19056,17 @@
   },
   {
    "category": "deadline",
+   "date": "2027-01-04",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1908,
+   "note": "12/22 12:00受付開始／チケットボード・チケットぴあ・ローソンチケット・イープラス（抽選）／2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 IN JAPAN（横浜・神戸公演）",
+   "origin": "official",
+   "timeText": "23:59まで",
+   "title": "SUPER JUNIOR-D&E日本公演 プレイガイド先行申込締切",
+   "url": "https://jigeum.media/45206/"
+  },
+  {
+   "category": "deadline",
    "date": "2027-01-05",
    "groupLabel": "SUPER JUNIOR",
    "id": 1662,
@@ -19097,6 +19119,17 @@
    "timeText": "23:59",
    "title": "SUPER JUNIOR-83z LIVE TOUR <83> E.L.F-JAPAN最速先行申込締切",
    "url": "https://smej.co.jp/topics/?p=1815"
+  },
+  {
+   "category": "broadcast",
+   "date": "2027-01-05",
+   "groupLabel": "RIIZE",
+   "id": 1903,
+   "note": "フジテレビ系『めざましテレビ』生放送／2027年1月のマンスリーエンタメプレゼンターとして生出演（全4回）",
+   "origin": "official",
+   "timeText": "5:25〜9:00",
+   "title": "SHOTARO『めざましテレビ』マンスリーエンタメプレゼンター生出演",
+   "url": "https://riizeofficial.jp/news/20261224/"
   },
   {
    "category": "release",
@@ -19152,6 +19185,17 @@
    "timeText": "",
    "title": "D'FESTA THE ORIGIN in TOKYO 開幕",
    "url": "https://d-dfesta.com"
+  },
+  {
+   "category": "lottery",
+   "date": "2027-01-08",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1909,
+   "note": "入金締切 1/11 23:59（イープラスのみ21:00まで）／2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 IN JAPAN（横浜・神戸公演）",
+   "origin": "official",
+   "timeText": "20:00〜順次",
+   "title": "SUPER JUNIOR-D&E日本公演 プレイガイド先行 当落発表",
+   "url": "https://jigeum.media/45206/"
   },
   {
    "category": "concert",
@@ -19484,6 +19528,17 @@
    "url": "https://link.weverse.io/xgpchol"
   },
   {
+   "category": "broadcast",
+   "date": "2027-01-15",
+   "groupLabel": "RIIZE",
+   "id": 1904,
+   "note": "フジテレビ系『めざましテレビ』生放送／2027年1月のマンスリーエンタメプレゼンターとして生出演（全4回）",
+   "origin": "official",
+   "timeText": "5:25〜9:00",
+   "title": "SHOTARO『めざましテレビ』マンスリーエンタメプレゼンター生出演",
+   "url": "https://riizeofficial.jp/news/20261224/"
+  },
+  {
    "category": "concert",
    "date": "2027-01-16",
    "groupLabel": "少女時代",
@@ -19737,6 +19792,17 @@
    "url": "https://kntv.jp/kntvspecial/kntv-live-lineup/"
   },
   {
+   "category": "broadcast",
+   "date": "2027-01-22",
+   "groupLabel": "RIIZE",
+   "id": 1905,
+   "note": "フジテレビ系『めざましテレビ』生放送／2027年1月のマンスリーエンタメプレゼンターとして生出演（全4回）",
+   "origin": "official",
+   "timeText": "5:25〜9:00",
+   "title": "SHOTARO『めざましテレビ』マンスリーエンタメプレゼンター生出演",
+   "url": "https://riizeofficial.jp/news/20261224/"
+  },
+  {
    "category": "concert",
    "date": "2027-01-23",
    "groupLabel": "SHINee",
@@ -19900,6 +19966,17 @@
    "timeText": "8:00 KST",
    "title": "SUPER JUNIOR-83z 釜山公演 ディレイ配信（1/23公演分）",
    "url": "https://concerts.weverse.io/events/SJ-83z_BUSAN"
+  },
+  {
+   "category": "broadcast",
+   "date": "2027-01-26",
+   "groupLabel": "RIIZE",
+   "id": 1906,
+   "note": "フジテレビ系『めざましテレビ』生放送／2027年1月のマンスリーエンタメプレゼンターとして生出演（全4回）",
+   "origin": "official",
+   "timeText": "5:25〜9:00",
+   "title": "SHOTARO『めざましテレビ』マンスリーエンタメプレゼンター生出演",
+   "url": "https://riizeofficial.jp/news/20261224/"
   },
   {
    "category": "broadcast",
@@ -21596,7 +21673,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-23T23:41:16.578Z",
+ "generatedAt": "2026-12-24T23:41:11.328Z",
  "groups": [
   {
    "color": "#92400e",
