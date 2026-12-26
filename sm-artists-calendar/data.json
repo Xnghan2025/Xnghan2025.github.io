@@ -18978,6 +18978,17 @@
    "url": "https://weverse.io/xnghanandxoul/notice/41951"
   },
   {
+   "category": "other",
+   "date": "2026-12-30",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1911,
+   "note": "名古屋PARCO 東館B1F PARCO BOX（2026年12月25日～12月30日開催）／コラボレーション期間限定ストア",
+   "origin": "official",
+   "timeText": "10:00～20:00",
+   "title": "「キャッチ！ティニピン」×Hearts2Hearts LIMITED STORE 最終日（名古屋）",
+   "url": "https://smej.co.jp/topics/?p=1827"
+  },
+  {
    "category": "broadcast",
    "date": "2026-12-31",
    "groupLabel": "SHINee／aespa／RIIZE／NCT WISH／Hearts2Hearts",
@@ -19350,6 +19361,17 @@
    "timeText": "",
    "title": "NCT JNJM『Toxic Heart』先行リスニングパーティー",
    "url": "https://nctzendream-japan.smtown-fc.jp/contents/news/article/1280"
+  },
+  {
+   "category": "deadline",
+   "date": "2027-01-11",
+   "groupLabel": "aespa",
+   "id": 1912,
+   "note": "一般2次先行（抽選）／東京ドーム・京セラドーム大阪公演",
+   "origin": "official",
+   "timeText": "23:59締切",
+   "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN 一般2次先行申込締切",
+   "url": "https://smej.co.jp/topics/?p=1826"
   },
   {
    "category": "deadline",
@@ -20467,11 +20489,11 @@
    "date": "2027-02-20",
    "groupLabel": "Red Velvet",
    "id": 52,
-   "note": "幕張イベントホール",
+   "note": "幕張イベントホール（17:00開場）／2026年12月25日18:00より特別先着受付開始",
    "origin": "official",
    "timeText": "18:00開演",
    "title": "IRENE & SEULGI JAPAN TOUR 2027 -blank- FINAL in Makuhari",
-   "url": "https://smtown-official.jp/news/detail.php?nid=JcpFd6uAGRI="
+   "url": "https://smej.co.jp/topics/?p=1825"
   },
   {
    "category": "concert",
@@ -20522,11 +20544,11 @@
    "date": "2027-02-21",
    "groupLabel": "Red Velvet",
    "id": 53,
-   "note": "幕張イベントホール",
+   "note": "幕張イベントホール（16:00開場）／2026年12月25日18:00より特別先着受付開始",
    "origin": "official",
    "timeText": "17:00開演",
    "title": "IRENE & SEULGI JAPAN TOUR 2027 -blank- FINAL in Makuhari",
-   "url": "https://smtown-official.jp/news/detail.php?nid=JcpFd6uAGRI="
+   "url": "https://smej.co.jp/topics/?p=1825"
   },
   {
    "category": "concert",
@@ -20681,6 +20703,17 @@
    "timeText": "",
    "title": "2027 SUPER JUNIOR-D&E LIVE TOUR D&ESTIVAL: THE 15/15 バンコク公演",
    "url": "https://world.nol.com/ja/festas/01a1f74a-ef0b-70c7-8940-7c74ce41494b"
+  },
+  {
+   "category": "broadcast",
+   "date": "2027-02-27",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1910,
+   "note": "キッズステーション／毎週土曜13:45～（3月20日のみ13:15～）／メンバー8人がオリジナルティニピンをプロデュースする過程に密着する新番組",
+   "origin": "official",
+   "timeText": "13:45放送開始",
+   "title": "Hearts2Hearts『キャッチ！ティニピン×Hearts2Hearts ～オリジナルティニピン プロデュース大作戦！～』放送開始",
+   "url": "https://smej.co.jp/topics/?p=1827"
   },
   {
    "category": "concert",
@@ -21673,7 +21706,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-24T23:41:11.328Z",
+ "generatedAt": "2026-12-25T23:41:16.482Z",
  "groups": [
   {
    "color": "#92400e",
