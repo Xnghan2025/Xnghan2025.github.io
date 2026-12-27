@@ -18660,6 +18660,17 @@
   },
   {
    "category": "broadcast",
+   "date": "2026-12-23",
+   "groupLabel": "EXO",
+   "id": 1925,
+   "note": "メイキング全5編のVol.2／EXO-L-JAPAN会員向け",
+   "origin": "official",
+   "timeText": "",
+   "title": "CHANYEOL Japan 2nd Mini Album『旅』MV撮影メイキングムービーVol.2公開",
+   "url": "https://exo-l-japan.smtown-fc.jp/contents/message/article/2289"
+  },
+  {
+   "category": "broadcast",
    "date": "2026-12-24",
    "groupLabel": "BoA／東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
    "id": 18,
@@ -18756,6 +18767,17 @@
    "timeText": "20:00〜順次",
    "title": "SUPER JUNIOR-D&E日本公演 ticket board先行 当落発表",
    "url": "https://jigeum.media/45206/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-25",
+   "groupLabel": "EXO",
+   "id": 1926,
+   "note": "メイキング全5編のVol.3／EXO-L-JAPAN会員向け",
+   "origin": "official",
+   "timeText": "",
+   "title": "CHANYEOL Japan 2nd Mini Album『旅』MV撮影メイキングムービーVol.3公開",
+   "url": "https://exo-l-japan.smtown-fc.jp/contents/message/article/2291"
   },
   {
    "category": "lottery",
@@ -19075,6 +19097,17 @@
    "timeText": "23:59まで",
    "title": "SUPER JUNIOR-D&E日本公演 プレイガイド先行申込締切",
    "url": "https://jigeum.media/45206/"
+  },
+  {
+   "category": "deadline",
+   "date": "2027-01-04",
+   "groupLabel": "東方神起",
+   "id": 1923,
+   "note": "対象は愛媛公演（2027年5月3日・4日 愛媛県県民文化会館 メインホール）／受付期間2026年12月23日15:00～2027年1月4日23:59",
+   "origin": "official",
+   "timeText": "23:59まで",
+   "title": "CHANGMIN from 東方神起 CONCERT TOUR ～The Second Dining～ mu-mo TICKET先行申込締切",
+   "url": "https://shop.mu-mo.net/avx/sv/tourDetail?tour_code=00005891"
   },
   {
    "category": "deadline",
@@ -20406,6 +20439,17 @@
    "timeText": "",
    "title": "2026-27 WayV CONCERT TOUR [BORN THIS Way] グランドプレーリー公演",
    "url": "https://weverse.io/wayv/notice/37737"
+  },
+  {
+   "category": "deadline",
+   "date": "2027-02-09",
+   "groupLabel": "Red Velvet",
+   "id": 1924,
+   "note": "特別先着受付期間2026年12月25日18:00～2027年2月9日17:00（先着順・予定枚数に達し次第終了）／幕張イベントホール公演分",
+   "origin": "official",
+   "timeText": "17:00まで",
+   "title": "IRENE & SEULGI JAPAN TOUR 2027 -blank- FINAL in Makuhari 特別先着受付締切",
+   "url": "https://shop.mu-mo.net/avx/sv/tourDetail?tour_code=00005901"
   },
   {
    "category": "deadline",
@@ -21816,7 +21860,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-26T23:41:27.942Z",
+ "generatedAt": "2026-12-27T08:44:01.923Z",
  "groups": [
   {
    "color": "#92400e",
