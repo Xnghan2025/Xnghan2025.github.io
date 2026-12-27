@@ -18916,9 +18916,9 @@
    "date": "2026-12-28",
    "groupLabel": "RIIZE",
    "id": 1658,
-   "note": "大会公式応援ソング「Rise Over」披露／バスケットLIVE配信あり",
+   "note": "大会公式応援ソング「Rise Over」披露／バスケットLIVE配信あり／東京体育館屋外ブースエリア／会場限定RIIZEカイロが当たる抽選キャンペーン",
    "origin": "official",
-   "timeText": "",
+   "timeText": "11:30〜20:00",
    "title": "『SoftBank ウインターカップ2026』女子決勝ハーフタイム出演",
    "url": "https://riizeofficial.jp/news/?category=TOPICS"
   },
@@ -18949,9 +18949,9 @@
    "date": "2026-12-29",
    "groupLabel": "RIIZE",
    "id": 1659,
-   "note": "大会公式応援ソング「Rise Over」披露／バスケットLIVE配信あり",
+   "note": "大会公式応援ソング「Rise Over」披露／バスケットLIVE配信あり／東京体育館屋外ブースエリア／会場限定RIIZEカイロが当たる抽選キャンペーン",
    "origin": "official",
-   "timeText": "",
+   "timeText": "12:00〜17:00",
    "title": "『SoftBank ウインターカップ2026』男子決勝ハーフタイム出演",
    "url": "https://riizeofficial.jp/news/?category=TOPICS"
   },
@@ -19143,6 +19143,17 @@
    "url": "https://riizeofficial.jp/news/20261224/"
   },
   {
+   "category": "deadline",
+   "date": "2027-01-05",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1921,
+   "note": "E.L.F-JAPAN最速・2次先行購入者限定／対象公演2027/2/12・13 横浜BUNTAI／当落確認2027/1/9 12:00〜",
+   "origin": "official",
+   "timeText": "23:59締切",
+   "title": "YESUNG 10TH ANNIVERSARY TOUR in JAPAN プレミアムシートアップグレード抽選応募締切",
+   "url": "https://smej.co.jp/topics/?p=1834"
+  },
+  {
    "category": "release",
    "date": "2027-01-06",
    "groupLabel": "少女時代",
@@ -19297,6 +19308,17 @@
    "url": "https://smej.co.jp/topics/?p=1817"
   },
   {
+   "category": "lottery",
+   "date": "2027-01-09",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1922,
+   "note": "E.L.F-JAPAN最速・2次先行購入者限定／対象公演2027/2/12・13 横浜BUNTAI",
+   "origin": "official",
+   "timeText": "12:00〜",
+   "title": "YESUNG 10TH ANNIVERSARY TOUR in JAPAN プレミアムシートアップグレード当落発表",
+   "url": "https://smej.co.jp/topics/?p=1834"
+  },
+  {
    "category": "concert",
    "date": "2027-01-10",
    "groupLabel": "EXO",
@@ -19372,6 +19394,28 @@
    "timeText": "23:59締切",
    "title": "2027 aespa LIVE TOUR – SYNK : COMPLaeXITY in JAPAN 一般2次先行申込締切",
    "url": "https://smej.co.jp/topics/?p=1826"
+  },
+  {
+   "category": "deadline",
+   "date": "2027-01-11",
+   "groupLabel": "NCT DREAM",
+   "id": 1915,
+   "note": "mu-mo SHOP抽選応募特典第2回／イベント2027/2/3東京都内・当選発表2027/1/15予定",
+   "origin": "official",
+   "timeText": "23:59締切",
+   "title": "NCT JNJM『Toxic Heart』ミニライブ＆トークイベント第2回応募締切",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
+  },
+  {
+   "category": "deadline",
+   "date": "2027-01-11",
+   "groupLabel": "NCT DREAM",
+   "id": 1916,
+   "note": "mu-mo SHOP抽選応募特典第2回（ユニット・メンバー別サイン会）／イベント2027/2/3東京都内・当選発表2027/1/15予定",
+   "origin": "official",
+   "timeText": "23:59締切",
+   "title": "NCT JNJM『Toxic Heart』サイン会第2回応募締切",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
   },
   {
    "category": "deadline",
@@ -19559,6 +19603,28 @@
    "timeText": "5:25〜9:00",
    "title": "SHOTARO『めざましテレビ』マンスリーエンタメプレゼンター生出演",
    "url": "https://riizeofficial.jp/news/20261224/"
+  },
+  {
+   "category": "lottery",
+   "date": "2027-01-15",
+   "groupLabel": "NCT DREAM",
+   "id": 1917,
+   "note": "mu-mo SHOP抽選応募特典第2回／イベント2027/2/3東京都内",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT JNJM『Toxic Heart』ミニライブ＆トークイベント第2回当選発表",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
+  },
+  {
+   "category": "lottery",
+   "date": "2027-01-15",
+   "groupLabel": "NCT DREAM",
+   "id": 1918,
+   "note": "mu-mo SHOP抽選応募特典第2回（ユニット・メンバー別サイン会）／イベント2027/2/3東京都内",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT JNJM『Toxic Heart』サイン会第2回当選発表",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
   },
   {
    "category": "concert",
@@ -19946,6 +20012,17 @@
    "url": "https://danmee.jp/knews/k-pop/kprogram-bscs2701/"
   },
   {
+   "category": "deadline",
+   "date": "2027-01-24",
+   "groupLabel": "NCT DREAM",
+   "id": 1919,
+   "note": "mu-mo SHOP抽選応募特典第3回／イベント2027/2/3東京都内・当選発表2027/1/28予定",
+   "origin": "official",
+   "timeText": "23:59締切",
+   "title": "NCT JNJM『Toxic Heart』ミニライブ＆トークイベント第3回応募締切",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
+  },
+  {
    "category": "broadcast",
    "date": "2027-01-25",
    "groupLabel": "SUPER JUNIOR",
@@ -20021,6 +20098,17 @@
    "timeText": "",
    "title": "『エル・ジャポン』3月号特別版 発売（NCT JNJMカバー）",
    "url": "https://www.nct-jp.net/news/detail.php?id=1137860"
+  },
+  {
+   "category": "lottery",
+   "date": "2027-01-28",
+   "groupLabel": "NCT DREAM",
+   "id": 1920,
+   "note": "mu-mo SHOP抽選応募特典第3回／イベント2027/2/3東京都内",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT JNJM『Toxic Heart』ミニライブ＆トークイベント第3回当選発表",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
   },
   {
    "category": "concert",
@@ -20892,6 +20980,17 @@
    "url": "https://world.nol.com/ja/festas/01a1f74a-ef0b-70c7-8940-7c74ce41494b"
   },
   {
+   "category": "releaseEvent",
+   "date": "2027-03-12",
+   "groupLabel": "NCT DREAM",
+   "id": 1913,
+   "note": "東京都内・当選者のみ／シリアルコード応募抽選特典：ユニットサイン会・トレカお渡し会・メンバー別お渡し会・Meet&Greet・ツーショットチェキ撮影会・ユニットチェキ撮影会・メンバー別チェキ撮影会",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT JNJM『Toxic Heart』リリースイベント（東京）",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
+  },
+  {
    "category": "concert",
    "date": "2027-03-13",
    "groupLabel": "SUPER JUNIOR",
@@ -20989,6 +21088,17 @@
    "timeText": "",
    "title": "WENDY出演 SM Classics Live in Hong Kong",
    "url": "https://www.koreajoongangdaily.com/lifestyle/sm-classics-expands-kpop-orchestral-concerts-to-hanoi-taipei-and-hong-kong-this-season/12943418"
+  },
+  {
+   "category": "releaseEvent",
+   "date": "2027-03-14",
+   "groupLabel": "NCT DREAM",
+   "id": 1914,
+   "note": "大阪市内・当選者のみ／シリアルコード応募抽選特典：ユニットサイン会・トレカお渡し会・メンバー別お渡し会・Meet&Greet・ツーショットチェキ撮影会・ユニットチェキ撮影会・メンバー別チェキ撮影会",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT JNJM『Toxic Heart』リリースイベント（大阪）",
+   "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
   },
   {
    "category": "release",
@@ -21706,7 +21816,7 @@
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
   }
  ],
- "generatedAt": "2026-12-25T23:41:16.482Z",
+ "generatedAt": "2026-12-26T23:41:27.942Z",
  "groups": [
   {
    "color": "#92400e",
