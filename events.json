@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:20:00+09:00",
+  "updatedAt": "2026-12-28T20:20:00+09:00",
   "events": [
     {
       "slug": "2025-06-09-solo-debut-announced",
@@ -11,6 +11,17 @@
       "venue": "",
       "sourceLabel": "Wikipedia",
       "sourceUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%B3%E3%83%8F%E3%83%B3"
+    },
+    {
+      "slug": "2025-07-31-debut-showcase",
+      "date": "2025-07-31",
+      "timeText": "19:00 KST",
+      "category": "schedule",
+      "title": "ソロデビュー・ショーケース",
+      "detail": "「Waste No Time」発売同日のショーケース。",
+      "venue": "ソウル",
+      "sourceLabel": "活動まとめ",
+      "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465"
     },
     {
       "slug": "2025-07-31-waste-no-time-release",
@@ -28,17 +39,6 @@
         "https://x.com/xnghan_official/status/1948035518601806005",
         "https://x.com/xnghan_official/status/1948035523903389838"
       ]
-    },
-    {
-      "slug": "2025-07-31-debut-showcase",
-      "date": "2025-07-31",
-      "timeText": "19:00 KST",
-      "category": "schedule",
-      "title": "ソロデビュー・ショーケース",
-      "detail": "「Waste No Time」発売同日のショーケース。",
-      "venue": "ソウル",
-      "sourceLabel": "活動まとめ",
-      "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465"
     },
     {
       "slug": "2025-08-01-music-bank-debut",
@@ -143,17 +143,6 @@
       "sourceUrl": "https://weverse.io/xnghanandxoul/live/3-218510590"
     },
     {
-      "slug": "2026-01-19-weverse-live",
-      "date": "2026-01-19",
-      "timeText": "",
-      "category": "content",
-      "title": "Weverse LIVE「ㄷ」",
-      "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
-      "venue": "Weverse",
-      "sourceLabel": "Weverse公式",
-      "sourceUrl": "https://weverse.io/xnghanandxoul/live/3-218640430"
-    },
-    {
       "slug": "2026-01-19-black-tesla-feat",
       "date": "2026-01-19",
       "timeText": "",
@@ -163,6 +152,17 @@
       "venue": "",
       "sourceLabel": "Wikipedia",
       "sourceUrl": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%B3%E3%83%8F%E3%83%B3"
+    },
+    {
+      "slug": "2026-01-19-weverse-live",
+      "date": "2026-01-19",
+      "timeText": "",
+      "category": "content",
+      "title": "Weverse LIVE「ㄷ」",
+      "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
+      "venue": "Weverse",
+      "sourceLabel": "Weverse公式",
+      "sourceUrl": "https://weverse.io/xnghanandxoul/live/3-218640430"
     },
     {
       "slug": "2026-01-21-weverse-live",
@@ -363,6 +363,17 @@
       "sourceUrl": "https://weverse.io/xnghanandxoul/notice/34461"
     },
     {
+      "slug": "2026-04-27-awa-listening",
+      "date": "2026-04-27",
+      "timeText": "22:00〜22:30",
+      "category": "content",
+      "title": "『Glow』リスニングパーティー on AWAラウンジ",
+      "detail": "限定ボイスオンエアのオンライン特集。",
+      "venue": "オンライン",
+      "sourceLabel": "CREA",
+      "sourceUrl": "https://crea.bunshun.jp/ud/pressrelease/69ec15c97079c8567f000007"
+    },
+    {
       "slug": "2026-04-27-glow-release",
       "date": "2026-04-27",
       "timeText": "",
@@ -375,17 +386,6 @@
       "xPostUrls": [
         "https://x.com/xnghan_official/status/2043343407729582137"
       ]
-    },
-    {
-      "slug": "2026-04-27-awa-listening",
-      "date": "2026-04-27",
-      "timeText": "22:00〜22:30",
-      "category": "content",
-      "title": "『Glow』リスニングパーティー on AWAラウンジ",
-      "detail": "限定ボイスオンエアのオンライン特集。",
-      "venue": "オンライン",
-      "sourceLabel": "CREA",
-      "sourceUrl": "https://crea.bunshun.jp/ud/pressrelease/69ec15c97079c8567f000007"
     },
     {
       "slug": "2026-04-30-mcountdown-glow",
@@ -556,17 +556,6 @@
       "sourceUrl": "https://weverse.io/xnghanandxoul/live/4-236443467"
     },
     {
-      "slug": "2026-07-31-weverse-live",
-      "date": "2026-07-31",
-      "timeText": "",
-      "category": "content",
-      "title": "Weverse LIVE「1🤭」",
-      "detail": "デビュー1周年当日のWeverse LIVE配信。リンク先でVODを再視聴できます。",
-      "venue": "Weverse",
-      "sourceLabel": "Weverse公式",
-      "sourceUrl": "https://weverse.io/xnghanandxoul/live/4-237680710"
-    },
-    {
       "slug": "2026-07-31-1st-anniversary-md",
       "date": "2026-07-31",
       "timeText": "オフライン販売開始",
@@ -579,6 +568,17 @@
       "xPostUrls": [
         "https://x.com/xnghan_official/status/2082994798886371805"
       ]
+    },
+    {
+      "slug": "2026-07-31-weverse-live",
+      "date": "2026-07-31",
+      "timeText": "",
+      "category": "content",
+      "title": "Weverse LIVE「1🤭」",
+      "detail": "デビュー1周年当日のWeverse LIVE配信。リンク先でVODを再視聴できます。",
+      "venue": "Weverse",
+      "sourceLabel": "Weverse公式",
+      "sourceUrl": "https://weverse.io/xnghanandxoul/live/4-237680710"
     },
     {
       "slug": "2026-08-05-weverse-live",
@@ -753,17 +753,6 @@
       "sourceUrl": "https://www.xnghan-official.jp/news/"
     },
     {
-      "slug": "2026-10-31-release-event-tokyo",
-      "date": "2026-10-31",
-      "timeText": "12:00〜",
-      "category": "schedule",
-      "title": "『HIGH BEAM』リリースイベント（東京）",
-      "detail": "ミニライブ＆特典会。",
-      "venue": "ららぽーと立川立飛 2Fイベント広場",
-      "sourceLabel": "日本公式",
-      "sourceUrl": "https://www.xnghan-official.jp/news/"
-    },
-    {
       "slug": "2026-10-31-otrn-sound-lab",
       "date": "2026-10-31",
       "timeText": "",
@@ -773,6 +762,17 @@
       "venue": "横浜BUNTAI",
       "sourceLabel": "日本公式",
       "sourceUrl": "https://www.xnghan-official.jp/live/"
+    },
+    {
+      "slug": "2026-10-31-release-event-tokyo",
+      "date": "2026-10-31",
+      "timeText": "12:00〜",
+      "category": "schedule",
+      "title": "『HIGH BEAM』リリースイベント（東京）",
+      "detail": "ミニライブ＆特典会。",
+      "venue": "ららぽーと立川立飛 2Fイベント広場",
+      "sourceLabel": "日本公式",
+      "sourceUrl": "https://www.xnghan-official.jp/news/"
     },
     {
       "slug": "2026-11-02-melonii-talkback",
@@ -841,17 +841,6 @@
       "sourceUrl": "https://www.xnghan-official.jp/news/"
     },
     {
-      "slug": "2026-11-24-iconsiam-loy-krathong",
-      "date": "2026-11-24",
-      "timeText": "",
-      "category": "schedule",
-      "title": "ICONSIAM ロイクラトン（バンコク）",
-      "detail": "特別招待を受けて参加。",
-      "venue": "ICONSIAM（バンコク）",
-      "sourceLabel": "活動まとめ",
-      "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465"
-    },
-    {
       "slug": "2026-11-24-hanryu-pia",
       "date": "2026-11-24",
       "timeText": "",
@@ -861,6 +850,17 @@
       "venue": "",
       "sourceLabel": "東洋経済",
       "sourceUrl": "https://toyokeizai.net/ud/pressrelease/6adf022d1262170927000022"
+    },
+    {
+      "slug": "2026-11-24-iconsiam-loy-krathong",
+      "date": "2026-11-24",
+      "timeText": "",
+      "category": "schedule",
+      "title": "ICONSIAM ロイクラトン（バンコク）",
+      "detail": "特別招待を受けて参加。",
+      "venue": "ICONSIAM（バンコク）",
+      "sourceLabel": "活動まとめ",
+      "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465"
     },
     {
       "slug": "2026-11-28-weverse-live",
@@ -940,17 +940,6 @@
       "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465"
     },
     {
-      "slug": "2026-12-15-weverse-live",
-      "date": "2026-12-15",
-      "timeText": "",
-      "category": "content",
-      "title": "Weverse LIVE「🦷」",
-      "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
-      "venue": "Weverse",
-      "sourceLabel": "Weverse公式",
-      "sourceUrl": "https://weverse.io/xnghanandxoul/live/2-182125521"
-    },
-    {
       "slug": "2026-12-15-kstyle-awards-best-solo",
       "date": "2026-12-15",
       "timeText": "",
@@ -962,15 +951,15 @@
       "sourceUrl": "https://kstyle.com/article.ksn?articleNo=2287582"
     },
     {
-      "slug": "2026-12-17-everline-fancall",
-      "date": "2026-12-17",
-      "timeText": "19:00〜",
-      "category": "schedule",
-      "title": "Everline ビデオ通話（Glow）",
-      "detail": "1対1ビデオ通話（KakaoTalk）。応募は12月12日23:59締切済み。",
-      "venue": "オンライン",
+      "slug": "2026-12-15-weverse-live",
+      "date": "2026-12-15",
+      "timeText": "",
+      "category": "content",
+      "title": "Weverse LIVE「🦷」",
+      "detail": "Weverse LIVE配信。リンク先でVODを再視聴できます。",
+      "venue": "Weverse",
       "sourceLabel": "Weverse公式",
-      "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41659"
+      "sourceUrl": "https://weverse.io/xnghanandxoul/live/2-182125521"
     },
     {
       "slug": "2026-12-17-applemusic-deadline",
@@ -982,6 +971,17 @@
       "venue": "",
       "sourceLabel": "イベントガイド",
       "sourceUrl": "https://kpop-love2.com/daiko"
+    },
+    {
+      "slug": "2026-12-17-everline-fancall",
+      "date": "2026-12-17",
+      "timeText": "19:00〜",
+      "category": "schedule",
+      "title": "Everline ビデオ通話（Glow）",
+      "detail": "1対1ビデオ通話（KakaoTalk）。応募は12月12日23:59締切済み。",
+      "venue": "オンライン",
+      "sourceLabel": "Weverse公式",
+      "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41659"
     },
     {
       "slug": "2026-12-17-video-call-everline",
@@ -1050,6 +1050,28 @@
       "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41822"
     },
     {
+      "slug": "2026-12-24-sbs-gayo-daejeon",
+      "date": "2026-12-24",
+      "timeText": "レッドカーペット13:30〜／本公演16:30〜",
+      "category": "schedule",
+      "title": "2026 SBS歌謡大典 DAY1 出演",
+      "detail": "DAY1出演。「Glow」を披露。日本ではU-NEXTで独占生配信（見逃しは2027年2月15日23:59まで）。",
+      "venue": "KINTEX（高陽・一山）",
+      "sourceLabel": "Weverse公式",
+      "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41822"
+    },
+    {
+      "slug": "2026-12-27-applemusic-omamori",
+      "date": "2026-12-27",
+      "timeText": "14:20〜",
+      "category": "schedule",
+      "title": "APPLE MUSIC お守りDIYイベント",
+      "detail": "抽選30名。XngHanと1対1で厄除けの魚のお守りを飾るイベント。",
+      "venue": "ソウル（当選者案内）",
+      "sourceLabel": "Weverse公式",
+      "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41888"
+    },
+    {
       "slug": "2026-12-27-applemusic-photo",
       "date": "2026-12-27",
       "timeText": "14:00〜",
@@ -1061,12 +1083,12 @@
       "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41888"
     },
     {
-      "slug": "2026-12-27-applemusic-omamori",
+      "slug": "2026-12-27-applemusic-photo-diy-event",
       "date": "2026-12-27",
-      "timeText": "14:20〜",
+      "timeText": "14:00〜",
       "category": "schedule",
-      "title": "APPLE MUSIC お守りDIYイベント",
-      "detail": "抽選30名。XngHanと1対1で厄除けの魚のお守りを飾るイベント。",
+      "title": "『Glow』新年フォト＆お守りDIYイベント（Apple Music）",
+      "detail": "The 1st Mini Album『Glow』の新年フォトイベント（14:00〜、抽選20名、1対1写真・ポラロイド撮影）とお守りDIYイベント（14:20〜、抽選30名）。会場は当選者に別途案内。",
       "venue": "ソウル（当選者案内）",
       "sourceLabel": "Weverse公式",
       "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41888"
@@ -1083,12 +1105,45 @@
       "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41951"
     },
     {
+      "slug": "2026-12-30-hanteo-voting-round1-deadline",
+      "date": "2026-12-30",
+      "timeText": "23:59締切",
+      "category": "deadline",
+      "title": "Hanteo Music Awards 2026 1次投票締切",
+      "detail": "Emerging Artist部門にノミネート。投票はWhosfan、Mnet Plus、Coogoongで実施。1次投票は投票スコアの40％を占める。",
+      "venue": "オンライン",
+      "sourceLabel": "Hanteo News",
+      "sourceUrl": "https://www.hanteonews.com/en/article/94298"
+    },
+    {
+      "slug": "2027-01-14-hanteo-voting-final-deadline",
+      "date": "2027-01-14",
+      "timeText": "23:59締切",
+      "category": "deadline",
+      "title": "Hanteo Music Awards 2026 最終投票締切",
+      "detail": "Emerging Artist部門にノミネート。最終投票は12月31日11:00開始、投票はWhosfan、Mnet Plus、Coogoongで実施。受賞者は1月25日12:00に発表。",
+      "venue": "オンライン",
+      "sourceLabel": "Hanteo News",
+      "sourceUrl": "https://www.hanteonews.com/en/article/94298"
+    },
+    {
+      "slug": "2027-01-29-hanteo-music-awards",
+      "date": "2027-01-29",
+      "timeText": "",
+      "category": "schedule",
+      "title": "第34回 Hanteo Music Awards 2026",
+      "detail": "Emerging Artist部門にノミネート。出演は未発表。",
+      "venue": "KINTEX（高陽・一山）",
+      "sourceLabel": "活動まとめ",
+      "sourceUrl": "https://inmusicblog.com/k-pop/hanteo-music-awards-2026-nominations/"
+    },
+    {
       "slug": "2027-02-06-dream-festival-cs",
       "date": "2027-02-06",
       "timeText": "12:00〜",
       "category": "content",
       "title": "ドリームフェスティバル2026 特別版（CSテレ朝チャンネル1）",
-      "detail": "特別版放送（2月6日・7日）。",
+      "detail": "特別版放送（2月6日・7日）。11月22日にKアリーナ横浜で出演した公演を含む3日間のステージと舞台裏映像。",
       "venue": "CSテレ朝チャンネル1",
       "sourceLabel": "産経ニュース",
       "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
@@ -1110,10 +1165,10 @@
       "timeText": "23:59まで",
       "category": "deadline",
       "title": "U-NEXT『2026 SBS歌謡大典』見逃し配信終了",
-      "detail": "見逃し配信は2027年2月15日23:59まで。字幕・吹替なし。",
+      "detail": "字幕・吹替なし。",
       "venue": "U-NEXT",
-      "sourceLabel": "U-NEXT発表",
-      "sourceUrl": "https://www.asahi.com/and/pressrelease/17102916"
+      "sourceLabel": "Kstyle",
+      "sourceUrl": "https://kstyle.com/article.ksn?articleNo=2287194"
     }
   ]
 }
