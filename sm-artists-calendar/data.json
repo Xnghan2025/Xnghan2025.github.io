@@ -9,6 +9,9 @@
    "instagram": "an_chil_hyun",
    "nameEn": "KANGTA",
    "nameJa": "カンタ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "kangta-KANGTA",
    "photoKeysByUnit": {
@@ -29,6 +32,9 @@
    "instagram": "yunho2154",
    "nameEn": "U-KNOW",
    "nameJa": "ユンホ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "tvxq-U-KNOW",
    "photoKeysByUnit": {
@@ -49,6 +55,9 @@
    "instagram": "boakwon",
    "nameEn": "BoA",
    "nameJa": "BoA",
+   "nationality": [
+    "KR"
+   ],
    "note": "2025年12月31日にSMとの契約終了後も収録",
    "photoKey": "boa-BoA",
    "photoKeysByUnit": {
@@ -69,6 +78,9 @@
    "instagram": "changmin88",
    "nameEn": "MAX CHANGMIN",
    "nameJa": "チャンミン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "tvxq-MAX CHANGMIN",
    "photoKeysByUnit": {
@@ -89,6 +101,9 @@
    "instagram": "xxteukxx",
    "nameEn": "LEETEUK",
    "nameJa": "イトゥク",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-LEETEUK",
    "photoKeysByUnit": {
@@ -109,6 +124,9 @@
    "instagram": "heenim",
    "nameEn": "HEECHUL",
    "nameJa": "ヒチョル",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-HEECHUL",
    "photoKeysByUnit": {
@@ -129,6 +147,9 @@
    "instagram": "yesung1106",
    "nameEn": "YESUNG",
    "nameJa": "イェソン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-YESUNG",
    "photoKeysByUnit": {
@@ -149,6 +170,9 @@
    "instagram": "earlyboysd",
    "nameEn": "SHINDONG",
    "nameJa": "シンドン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-SHINDONG",
    "photoKeysByUnit": {
@@ -169,6 +193,9 @@
    "instagram": "be4eunhyuk",
    "nameEn": "EUNHYUK",
    "nameJa": "ウニョク",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-EUNHYUK",
    "photoKeysByUnit": {
@@ -189,6 +216,9 @@
    "instagram": "leedonghae",
    "nameEn": "DONGHAE",
    "nameJa": "ドンヘ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-DONGHAE",
    "photoKeysByUnit": {
@@ -209,6 +239,9 @@
    "instagram": "siwonchoi",
    "nameEn": "SIWON",
    "nameJa": "シウォン",
+   "nationality": [
+    "KR"
+   ],
    "note": "公式プロフィール表記。実誕生日は1986年4月7日とされています",
    "photoKey": "superjunior-SIWON",
    "photoKeysByUnit": {
@@ -229,6 +262,9 @@
    "instagram": "ryeo9ook",
    "nameEn": "RYEOWOOK",
    "nameJa": "リョウク",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-RYEOWOOK",
    "photoKeysByUnit": {
@@ -249,6 +285,9 @@
    "instagram": "gyuram88",
    "nameEn": "KYUHYUN",
    "nameJa": "キュヒョン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "superjunior-KYUHYUN",
    "photoKeysByUnit": {
@@ -269,6 +308,9 @@
    "instagram": "taeyeon_ss",
    "nameEn": "TAEYEON",
    "nameJa": "テヨン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "snsd-TAEYEON",
    "photoKeysByUnit": {
@@ -289,6 +331,9 @@
    "instagram": "515sunnyday",
    "nameEn": "SUNNY",
    "nameJa": "サニー",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "snsd-SUNNY",
    "photoKeysByUnit": {
@@ -309,6 +354,9 @@
    "instagram": "tiffanyyoungofficial",
    "nameEn": "TIFFANY",
    "nameJa": "ティファニー",
+   "nationality": [
+    "US"
+   ],
    "note": "",
    "photoKey": "snsd-TIFFANY",
    "photoKeysByUnit": {
@@ -329,6 +377,9 @@
    "instagram": "hyoyeon_x_x",
    "nameEn": "HYOYEON",
    "nameJa": "ヒョヨン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "snsd-HYOYEON",
    "photoKeysByUnit": {
@@ -349,6 +400,9 @@
    "instagram": "yulyulk",
    "nameEn": "YURI",
    "nameJa": "ユリ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "snsd-YURI",
    "photoKeysByUnit": {
@@ -369,6 +423,9 @@
    "instagram": "sooyoungchoi",
    "nameEn": "SOOYOUNG",
    "nameJa": "スヨン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "snsd-SOOYOUNG",
    "photoKeysByUnit": {
@@ -389,6 +446,9 @@
    "instagram": "yoona__lim",
    "nameEn": "YOONA",
    "nameJa": "ユナ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "snsd-YOONA",
    "photoKeysByUnit": {
@@ -409,6 +469,9 @@
    "instagram": "seojuhyun_s",
    "nameEn": "SEOHYUN",
    "nameJa": "ソヒョン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "snsd-SEOHYUN",
    "photoKeysByUnit": {
@@ -429,6 +492,9 @@
    "instagram": "dlstmxkakwldrl",
    "nameEn": "ONEW",
    "nameJa": "オンユ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "shinee-ONEW",
    "photoKeysByUnit": {
@@ -449,6 +515,9 @@
    "instagram": "bumkeyk",
    "nameEn": "KEY",
    "nameJa": "キー",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "shinee-KEY",
    "photoKeysByUnit": {
@@ -469,6 +538,9 @@
    "instagram": "shinee",
    "nameEn": "JONGHYUN",
    "nameJa": "ジョンヒョン",
+   "nationality": [
+    "KR"
+   ],
    "note": "永遠のSHINeeメンバー。2017年12月18日に27歳で旅立ちました",
    "photoKey": "shinee-JONGHYUN",
    "photoKeysByUnit": {
@@ -489,6 +561,9 @@
    "instagram": "choiminho_1209",
    "nameEn": "MINHO",
    "nameJa": "ミンホ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "shinee-MINHO",
    "photoKeysByUnit": {
@@ -509,6 +584,9 @@
    "instagram": "xoalsox",
    "nameEn": "TAEMIN",
    "nameJa": "テミン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "shinee-TAEMIN",
    "photoKeysByUnit": {
@@ -529,6 +607,9 @@
    "instagram": "e_xiu_o",
    "nameEn": "XIUMIN",
    "nameJa": "シウミン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "exo-XIUMIN",
    "photoKeysByUnit": {
@@ -549,6 +630,9 @@
    "instagram": "kimjuncotton",
    "nameEn": "SUHO",
    "nameJa": "スホ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "exo-SUHO",
    "photoKeysByUnit": {
@@ -569,6 +653,9 @@
    "instagram": "fx.official",
    "nameEn": "VICTORIA",
    "nameJa": "ビクトリア",
+   "nationality": [
+    "CN"
+   ],
    "note": "2021年にSMとの契約終了後も収録",
    "photoKey": "fx-VICTORIA",
    "photoKeysByUnit": {
@@ -589,6 +676,9 @@
    "instagram": "amberliu",
    "nameEn": "AMBER",
    "nameJa": "アンバー",
+   "nationality": [
+    "US"
+   ],
    "note": "2019年にSMとの契約終了後も収録",
    "photoKey": "fx-AMBER",
    "photoKeysByUnit": {
@@ -609,6 +699,9 @@
    "instagram": "hermosavidaluna",
    "nameEn": "LUNA",
    "nameJa": "ルナ",
+   "nationality": [
+    "KR"
+   ],
    "note": "2019年にSMとの契約終了後も収録",
    "photoKey": "fx-LUNA",
    "photoKeysByUnit": {
@@ -629,6 +722,9 @@
    "instagram": "fx.official",
    "nameEn": "SULLI",
    "nameJa": "ソルリ",
+   "nationality": [
+    "KR"
+   ],
    "note": "永遠のf(x)メンバー。2015年に脱退し、2019年10月14日に25歳で旅立ちました",
    "photoKey": "fx-SULLI",
    "photoKeysByUnit": {
@@ -649,6 +745,9 @@
    "instagram": "vousmevoyez",
    "nameEn": "KRYSTAL",
    "nameJa": "クリスタル",
+   "nationality": [
+    "US"
+   ],
    "note": "2020年にSMとの契約終了後も収録",
    "photoKey": "fx-KRYSTAL",
    "photoKeysByUnit": {
@@ -669,6 +768,9 @@
    "instagram": "layzhang",
    "nameEn": "LAY",
    "nameJa": "レイ",
+   "nationality": [
+    "CN"
+   ],
    "note": "",
    "photoKey": "exo-LAY",
    "photoKeysByUnit": {
@@ -689,6 +791,9 @@
    "instagram": "baekhyunee_exo",
    "nameEn": "BAEKHYUN",
    "nameJa": "ベクヒョン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "exo-BAEKHYUN",
    "photoKeysByUnit": {
@@ -709,6 +814,9 @@
    "instagram": "weareone.exo",
    "nameEn": "CHEN",
    "nameJa": "チェン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "exo-CHEN",
    "photoKeysByUnit": {
@@ -729,6 +837,9 @@
    "instagram": "real__pcy",
    "nameEn": "CHANYEOL",
    "nameJa": "チャンヨル",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "exo-CHANYEOL",
    "photoKeysByUnit": {
@@ -749,6 +860,9 @@
    "instagram": "d.o.hkyungsoo",
    "nameEn": "D.O.",
    "nameJa": "ディオ",
+   "nationality": [
+    "KR"
+   ],
    "note": "ド・ギョンス",
    "photoKey": "exo-D.O.",
    "photoKeysByUnit": {
@@ -769,6 +883,9 @@
    "instagram": "zkdlin",
    "nameEn": "KAI",
    "nameJa": "カイ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "exo-KAI",
    "photoKeysByUnit": {
@@ -789,6 +906,9 @@
    "instagram": "oohsehun",
    "nameEn": "SEHUN",
    "nameJa": "セフン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "exo-SEHUN",
    "photoKeysByUnit": {
@@ -809,6 +929,9 @@
    "instagram": "renebaebae",
    "nameEn": "IRENE",
    "nameJa": "アイリーン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "redvelvet-IRENE",
    "photoKeysByUnit": {
@@ -829,6 +952,9 @@
    "instagram": "hi_sseulgi",
    "nameEn": "SEULGI",
    "nameJa": "スルギ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "redvelvet-SEULGI",
    "photoKeysByUnit": {
@@ -849,6 +975,9 @@
    "instagram": "todayis_wendy",
    "nameEn": "WENDY",
    "nameJa": "ウェンディ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "redvelvet-WENDY",
    "photoKeysByUnit": {
@@ -869,6 +998,9 @@
    "instagram": "_imyour_joy",
    "nameEn": "JOY",
    "nameJa": "ジョイ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "redvelvet-JOY",
    "photoKeysByUnit": {
@@ -889,6 +1021,9 @@
    "instagram": "yerimiese",
    "nameEn": "YERI",
    "nameJa": "イェリ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "redvelvet-YERI",
    "photoKeysByUnit": {
@@ -909,6 +1044,9 @@
    "instagram": "johnnyjsuh",
    "nameEn": "JOHNNY",
    "nameJa": "ジャニー",
+   "nationality": [
+    "US"
+   ],
    "note": "",
    "photoKey": "nct127-JOHNNY",
    "photoKeysByUnit": {
@@ -929,6 +1067,9 @@
    "instagram": "taeoxo_nct",
    "nameEn": "TAEYONG",
    "nameJa": "テヨン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nct127-TAEYONG",
    "photoKeysByUnit": {
@@ -949,6 +1090,9 @@
    "instagram": "yuu_taa_1026",
    "nameEn": "YUTA",
    "nameJa": "ユウタ",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "nct127-YUTA",
    "photoKeysByUnit": {
@@ -969,6 +1113,9 @@
    "instagram": "do0_nct",
    "nameEn": "DOYOUNG",
    "nameJa": "ドヨン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nct127-DOYOUNG",
    "photoKeysByUnit": {
@@ -989,6 +1136,9 @@
    "instagram": "_jeongjaehyun",
    "nameEn": "JAEHYUN",
    "nameJa": "ジェヒョン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nct127-JAEHYUN",
    "photoKeysByUnit": {
@@ -1009,6 +1159,9 @@
    "instagram": "sugaringcandy",
    "nameEn": "JUNGWOO",
    "nameJa": "ジョンウ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nct127-JUNGWOO",
    "photoKeysByUnit": {
@@ -1029,6 +1182,9 @@
    "instagram": "haechanahceah",
    "nameEn": "HAECHAN",
    "nameJa": "ヘチャン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nct127-HAECHAN",
    "photoKeysByUnit": {
@@ -1051,6 +1207,9 @@
    "instagram": "onyourm__ark",
    "nameEn": "MARK",
    "nameJa": "マーク",
+   "nationality": [
+    "CA"
+   ],
    "note": "元メンバー。2026年4月8日にSMとの契約を終了し、すべてのNCT活動を終了",
    "photoKey": "nct127-MARK",
    "photoKeysByUnit": {
@@ -1073,6 +1232,9 @@
    "instagram": "yellow_3to3",
    "nameEn": "RENJUN",
    "nameJa": "ロンジュン",
+   "nationality": [
+    "CN"
+   ],
    "note": "",
    "photoKey": "nctdream-RENJUN",
    "photoKeysByUnit": {
@@ -1093,6 +1255,9 @@
    "instagram": "leejen_o_423",
    "nameEn": "JENO",
    "nameJa": "ジェノ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nctdream-JENO",
    "photoKeysByUnit": {
@@ -1113,6 +1278,9 @@
    "instagram": "na.jaemin0813",
    "nameEn": "JAEMIN",
    "nameJa": "ジェミン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nctdream-JAEMIN",
    "photoKeysByUnit": {
@@ -1133,6 +1301,9 @@
    "instagram": "kh1000le",
    "nameEn": "CHENLE",
    "nameJa": "チョンロ",
+   "nationality": [
+    "CN"
+   ],
    "note": "",
    "photoKey": "nctdream-CHENLE",
    "photoKeysByUnit": {
@@ -1153,6 +1324,9 @@
    "instagram": "the__and.y",
    "nameEn": "JISUNG",
    "nameJa": "チソン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nctdream-JISUNG",
    "photoKeysByUnit": {
@@ -1173,6 +1347,9 @@
    "instagram": "kun11xd",
    "nameEn": "KUN",
    "nameJa": "クン",
+   "nationality": [
+    "CN"
+   ],
    "note": "",
    "photoKey": "wayv-KUN",
    "photoKeysByUnit": {
@@ -1193,6 +1370,9 @@
    "instagram": "tenlee_1001",
    "nameEn": "TEN",
    "nameJa": "テン",
+   "nationality": [
+    "TH"
+   ],
    "note": "SMとの契約終了後もWayV・NCTメンバーとして活動",
    "photoKey": "wayv-TEN",
    "photoKeysByUnit": {
@@ -1213,6 +1393,9 @@
    "instagram": "djxiao_888",
    "nameEn": "XIAOJUN",
    "nameJa": "シャオジュン",
+   "nationality": [
+    "CN"
+   ],
    "note": "",
    "photoKey": "wayv-XIAOJUN",
    "photoKeysByUnit": {
@@ -1233,6 +1416,9 @@
    "instagram": "i_m_hendery",
    "nameEn": "HENDERY",
    "nameJa": "ヘンドリー",
+   "nationality": [
+    "MO"
+   ],
    "note": "",
    "photoKey": "wayv-HENDERY",
    "photoKeysByUnit": {
@@ -1253,6 +1439,9 @@
    "instagram": "yangyang_x2",
    "nameEn": "YANGYANG",
    "nameJa": "ヤンヤン",
+   "nationality": [
+    "TW"
+   ],
    "note": "",
    "photoKey": "wayv-YANGYANG",
    "photoKeysByUnit": {
@@ -1273,6 +1462,9 @@
    "instagram": "nctwish_official",
    "nameEn": "SION",
    "nameJa": "シオン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nctwish-SION",
    "photoKeysByUnit": {
@@ -1293,6 +1485,9 @@
    "instagram": "nctwish_official",
    "nameEn": "RIKU",
    "nameJa": "リク",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "nctwish-RIKU",
    "photoKeysByUnit": {
@@ -1313,6 +1508,9 @@
    "instagram": "nctwish_official",
    "nameEn": "YUSHI",
    "nameJa": "ユウシ",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "nctwish-YUSHI",
    "photoKeysByUnit": {
@@ -1333,6 +1531,9 @@
    "instagram": "nctwish_official",
    "nameEn": "JAEHEE",
    "nameJa": "ジェヒ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "nctwish-JAEHEE",
    "photoKeysByUnit": {
@@ -1353,6 +1554,9 @@
    "instagram": "nctwish_official",
    "nameEn": "RYO",
    "nameJa": "リョウ",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "nctwish-RYO",
    "photoKeysByUnit": {
@@ -1373,6 +1577,9 @@
    "instagram": "nctwish_official",
    "nameEn": "SAKUYA",
    "nameJa": "サクヤ",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "nctwish-SAKUYA",
    "photoKeysByUnit": {
@@ -1393,6 +1600,9 @@
    "instagram": "katarinabluu",
    "nameEn": "KARINA",
    "nameJa": "カリナ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "aespa-KARINA",
    "photoKeysByUnit": {
@@ -1413,6 +1623,9 @@
    "instagram": "aerichandesu",
    "nameEn": "GISELLE",
    "nameJa": "ジゼル",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "aespa-GISELLE",
    "photoKeysByUnit": {
@@ -1433,6 +1646,9 @@
    "instagram": "imwinter",
    "nameEn": "WINTER",
    "nameJa": "ウィンター",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "aespa-WINTER",
    "photoKeysByUnit": {
@@ -1453,6 +1669,9 @@
    "instagram": "imnotningning",
    "nameEn": "NINGNING",
    "nameJa": "ニンニン",
+   "nationality": [
+    "CN"
+   ],
    "note": "",
    "photoKey": "aespa-NINGNING",
    "photoKeysByUnit": {
@@ -1473,6 +1692,9 @@
    "instagram": "riize_official",
    "nameEn": "SHOTARO",
    "nameJa": "ショウタロウ",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "riize-SHOTARO",
    "photoKeysByUnit": {
@@ -1493,6 +1715,9 @@
    "instagram": "riize_official",
    "nameEn": "EUNSEOK",
    "nameJa": "ウンソク",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "riize-EUNSEOK",
    "photoKeysByUnit": {
@@ -1513,6 +1738,9 @@
    "instagram": "riize_official",
    "nameEn": "SUNGCHAN",
    "nameJa": "ソンチャン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "riize-SUNGCHAN",
    "photoKeysByUnit": {
@@ -1533,6 +1761,9 @@
    "instagram": "riize_official",
    "nameEn": "WONBIN",
    "nameJa": "ウォンビン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "riize-WONBIN",
    "photoKeysByUnit": {
@@ -1553,6 +1784,9 @@
    "instagram": "riize_official",
    "nameEn": "SOHEE",
    "nameJa": "ソヒ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "riize-SOHEE",
    "photoKeysByUnit": {
@@ -1573,6 +1807,9 @@
    "instagram": "riize_official",
    "nameEn": "ANTON",
    "nameJa": "アントン",
+   "nationality": [
+    "US"
+   ],
    "note": "",
    "photoKey": "riize-ANTON",
    "photoKeysByUnit": {
@@ -1593,6 +1830,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "CARMEN",
    "nameJa": "カルメン",
+   "nationality": [
+    "ID"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-CARMEN",
    "photoKeysByUnit": {
@@ -1613,6 +1853,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "JIWOO",
    "nameJa": "ジウ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-JIWOO",
    "photoKeysByUnit": {
@@ -1633,6 +1876,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "YUHA",
    "nameJa": "ユハ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-YUHA",
    "photoKeysByUnit": {
@@ -1653,6 +1899,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "STELLA",
    "nameJa": "ステラ",
+   "nationality": [
+    "CA"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-STELLA",
    "photoKeysByUnit": {
@@ -1673,6 +1922,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "JUUN",
    "nameJa": "ジューン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-JUUN",
    "photoKeysByUnit": {
@@ -1693,6 +1945,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "A-NA",
    "nameJa": "エイナ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-A-NA",
    "photoKeysByUnit": {
@@ -1713,6 +1968,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "IAN",
    "nameJa": "イアン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-IAN",
    "photoKeysByUnit": {
@@ -1733,6 +1991,9 @@
    "instagram": "hearts2hearts",
    "nameEn": "YE-ON",
    "nameJa": "イェオン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "hearts2hearts-YE-ON",
    "photoKeysByUnit": {
@@ -1753,6 +2014,9 @@
    "instagram": "xnghan",
    "nameEn": "XngHan",
    "nameJa": "スンハン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "xnghan-XngHan",
    "photoKeysByUnit": {
@@ -1766,53 +2030,62 @@
   },
   {
    "birthDate": "2003-10-24",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 81,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "HANBI",
    "nameJa": "ハンビ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
-   "photoKey": "smtr25-HANBI",
+   "photoKey": "xtns-HANBI",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-HANBI"
+    "xtns": "xtns-HANBI"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2004-04-19",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 82,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "SONGHA",
    "nameJa": "ソンハ",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
-   "photoKey": "smtr25-SONGHA",
+   "photoKey": "xtns-SONGHA",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-SONGHA"
+    "xtns": "xtns-SONGHA"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2004-12-27",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
+   "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
    "id": 83,
    "instagram": "smtr25_official",
    "nameEn": "NICHOLAS",
    "nameJa": "ニコラス",
+   "nationality": [
+    "US"
+   ],
    "note": "",
    "photoKey": "smtr25-NICHOLAS",
    "photoKeysByUnit": {
@@ -1826,33 +2099,39 @@
   },
   {
    "birthDate": "2005-08-11",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 84,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "DANIEL",
    "nameJa": "ダニエル",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
-   "photoKey": "smtr25-DANIEL",
+   "photoKey": "xtns-DANIEL",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-DANIEL"
+    "xtns": "xtns-DANIEL"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2006-01-20",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
+   "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
    "id": 85,
    "instagram": "smtr25_official",
    "nameEn": "KASSHO",
    "nameJa": "カッショウ",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "smtr25-KASSHO",
    "photoKeysByUnit": {
@@ -1866,113 +2145,132 @@
   },
   {
    "birthDate": "2006-01-27",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 86,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "JUSTIN",
    "nameJa": "ジャスティン",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
-   "photoKey": "smtr25-JUSTIN",
+   "photoKey": "xtns-JUSTIN",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-JUSTIN"
+    "xtns": "xtns-JUSTIN"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2006-02-12",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 87,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "HYUNJUN",
    "nameJa": "ヒョンジュン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
-   "photoKey": "smtr25-HYUNJUN",
+   "photoKey": "xtns-HYUNJUN",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-HYUNJUN"
+    "xtns": "xtns-HYUNJUN"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2006-03-05",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 88,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "HARUTA",
    "nameJa": "ハルタ",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
-   "photoKey": "smtr25-HARUTA",
+   "photoKey": "xtns-HARUTA",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-HARUTA"
+    "xtns": "xtns-HARUTA"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2006-08-05",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 89,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "HAMIN",
    "nameJa": "ハミン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
-   "photoKey": "smtr25-HAMIN",
+   "photoKey": "xtns-HAMIN",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-HAMIN"
+    "xtns": "xtns-HAMIN"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2007-05-26",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
-   "groupKey": "smtr25",
-   "groupLabel": "SMTR25",
+   "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
    "id": 90,
-   "instagram": "smtr25_official",
+   "instagram": "",
    "nameEn": "CHARLIE",
    "nameJa": "チャーリー",
+   "nationality": [
+    "TH",
+    "GB"
+   ],
    "note": "",
-   "photoKey": "smtr25-CHARLIE",
+   "photoKey": "xtns-CHARLIE",
    "photoKeysByUnit": {
-    "smtr25": "smtr25-CHARLIE"
+    "xtns": "xtns-CHARLIE"
    },
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
-    "smtr25"
+    "xtns"
    ]
   },
   {
    "birthDate": "2007-08-03",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
+   "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
    "id": 91,
    "instagram": "smtr25_official",
    "nameEn": "KACHIN",
    "nameJa": "カチン",
+   "nationality": [
+    "TH"
+   ],
    "note": "",
    "photoKey": "smtr25-KACHIN",
    "photoKeysByUnit": {
@@ -1986,13 +2284,16 @@
   },
   {
    "birthDate": "2007-09-14",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
+   "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
    "id": 92,
    "instagram": "smtr25_official",
    "nameEn": "SADAHARU",
    "nameJa": "サダハル",
+   "nationality": [
+    "JP"
+   ],
    "note": "",
    "photoKey": "smtr25-SADAHARU",
    "photoKeysByUnit": {
@@ -2006,13 +2307,16 @@
   },
   {
    "birthDate": "2008-02-16",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
+   "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
    "id": 93,
    "instagram": "smtr25_official",
    "nameEn": "JAEWON",
    "nameJa": "ジェウォン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "smtr25-JAEWON",
    "photoKeysByUnit": {
@@ -2026,13 +2330,16 @@
   },
   {
    "birthDate": "2008-04-01",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
+   "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
    "id": 94,
    "instagram": "smtr25_official",
    "nameEn": "TATA",
    "nameJa": "タタ",
+   "nationality": [
+    "TH"
+   ],
    "note": "",
    "photoKey": "smtr25-TATA",
    "photoKeysByUnit": {
@@ -2046,13 +2353,16 @@
   },
   {
    "birthDate": "2008-11-19",
-   "description": "SMTR25として公式に公開されている練習生。デビューメンバーは未発表。",
+   "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
    "id": 95,
    "instagram": "smtr25_official",
    "nameEn": "WOOLIN",
    "nameJa": "ウリン",
+   "nationality": [
+    "KR"
+   ],
    "note": "",
    "photoKey": "smtr25-WOOLIN",
    "photoKeysByUnit": {
@@ -2065,6 +2375,27 @@
    ]
   },
   {
+   "birthDate": "",
+   "description": "XTNSの新メンバー。SMTR25の公開メンバーではなく、新メンバーとして合流してデビュー。誕生日と公式写真はまだ公開されていない。",
+   "groupKey": "xtns",
+   "groupLabel": "XTNS",
+   "id": 106,
+   "instagram": "",
+   "nameEn": "YEOUN",
+   "nameJa": "ヨウン",
+   "nationality": [],
+   "note": "XTNSの新メンバー。誕生日と公式写真は未公開。英語表記の綴りは公式未確認",
+   "photoKey": "xtns-YEOUN",
+   "photoKeysByUnit": {
+    "xtns": "xtns-YEOUN"
+   },
+   "sourceLabel": "SMTOWN公式X「XTNSデビュー発表」投稿",
+   "sourceUrl": "https://x.com/smtownglobal/status/2137367146237972979",
+   "units": [
+    "xtns"
+   ]
+  },
+  {
    "birthDate": "1997-10-28",
    "description": "WayVとNCT 127の元メンバー。中国出身のダンサーで、俳優としても活動する。",
    "groupKey": "wayv",
@@ -2073,6 +2404,9 @@
    "instagram": "wwiinn_7",
    "nameEn": "WINWIN",
    "nameJa": "ウィンウィン",
+   "nationality": [
+    "CN"
+   ],
    "note": "元メンバー。2026年7月9日にSMとの契約を終了し、すべてのNCT活動を終了",
    "photoKey": "wayv-WINWIN",
    "photoKeysByUnit": {
@@ -2095,6 +2429,9 @@
    "instagram": "sllollei",
    "nameEn": "SHOHEI",
    "nameJa": "ショウヘイ",
+   "nationality": [
+    "JP"
+   ],
    "note": "SMROOKIES出身の元練習生。2025年11月にSM C&Cと専属契約を締結",
    "photoKey": "shohei-SHOHEI",
    "photoKeysByUnit": {
@@ -18615,6 +18952,17 @@
    "url": "https://x.com/kwangya_seoul/status/2135178512340603105"
   },
   {
+   "category": "broadcast",
+   "date": "2026-12-22",
+   "groupLabel": "NCT WISH",
+   "id": 1938,
+   "note": "NCTzen WISH-JAPAN presents。ファンクラブサイト【PHOTO】で公開",
+   "origin": "user",
+   "timeText": "",
+   "title": "「YO-I-DON! アニマル運動会」ビハインドショット公開",
+   "url": "https://nctzenwish-japan.smtown-fc.jp/"
+  },
+  {
    "category": "concert",
    "date": "2026-12-23",
    "groupLabel": "SUPER JUNIOR",
@@ -18671,6 +19019,28 @@
   },
   {
    "category": "broadcast",
+   "date": "2026-12-23",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1937,
+   "note": "S2U JAPAN（ファンクラブ）限定公開",
+   "origin": "user",
+   "timeText": "",
+   "title": "ファンクラブ限定2026年ビハインドムービー公開",
+   "url": ""
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-23",
+   "groupLabel": "東方神起",
+   "id": 1944,
+   "note": "Bigeast（ファンクラブ）で更新",
+   "origin": "user",
+   "timeText": "",
+   "title": "『今月のQ&A』更新（チャンミンのムービー）",
+   "url": ""
+  },
+  {
+   "category": "broadcast",
    "date": "2026-12-24",
    "groupLabel": "BoA／東方神起／NCT 127／RIIZE／NCT WISH／Hearts2Hearts／XngHan&Xoul",
    "id": 18,
@@ -18679,6 +19049,17 @@
    "timeText": "16:30〜",
    "title": "2026 SBS歌謡大典 30th DAY1 生配信",
    "url": "https://www.asahi.com/and/pressrelease/17102916"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-24",
+   "groupLabel": "東方神起",
+   "id": 1941,
+   "note": "Bigeast（ファンクラブ）で公開。ユンホが＜26ピッタリチャレンジ＞に挑戦",
+   "origin": "user",
+   "timeText": "",
+   "title": "「東方神起のSHOWが無いッ！Vol.91」公開",
+   "url": ""
   },
   {
    "category": "lottery",
@@ -18778,6 +19159,61 @@
    "timeText": "",
    "title": "CHANYEOL Japan 2nd Mini Album『旅』MV撮影メイキングムービーVol.3公開",
    "url": "https://exo-l-japan.smtown-fc.jp/contents/message/article/2291"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-25",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1936,
+   "note": "S2U JAPAN（ファンクラブ）で公開",
+   "origin": "user",
+   "timeText": "",
+   "title": "クリスマススペシャルコンテンツ公開（メンバー同士でプレゼント選び）",
+   "url": ""
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-25",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1939,
+   "note": "S2U JAPAN ファンクラブ限定2026年ビハインドムービー",
+   "origin": "user",
+   "timeText": "",
+   "title": "『ICONIC HEART』MV撮影ビハインドムービー公開",
+   "url": ""
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-25",
+   "groupLabel": "NCT WISH",
+   "id": 1940,
+   "note": "NCTzen WISH-JAPAN（ファンクラブ）で公開",
+   "origin": "user",
+   "timeText": "",
+   "title": "クリスマススペシャルムービー到着",
+   "url": ""
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-25",
+   "groupLabel": "aespa",
+   "id": 1942,
+   "note": "MY-J（ファンクラブ）で公開",
+   "origin": "user",
+   "timeText": "",
+   "title": "手書きメッセージとセルフィー到着",
+   "url": ""
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-25",
+   "groupLabel": "NCT DREAM",
+   "id": 1943,
+   "note": "NCTzen DREAM-JAPAN（ファンクラブ）【MOVIE】で公開",
+   "origin": "user",
+   "timeText": "",
+   "title": "クリスマスランダムボイス公開",
+   "url": ""
   },
   {
    "category": "lottery",
@@ -18934,6 +19370,17 @@
    "url": "https://nctzendream-japan.smtown-fc.jp/contents/news/article/1280"
   },
   {
+   "category": "broadcast",
+   "date": "2026-12-27",
+   "groupLabel": "EXO",
+   "id": 1935,
+   "note": "EXO-L-JAPAN（ファンクラブ）で公開",
+   "origin": "user",
+   "timeText": "",
+   "title": "CHANYEOL Japan 2nd Mini Album『旅』MV撮影メイキングムービーVol.4公開",
+   "url": ""
+  },
+  {
    "category": "other",
    "date": "2026-12-28",
    "groupLabel": "RIIZE",
@@ -18954,6 +19401,17 @@
    "timeText": "21:00〜22:00",
    "title": "10th Anniversary NCT DREAM CLOSE TO YOU : LIVE 放送",
    "url": "https://otn.fujitv.co.jp/nctdream/"
+  },
+  {
+   "category": "other",
+   "date": "2026-12-28",
+   "groupLabel": "f(x)",
+   "id": 1948,
+   "note": "2026-12-28発表メモ。クリスマスに渋谷の大型電光掲示板でティーザー公開。「Solitary」「PWLT」、未公開曲「Dance」のタイトルが登場。発売日・価格・収録曲数は未発表のため、発表され次第リリース予定として登録し直す。出典：Kstyle／ライブドアニュース",
+   "origin": "user",
+   "timeText": "",
+   "title": "【メモ】クリスタル 初のソロフルアルバム『Solitary The First Album』発売予告（発売日未発表）",
+   "url": "https://news.livedoor.com/article/detail/33174657/"
   },
   {
    "category": "broadcast",
@@ -19209,6 +19667,17 @@
    "url": "https://notedaily.kr/p/1285/"
   },
   {
+   "category": "broadcast",
+   "date": "2027-01-07",
+   "groupLabel": "XTNS",
+   "id": 1946,
+   "note": "デビューシングル『RIDE』の先行ティザー映像（Starnews報道、2026年12月28日）",
+   "origin": "user",
+   "timeText": "",
+   "title": "XTNS『RIDE (Teaser)』先行公開",
+   "url": "https://www.starnewskorea.com/music/2026/12/28/2026122808103089888"
+  },
+  {
    "category": "concert",
    "date": "2027-01-08",
    "groupLabel": "EXO",
@@ -19460,6 +19929,28 @@
    "timeText": "23:59締切",
    "title": "NCT JNJM『Toxic Heart』サイン会第2回応募締切",
    "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
+  },
+  {
+   "category": "release",
+   "date": "2027-01-11",
+   "groupLabel": "XTNS",
+   "id": 1945,
+   "note": "デビュー作はファーストシングル『RIDE』（Starnews報道、2026年12月28日）。今朝の登録時の「デビューアルバム・タイトル未発表」から更新",
+   "origin": "user",
+   "timeText": "0:00",
+   "title": "XTNS デビューシングル『RIDE』リリース",
+   "url": "https://www.starnewskorea.com/music/2026/12/28/2026122808103089888"
+  },
+  {
+   "category": "release",
+   "date": "2027-01-11",
+   "groupLabel": "XTNS",
+   "id": 1947,
+   "note": "ユニバーサルミュージック ジャパンからリリース。アルバムタイトルは未発表（2026年12月28日発表）",
+   "origin": "official",
+   "timeText": "",
+   "title": "XTNS デビューアルバム リリース",
+   "url": "https://x.com/smtownglobal/status/2137367146237972979"
   },
   {
    "category": "deadline",
@@ -21948,7 +22439,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-27T23:41:12.800Z",
+ "generatedAt": "2026-12-28T12:18:24.834Z",
  "groups": [
   {
    "color": "#92400e",
@@ -22087,6 +22578,15 @@
    "colorDark": "#f5d0fe",
    "key": "smtr25",
    "label": "SMTR25"
+  },
+  {
+   "accent": "#06b6d4",
+   "accentDark": "#22d3ee",
+   "color": "#155e75",
+   "colorDark": "#67e8f9",
+   "key": "xtns",
+   "label": "XTNS",
+   "onColor": "#ffffff"
   },
   {
    "color": "#111827",
