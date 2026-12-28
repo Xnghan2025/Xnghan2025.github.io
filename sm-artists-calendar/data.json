@@ -19066,6 +19066,17 @@
    "url": "https://show-musiccore-jp.com/"
   },
   {
+   "category": "deadline",
+   "date": "2027-01-03",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1927,
+   "note": "CONCONTOWNツアーパッケージ（チケット＋ホテル宿泊＋限定参加記念品）申込締切／E.L.F-JAPAN最速先行と併せて申込可（同一公演の重複当選なし）",
+   "origin": "official",
+   "timeText": "23:59締切",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> CONCONTOWNツアーパッケージ申込締切",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
+  },
+  {
    "category": "release",
    "date": "2027-01-04",
    "groupLabel": "SUPER JUNIOR",
@@ -21816,6 +21827,50 @@
    "url": "https://smtown-official.jp/news/detail.php?nid=6zCjG3jHAC8="
   },
   {
+   "category": "concert",
+   "date": "2027-05-23",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1928,
+   "note": "福岡サンパレスホール（福岡）／開場18:00",
+   "origin": "official",
+   "timeText": "19:00開演",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> 福岡公演",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
+  },
+  {
+   "category": "concert",
+   "date": "2027-05-24",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1929,
+   "note": "福岡サンパレスホール（福岡）／開場18:00",
+   "origin": "official",
+   "timeText": "19:00開演",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> 福岡公演",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
+  },
+  {
+   "category": "concert",
+   "date": "2027-06-04",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1930,
+   "note": "愛知県芸術劇場 大ホール（愛知）／開場17:30",
+   "origin": "official",
+   "timeText": "18:30開演",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> 愛知公演",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
+  },
+  {
+   "category": "concert",
+   "date": "2027-06-05",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1931,
+   "note": "愛知県芸術劇場 大ホール（愛知）／開場17:00",
+   "origin": "official",
+   "timeText": "18:00開演",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> 愛知公演",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
+  },
+  {
    "category": "discharge",
    "date": "2027-06-07",
    "groupLabel": "NCT 127",
@@ -21858,9 +21913,42 @@
    "timeText": "",
    "title": "ユンホ ソロツアー アンコール公演（仁川）",
    "url": "https://www.instagram.com/p/Dg6X1S6kwUi/"
+  },
+  {
+   "category": "concert",
+   "date": "2027-06-27",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1932,
+   "note": "グランキューブ大阪（大阪）／開場17:30",
+   "origin": "official",
+   "timeText": "18:30開演",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> 大阪公演",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
+  },
+  {
+   "category": "concert",
+   "date": "2027-06-28",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1933,
+   "note": "グランキューブ大阪（大阪）／開場18:00",
+   "origin": "official",
+   "timeText": "19:00開演",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> 大阪公演",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
+  },
+  {
+   "category": "concert",
+   "date": "2027-07-03",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1934,
+   "note": "LINE CUBE SHIBUYA（東京）／開場17:30",
+   "origin": "official",
+   "timeText": "18:30開演",
+   "title": "SUPER JUNIOR-83z LIVE TOUR <83> 東京公演",
+   "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-27T08:44:01.923Z",
+ "generatedAt": "2026-12-27T23:41:12.800Z",
  "groups": [
   {
    "color": "#92400e",
