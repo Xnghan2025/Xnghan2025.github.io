@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:20:00+09:00",
+  "updatedAt": "2026-12-29T08:20:00+09:00",
   "events": [
     {
       "slug": "2025-06-09-solo-debut-announced",
@@ -1061,6 +1061,17 @@
       "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41822"
     },
     {
+      "slug": "2026-12-24-sbs-gayo-daejeon-day1",
+      "date": "2026-12-24",
+      "timeText": "レッドカーペット13:30〜／本公演16:30〜",
+      "category": "schedule",
+      "title": "『2026 SBS歌謡大典 30th』DAY1出演",
+      "detail": "DAY1に出演し『Glow』を披露。U-NEXTで独占生配信された。",
+      "venue": "KINTEX（高陽・一山）",
+      "sourceLabel": "U-NEXT公式発表",
+      "sourceUrl": "https://www.asahi.com/and/pressrelease/17102916"
+    },
+    {
       "slug": "2026-12-27-applemusic-omamori",
       "date": "2026-12-27",
       "timeText": "14:20〜",
@@ -1149,6 +1160,17 @@
       "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
     },
     {
+      "slug": "2027-02-06-tv-asahi-dream-festival-cs-special",
+      "date": "2027-02-06",
+      "timeText": "12:00〜",
+      "category": "content",
+      "title": "テレビ朝日ドリームフェスティバル2026 特別版 放送（CSテレ朝チャンネル1）",
+      "detail": "XngHan&Xoulは11月22日に出演。3日間のステージと舞台裏映像を収めた特別版を放送。全ての演目が放送されるわけではありません。",
+      "venue": "テレビ朝日",
+      "sourceLabel": "テレビ朝日（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000576.000030888.html"
+    },
+    {
       "slug": "2027-02-07-dream-festival-cs",
       "date": "2027-02-07",
       "timeText": "12:00〜",
@@ -1158,6 +1180,28 @@
       "venue": "CSテレ朝チャンネル1",
       "sourceLabel": "産経ニュース",
       "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
+    },
+    {
+      "slug": "2027-02-07-tv-asahi-dream-festival-cs-special",
+      "date": "2027-02-07",
+      "timeText": "12:00〜",
+      "category": "content",
+      "title": "テレビ朝日ドリームフェスティバル2026 特別版 放送（CSテレ朝チャンネル1）",
+      "detail": "XngHan&Xoulは11月22日に出演。3日間のステージと舞台裏映像を収めた特別版を放送。全ての演目が放送されるわけではありません。",
+      "venue": "テレビ朝日",
+      "sourceLabel": "テレビ朝日（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000576.000030888.html"
+    },
+    {
+      "slug": "2027-02-15-sbs-gayo-unext-catchup-deadline",
+      "date": "2027-02-15",
+      "timeText": "23:59締切",
+      "category": "deadline",
+      "title": "『2026 SBS歌謡大典 30th』U-NEXT見逃し配信終了",
+      "detail": "U-NEXTの見逃し配信は2027年2月15日23:59まで。",
+      "venue": "オンライン",
+      "sourceLabel": "U-NEXT配信案内",
+      "sourceUrl": "https://news.jp/i/1501708446389747796"
     },
     {
       "slug": "2027-02-15-unext-sbs-deadline",

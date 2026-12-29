@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-29",
   "note": "公式X @xnghan_official / @xnghan_jp の投稿アーカイブ。投稿日ごとにカレンダーへ表示されます。Xのログイン壁のため過去投稿の全件取得はできておらず、確認できた投稿から順次追加します。全件はページ内の埋め込みタイムラインから遡れます。",
   "posts": [
     {
@@ -168,6 +168,54 @@
       "venue": "",
       "sourceLabel": "公式X @xnghan_jp",
       "sourceUrl": "https://x.com/xnghan_jp/status/2133487383517728804",
+      "eventSlug": ""
+    },
+    {
+      "slug": "x-2136060516474319053",
+      "date": "2026-12-24",
+      "timeText": "21:06",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_official",
+      "detail": "「2026 SBS歌謡大典」出演への感謝を投稿（応援してくれたファンへのメッセージ）",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_official",
+      "sourceUrl": "https://x.com/XngHan_official/status/2136060516474319053",
+      "eventSlug": ""
+    },
+    {
+      "slug": "x-2136114694670741821",
+      "date": "2026-12-25",
+      "timeText": "00:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_jp",
+      "detail": "Omoinotake『幾億光年』のカバー動画をクリスマスに公開（YouTubeリンク付き）",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_jp",
+      "sourceUrl": "https://x.com/XngHan_jp/status/2136114694670741821",
+      "eventSlug": ""
+    },
+    {
+      "slug": "x-2136114747561754813",
+      "date": "2026-12-25",
+      "timeText": "00:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_official",
+      "detail": "Omoinotake『幾億光年』のカバー動画をクリスマスに公開",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_official",
+      "sourceUrl": "https://x.com/XngHan_official/status/2136114747561754813",
+      "eventSlug": ""
+    },
+    {
+      "slug": "x-2136266253583671698",
+      "date": "2026-12-25",
+      "timeText": "10:00",
+      "category": "xpost",
+      "title": "公式X投稿 @xnghan_jp",
+      "detail": "『幾億光年』を聴いたかファンに呼びかけ、2027年も一緒に過ごそうと投稿",
+      "venue": "",
+      "sourceLabel": "公式X @xnghan_jp",
+      "sourceUrl": "https://x.com/XngHan_jp/status/2136266253583671698",
       "eventSlug": ""
     }
   ]
