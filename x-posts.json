@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "note": "公式X @xnghan_official / @xnghan_jp の投稿アーカイブ。投稿日ごとにカレンダーへ表示されます。Xのログイン壁のため過去投稿の全件取得はできておらず、確認できた投稿から順次追加します。全件はページ内の埋め込みタイムラインから遡れます。",
   "posts": [
     {
@@ -217,6 +217,30 @@
       "sourceLabel": "公式X @xnghan_jp",
       "sourceUrl": "https://x.com/XngHan_jp/status/2136266253583671698",
       "eventSlug": ""
+    },
+    {
+      "slug": "x-2138147686234857832",
+      "date": "2026-12-30",
+      "timeText": "14:38",
+      "category": "xpost",
+      "title": "SBS PHOTO公式X投稿 @SBSNOW_PHOTO",
+      "detail": "SBS PHOTO公式「[SBS 현장사진]」— 2026 SBS歌謡大典（12月24日）XngHan&Xoul「Glow」ステージの現場写真4枚を公開",
+      "venue": "",
+      "sourceLabel": "SBS PHOTO公式X @SBSNOW_PHOTO",
+      "sourceUrl": "https://x.com/SBSNOW_PHOTO/status/2138147686234857832",
+      "eventSlug": "2026-12-24-sbs-gayo-daejeon"
+    },
+    {
+      "slug": "x-2138147689577738395",
+      "date": "2026-12-30",
+      "timeText": "",
+      "category": "xpost",
+      "title": "SBS PHOTO公式X投稿 @SBSNOW_PHOTO",
+      "detail": "SBS PHOTO公式「[SBS 현장사진]」続き — 2026 SBS歌謡大典 XngHan&Xoulの現場写真2枚を追加公開（同じ写真セット）",
+      "venue": "",
+      "sourceLabel": "SBS PHOTO公式X @SBSNOW_PHOTO",
+      "sourceUrl": "https://x.com/SBSNOW_PHOTO/status/2138147689577738395",
+      "eventSlug": "2026-12-24-sbs-gayo-daejeon"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:20:00+09:00",
+  "updatedAt": "2026-12-30T19:14:39+09:00",
   "events": [
     {
       "slug": "2025-06-09-solo-debut-announced",
@@ -34,10 +34,10 @@
       "sourceLabel": "活動まとめ",
       "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465",
       "xPostUrls": [
-        "https://x.com/xnghan_official/status/1942599598322901125",
-        "https://x.com/xnghan_official/status/1948035389694111823",
-        "https://x.com/xnghan_official/status/1948035518601806005",
-        "https://x.com/xnghan_official/status/1948035523903389838"
+        "https://x.com/XngHan_official/status/1942599598322901125",
+        "https://x.com/XngHan_official/status/1948035389694111823",
+        "https://x.com/XngHan_official/status/1948035518601806005",
+        "https://x.com/XngHan_official/status/1948035523903389838"
       ]
     },
     {
@@ -106,7 +106,7 @@
       "sourceLabel": "MK",
       "sourceUrl": "https://www.mk.co.kr/en/musics/11439691",
       "xPostUrls": [
-        "https://x.com/xnghan_jp/status/1950844110279242129"
+        "https://x.com/XngHan_jp/status/1950844110279242129"
       ]
     },
     {
@@ -384,7 +384,7 @@
       "sourceLabel": "活動まとめ",
       "sourceUrl": "https://moai.page/blog/wcs.damin/ja/465",
       "xPostUrls": [
-        "https://x.com/xnghan_official/status/2043343407729582137"
+        "https://x.com/XngHan_official/status/2043343407729582137"
       ]
     },
     {
@@ -453,7 +453,7 @@
       "sourceLabel": "Wikipedia",
       "sourceUrl": "https://ja.wikipedia.org/wiki/Glow_(XngHan%26Xoul%E3%81%AE%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)",
       "xPostUrls": [
-        "https://x.com/xnghan_jp/status/2056978351324053967"
+        "https://x.com/XngHan_jp/status/2056978351324053967"
       ]
     },
     {
@@ -624,7 +624,7 @@
       "sourceLabel": "日本公式X",
       "sourceUrl": "https://x.com/XngHan_jp/status/2089204320504107373",
       "xPostUrls": [
-        "https://x.com/xnghan_jp/status/2089204320504107373"
+        "https://x.com/XngHan_jp/status/2089204320504107373"
       ]
     },
     {
@@ -672,7 +672,7 @@
       "sourceUrl": "https://www.xnghan-official.jp/live/",
       "xPostUrls": [
         "https://x.com/XngHan_official/status/2106719940984369518",
-        "https://x.com/xnghan_official/status/2133185674866196728"
+        "https://x.com/XngHan_official/status/2133185674866196728"
       ]
     },
     {
@@ -1017,17 +1017,6 @@
       "sourceUrl": "https://www.sankei.com/pressrelease/prtimes/NEU43P6OWFII3M5L7VPE36E6Z4/"
     },
     {
-      "slug": "xnghan-kwangya-seoul-md-2026-12-22",
-      "date": "2026-12-22",
-      "timeText": "10:30〜20:00 (KST)",
-      "category": "md",
-      "title": "XngHan x KWANGYA@SEOUL MD 販売開始",
-      "detail": "ウォームホールトンネルとXngHanキャラクターのコラボMD。KWANGYA@SEOUL店舗のみ、店舗オープン時から販売。終了日・価格は投稿に記載なし。",
-      "venue": "KWANGYA@SEOUL",
-      "sourceLabel": "KWANGYA@SEOUL 公式X",
-      "sourceUrl": "https://x.com/kwangya_seoul/status/2135178512340603105"
-    },
-    {
       "slug": "2026-12-23-oxol-ing-md-shipping",
       "date": "2026-12-23",
       "timeText": "",
@@ -1055,10 +1044,14 @@
       "timeText": "レッドカーペット13:30〜／本公演16:30〜",
       "category": "schedule",
       "title": "2026 SBS歌謡大典 DAY1 出演",
-      "detail": "DAY1出演。「Glow」を披露。日本ではU-NEXTで独占生配信（見逃しは2027年2月15日23:59まで）。",
+      "detail": "DAY1出演。「Glow」を披露。日本ではU-NEXTで独占生配信（見逃しは2027年2月15日23:59まで）。 当日の「Glow」ステージの現場写真が、SBS PHOTO公式X（@SBSNOW_PHOTO）で12月30日に公開された（写真6枚、予定カードの𝕏ボタンから表示）。",
       "venue": "KINTEX（高陽・一山）",
       "sourceLabel": "Weverse公式",
-      "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41822"
+      "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41822",
+      "xPostUrls": [
+        "https://x.com/SBSNOW_PHOTO/status/2138147686234857832",
+        "https://x.com/SBSNOW_PHOTO/status/2138147689577738395"
+      ]
     },
     {
       "slug": "2026-12-24-sbs-gayo-daejeon-day1",
@@ -1110,7 +1103,7 @@
       "timeText": "19:00〜",
       "category": "schedule",
       "title": "『Glow』ビデオ通話イベント（APPLE MUSIC）",
-      "detail": "抽選30名。XngHanと1対1のビデオ通話（KakaoTalk FaceTalk）。対象商品は『Glow』Adventure Part 2 Ver.。応募は12月20日17:59締切（入金確認時間基準）、当選発表は12月21日11:00以降。",
+      "detail": "抽選30名。XngHanと1対1のビデオ通話（KakaoTalk FaceTalk）。対象商品は『Glow』Adventure Part 2 Ver.。",
       "venue": "オンライン（APPLE MUSIC）",
       "sourceLabel": "Weverse公式",
       "sourceUrl": "https://weverse.io/xnghanandxoul/notice/41951"
@@ -1127,6 +1120,28 @@
       "sourceUrl": "https://www.hanteonews.com/en/article/94298"
     },
     {
+      "slug": "2026-12-31-hanteo-2nd-voting-start",
+      "date": "2026-12-31",
+      "timeText": "11:00開始",
+      "category": "deadline",
+      "title": "Hanteo Music Awards 2026 2次投票開始",
+      "detail": "Hanteo Music Awards 2026、Emerging Artist部門の2次投票が開始。1次投票とは別集計で、2次はスコアの60％を占める（1次は40％）。1次で投票していても2次で改めて投票が必要。投票はWhosfan・Mnet Plus・coogoong。締切は2027年1月14日23:59。",
+      "venue": "オンライン",
+      "sourceLabel": "Hanteo News",
+      "sourceUrl": "https://www.hanteonews.com/en/article/94298"
+    },
+    {
+      "slug": "2027-01-14-hanteo-2nd-voting-deadline",
+      "date": "2027-01-14",
+      "timeText": "23:59締切",
+      "category": "deadline",
+      "title": "Hanteo Music Awards 2026 2次投票締切",
+      "detail": "Hanteo Music Awards 2026、Emerging Artist部門の2次投票締切。2次投票はスコアの60％（1次は40％）で、1次とは別集計。投票はWhosfan・Mnet Plus・coogoong。",
+      "venue": "オンライン",
+      "sourceLabel": "Hanteo News",
+      "sourceUrl": "https://www.hanteonews.com/en/article/94298"
+    },
+    {
       "slug": "2027-01-14-hanteo-voting-final-deadline",
       "date": "2027-01-14",
       "timeText": "23:59締切",
@@ -1138,6 +1153,17 @@
       "sourceUrl": "https://www.hanteonews.com/en/article/94298"
     },
     {
+      "slug": "2027-01-25-hanteo-winners-announced",
+      "date": "2027-01-25",
+      "timeText": "12:00",
+      "category": "content",
+      "title": "第34回 Hanteo Music Awards 2026 受賞者発表",
+      "detail": "Emerging Artist部門にノミネート。受賞者は12:00に発表。",
+      "venue": "オンライン",
+      "sourceLabel": "Whosfan公式",
+      "sourceUrl": "https://whosfan.com/contents/6b17528405539e4a363dfd7c"
+    },
+    {
       "slug": "2027-01-29-hanteo-music-awards",
       "date": "2027-01-29",
       "timeText": "",
@@ -1145,8 +1171,8 @@
       "title": "第34回 Hanteo Music Awards 2026",
       "detail": "Emerging Artist部門にノミネート。出演は未発表。",
       "venue": "KINTEX（高陽・一山）",
-      "sourceLabel": "活動まとめ",
-      "sourceUrl": "https://inmusicblog.com/k-pop/hanteo-music-awards-2026-nominations/"
+      "sourceLabel": "Hanteo公式",
+      "sourceUrl": "https://awards.hanteo.com/?l=en&m=false"
     },
     {
       "slug": "2027-02-06-dream-festival-cs",
@@ -1200,8 +1226,8 @@
       "title": "『2026 SBS歌謡大典 30th』U-NEXT見逃し配信終了",
       "detail": "U-NEXTの見逃し配信は2027年2月15日23:59まで。",
       "venue": "オンライン",
-      "sourceLabel": "U-NEXT配信案内",
-      "sourceUrl": "https://news.jp/i/1501708446389747796"
+      "sourceLabel": "Kstyle",
+      "sourceUrl": "https://kstyle.com/article.ksn?articleNo=2287194"
     },
     {
       "slug": "2027-02-15-unext-sbs-deadline",
@@ -1213,6 +1239,17 @@
       "venue": "U-NEXT",
       "sourceLabel": "Kstyle",
       "sourceUrl": "https://kstyle.com/article.ksn?articleNo=2287194"
+    },
+    {
+      "slug": "xnghan-kwangya-seoul-md-2026-12-22",
+      "date": "2026-12-22",
+      "timeText": "10:30〜20:00 (KST)",
+      "category": "md",
+      "title": "XngHan x KWANGYA@SEOUL MD 販売開始",
+      "detail": "ウォームホールトンネルとXngHanキャラクターのコラボMD。KWANGYA@SEOUL店舗のみ、店舗オープン時から販売。終了日・価格は投稿に記載なし。",
+      "venue": "KWANGYA@SEOUL",
+      "sourceLabel": "KWANGYA@SEOUL 公式X",
+      "sourceUrl": "https://x.com/kwangya_seoul/status/2135178512340603105"
     }
   ]
 }
