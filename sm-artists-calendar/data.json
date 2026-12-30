@@ -1,6 +1,7 @@
 {
  "artists": [
   {
+   "agency": "",
    "birthDate": "1979-10-10",
    "description": "H.O.T.出身のソロシンガー。SMの理事も務める大先輩。",
    "groupKey": "kangta",
@@ -17,6 +18,7 @@
    "photoKeysByUnit": {
     "kangta": "kangta-KANGTA"
    },
+   "sns": [],
    "sourceLabel": "オリコン プロフィール",
    "sourceUrl": "https://www.oricon.co.jp/prof/277256/",
    "units": [
@@ -24,6 +26,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1986-02-06",
    "description": "東方神起のリーダー。キレのあるダンスと情熱的なステージが魅力。",
    "groupKey": "tvxq",
@@ -40,6 +43,7 @@
    "photoKeysByUnit": {
     "tvxq": "tvxq-U-KNOW"
    },
+   "sns": [],
    "sourceLabel": "東方神起プロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/tohoshinki-members-profile-2026",
    "units": [
@@ -47,6 +51,7 @@
    ]
   },
   {
+   "agency": "BApal Entertainment",
    "birthDate": "1986-11-05",
    "description": "アジアの歌姫。2000年デビュー、日本でも長年トップを走るソロアーティスト。",
    "groupKey": "boa",
@@ -58,11 +63,28 @@
    "nationality": [
     "KR"
    ],
-   "note": "2025年12月31日にSMとの契約終了後も収録",
+   "note": "2025年12月31日にSMとの契約終了",
    "photoKey": "boa-BoA",
    "photoKeysByUnit": {
     "boa": "boa-BoA"
    },
+   "sns": [
+    {
+     "label": "X @boakwon",
+     "platform": "X",
+     "url": "https://x.com/boakwon"
+    },
+    {
+     "label": "TikTok @boa_kwon",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@boa_kwon"
+    },
+    {
+     "label": "YouTube @BApalent",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@BApalent"
+    }
+   ],
    "sourceLabel": "オリコン プロフィール",
    "sourceUrl": "https://www.oricon.co.jp/prof/270150/",
    "units": [
@@ -70,6 +92,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1988-02-18",
    "description": "東方神起のメインボーカル。高音の伸びと知的なトークが魅力。",
    "groupKey": "tvxq",
@@ -86,6 +109,7 @@
    "photoKeysByUnit": {
     "tvxq": "tvxq-MAX CHANGMIN"
    },
+   "sns": [],
    "sourceLabel": "東方神起プロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/tohoshinki-members-profile-2026",
    "units": [
@@ -93,6 +117,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1983-07-01",
    "description": "SUPER JUNIORのリーダー。MCとしても活躍する「特様」。",
    "groupKey": "superjunior",
@@ -109,6 +134,7 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-LEETEUK"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -116,6 +142,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1983-07-10",
    "description": "宇宙大スター。バラエティでも大活躍のムードメーカー。",
    "groupKey": "superjunior",
@@ -132,6 +159,7 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-HEECHUL"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -139,6 +167,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1984-08-24",
    "description": "SUPER JUNIORのメインボーカル。情感豊かな歌声でソロ活動も。",
    "groupKey": "superjunior",
@@ -155,6 +184,7 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-YESUNG"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -162,6 +192,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1985-09-28",
    "description": "ダンスとバラエティの達人。演出・映像制作も手がける。",
    "groupKey": "superjunior",
@@ -178,6 +209,7 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-SHINDONG"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -185,6 +217,7 @@
    ]
   },
   {
+   "agency": "ODE Entertainment",
    "birthDate": "1986-04-04",
    "description": "メインダンサー。SUPER JUNIOR-D&Eとしても活動。",
    "groupKey": "superjunior",
@@ -196,11 +229,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2023年にSMとの契約終了",
    "photoKey": "superjunior-EUNHYUK",
    "photoKeysByUnit": {
     "superjunior": "superjunior-EUNHYUK"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -208,6 +242,7 @@
    ]
   },
   {
+   "agency": "ODE Entertainment",
    "birthDate": "1986-10-15",
    "description": "作詞作曲も手がけるビジュアル担当。D&Eとしても活動。",
    "groupKey": "superjunior",
@@ -219,11 +254,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2023年にSMとの契約終了",
    "photoKey": "superjunior-DONGHAE",
    "photoKeysByUnit": {
     "superjunior": "superjunior-DONGHAE"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -231,6 +267,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1987-02-10",
    "description": "俳優としても活躍。端正なルックスと紳士的な佇まい。",
    "groupKey": "superjunior",
@@ -247,6 +284,7 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-SIWON"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -254,6 +292,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1987-06-21",
    "description": "メインボーカル。ミュージカルでも活躍する歌声の持ち主。",
    "groupKey": "superjunior",
@@ -270,6 +309,7 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-RYEOWOOK"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -277,6 +317,7 @@
    ]
   },
   {
+   "agency": "Antenna",
    "birthDate": "1988-02-03",
    "description": "メインボーカルでマンネ。バラードの貴公子、ソロ活動も活発。",
    "groupKey": "superjunior",
@@ -288,11 +329,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2023年にSMとの契約終了",
    "photoKey": "superjunior-KYUHYUN",
    "photoKeysByUnit": {
     "superjunior": "superjunior-KYUHYUN"
    },
+   "sns": [],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -300,6 +342,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1989-03-09",
    "description": "少女時代のリーダーでメインボーカル。ソロでも絶大な人気。",
    "groupKey": "snsd",
@@ -316,6 +359,7 @@
    "photoKeysByUnit": {
     "snsd": "snsd-TAEYEON"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -323,6 +367,7 @@
    ]
   },
   {
+   "agency": "A2O Entertainment",
    "birthDate": "1989-05-15",
    "description": "明るい笑顔と安定した歌声。バラエティでも人気。",
    "groupKey": "snsd",
@@ -334,11 +379,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2023年にSMとの契約終了",
    "photoKey": "snsd-SUNNY",
    "photoKeysByUnit": {
     "snsd": "snsd-SUNNY"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -346,6 +392,7 @@
    ]
   },
   {
+   "agency": "Pacific Music Group",
    "birthDate": "1989-08-01",
    "description": "アメリカ出身。パワフルな歌声と明るいキャラクター。",
    "groupKey": "snsd",
@@ -357,11 +404,12 @@
    "nationality": [
     "US"
    ],
-   "note": "",
+   "note": "2017年にSMとの契約終了",
    "photoKey": "snsd-TIFFANY",
    "photoKeysByUnit": {
     "snsd": "snsd-TIFFANY"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -369,6 +417,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1989-09-22",
    "description": "少女時代のダンスクイーン。DJ HYOとしても活動。",
    "groupKey": "snsd",
@@ -385,6 +434,7 @@
    "photoKeysByUnit": {
     "snsd": "snsd-HYOYEON"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -392,6 +442,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1989-12-05",
    "description": "女優としても活躍。健康的な魅力とダンスが持ち味。",
    "groupKey": "snsd",
@@ -403,11 +454,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2026年にSMとの契約終了",
    "photoKey": "snsd-YURI",
    "photoKeysByUnit": {
     "snsd": "snsd-YURI"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -415,6 +467,7 @@
    ]
   },
   {
+   "agency": "Saram Entertainment",
    "birthDate": "1990-02-10",
    "description": "日本語も堪能な女優。モデルとしても活躍。",
    "groupKey": "snsd",
@@ -426,11 +479,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2017年にSMとの契約終了",
    "photoKey": "snsd-SOOYOUNG",
    "photoKeysByUnit": {
     "snsd": "snsd-SOOYOUNG"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -438,6 +492,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1990-05-30",
    "description": "少女時代のセンター。女優として数々の主演作を持つ。",
    "groupKey": "snsd",
@@ -454,6 +509,7 @@
    "photoKeysByUnit": {
     "snsd": "snsd-YOONA"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -461,6 +517,7 @@
    ]
   },
   {
+   "agency": "KKUM ENT",
    "birthDate": "1991-06-28",
    "description": "マンネでメインボーカル。ミュージカル・ドラマでも活躍。",
    "groupKey": "snsd",
@@ -472,11 +529,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2017年にSMとの契約終了",
    "photoKey": "snsd-SEOHYUN",
    "photoKeysByUnit": {
     "snsd": "snsd-SEOHYUN"
    },
+   "sns": [],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -484,6 +542,7 @@
    ]
   },
   {
+   "agency": "Griffin Entertainment",
    "birthDate": "1989-12-14",
    "description": "SHINeeのリーダー。温かく柔らかい歌声の持ち主。",
    "groupKey": "shinee",
@@ -495,11 +554,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2024年にSMとの契約終了",
    "photoKey": "shinee-ONEW",
    "photoKeysByUnit": {
     "shinee": "shinee-ONEW"
    },
+   "sns": [],
    "sourceLabel": "SHINeeプロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/shinee-members-profile-2026",
    "units": [
@@ -507,6 +567,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1991-09-23",
    "description": "ラップ・ダンス・ファッションまでこなす万能型。日本語も堪能。",
    "groupKey": "shinee",
@@ -523,6 +584,7 @@
    "photoKeysByUnit": {
     "shinee": "shinee-KEY"
    },
+   "sns": [],
    "sourceLabel": "SHINeeプロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/shinee-members-profile-2026",
    "units": [
@@ -530,6 +592,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1990-04-08",
    "description": "SHINeeのメインボーカル。作詞作曲も手がけた、永遠のメンバー。",
    "groupKey": "shinee",
@@ -546,6 +609,7 @@
    "photoKeysByUnit": {
     "shinee": "shinee-JONGHYUN"
    },
+   "sns": [],
    "sourceLabel": "SHINee日本公式プロフィール",
    "sourceUrl": "https://shinee.jp/profile/",
    "units": [
@@ -553,6 +617,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1991-12-09",
    "description": "スポーツ万能で俳優としても活躍。情熱的な「炎のカリスマ」。",
    "groupKey": "shinee",
@@ -569,6 +634,7 @@
    "photoKeysByUnit": {
     "shinee": "shinee-MINHO"
    },
+   "sns": [],
    "sourceLabel": "SHINeeプロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/shinee-members-profile-2026",
    "units": [
@@ -576,6 +642,7 @@
    ]
   },
   {
+   "agency": "Galaxy Corporation",
    "birthDate": "1993-07-18",
    "description": "マンネでメインダンサー。ソロでも唯一無二の世界観を築く。",
    "groupKey": "shinee",
@@ -587,11 +654,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2024年にSMとの契約終了",
    "photoKey": "shinee-TAEMIN",
    "photoKeysByUnit": {
     "shinee": "shinee-TAEMIN"
    },
+   "sns": [],
    "sourceLabel": "SHINeeプロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/shinee-members-profile-2026",
    "units": [
@@ -599,6 +667,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1990-03-26",
    "description": "EXOの最年長。童顔とパワフルなダンスのギャップが魅力。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
@@ -615,6 +684,7 @@
    "photoKeysByUnit": {
     "exo": "exo-XIUMIN"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -622,6 +692,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1991-05-22",
    "description": "EXOのリーダー。ミュージカル・ドラマでも活躍。",
    "groupKey": "exo",
@@ -638,6 +709,7 @@
    "photoKeysByUnit": {
     "exo": "exo-SUHO"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -645,22 +717,24 @@
    ]
   },
   {
+   "agency": "Victoria Studio",
    "birthDate": "1987-02-02",
    "description": "f(x)のリーダーでメインダンサー。中国出身、女優としても活躍。",
    "groupKey": "fx",
    "groupLabel": "f(x)",
    "id": 98,
-   "instagram": "fx.official",
+   "instagram": "victoria02_02",
    "nameEn": "VICTORIA",
    "nameJa": "ビクトリア",
    "nationality": [
     "CN"
    ],
-   "note": "2021年にSMとの契約終了後も収録",
+   "note": "2021年にSMとの契約終了",
    "photoKey": "fx-VICTORIA",
    "photoKeysByUnit": {
     "fx": "fx-VICTORIA"
    },
+   "sns": [],
    "sourceLabel": "KBS WORLD f(x)プロフィール",
    "sourceUrl": "http://world.kbs.co.kr/service/contents_view.htm?lang=e&menu_cate=artist&id=&board_seq=234238&page=135",
    "units": [
@@ -668,6 +742,7 @@
    ]
   },
   {
+   "agency": "Steel Wool Entertainment",
    "birthDate": "1992-09-18",
    "description": "アメリカ出身のメインラッパー。ボーイッシュな魅力と明るい性格。",
    "groupKey": "fx",
@@ -679,11 +754,28 @@
    "nationality": [
     "US"
    ],
-   "note": "2019年にSMとの契約終了後も収録",
+   "note": "2019年にSMとの契約終了",
    "photoKey": "fx-AMBER",
    "photoKeysByUnit": {
     "fx": "fx-AMBER"
    },
+   "sns": [
+    {
+     "label": "X @amberliu",
+     "platform": "X",
+     "url": "https://x.com/amberliu"
+    },
+    {
+     "label": "TikTok @amberliu",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@amberliu"
+    },
+    {
+     "label": "YouTube @amberliuofficial",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@amberliuofficial"
+    }
+   ],
    "sourceLabel": "KBS WORLD f(x)プロフィール",
    "sourceUrl": "http://world.kbs.co.kr/service/contents_view.htm?lang=e&menu_cate=artist&id=&board_seq=234238&page=135",
    "units": [
@@ -691,6 +783,7 @@
    ]
   },
   {
+   "agency": "Grida Entertainment",
    "birthDate": "1993-08-12",
    "description": "f(x)のメインボーカル。ミュージカルでも活躍する歌唱力。",
    "groupKey": "fx",
@@ -702,11 +795,18 @@
    "nationality": [
     "KR"
    ],
-   "note": "2019年にSMとの契約終了後も収録",
+   "note": "2019年にSMとの契約終了",
    "photoKey": "fx-LUNA",
    "photoKeysByUnit": {
     "fx": "fx-LUNA"
    },
+   "sns": [
+    {
+     "label": "YouTube Luna's Alphabet",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UC06v2Mqte9cfn-3SMwpvFUA"
+    }
+   ],
    "sourceLabel": "KBS WORLD f(x)プロフィール",
    "sourceUrl": "http://world.kbs.co.kr/service/contents_view.htm?lang=e&menu_cate=artist&id=&board_seq=234238&page=135",
    "units": [
@@ -714,6 +814,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1994-03-29",
    "description": "f(x)のビジュアル担当。子役出身で女優としても活躍した、永遠のメンバー。",
    "groupKey": "fx",
@@ -730,6 +831,7 @@
    "photoKeysByUnit": {
     "fx": "fx-SULLI"
    },
+   "sns": [],
    "sourceLabel": "KBS WORLD f(x)プロフィール",
    "sourceUrl": "http://world.kbs.co.kr/service/contents_view.htm?lang=e&menu_cate=artist&id=&board_seq=234238&page=135",
    "units": [
@@ -737,6 +839,7 @@
    ]
   },
   {
+   "agency": "BANA (Beasts And Natives Alike)",
    "birthDate": "1994-10-24",
    "description": "アメリカ出身でセンター。少女時代ジェシカの妹、女優としても活躍。",
    "groupKey": "fx",
@@ -748,11 +851,12 @@
    "nationality": [
     "US"
    ],
-   "note": "2020年にSMとの契約終了後も収録",
+   "note": "2020年にSMとの契約終了",
    "photoKey": "fx-KRYSTAL",
    "photoKeysByUnit": {
     "fx": "fx-KRYSTAL"
    },
+   "sns": [],
    "sourceLabel": "KBS WORLD f(x)プロフィール",
    "sourceUrl": "http://world.kbs.co.kr/service/contents_view.htm?lang=e&menu_cate=artist&id=&board_seq=234238&page=135",
    "units": [
@@ -760,6 +864,7 @@
    ]
   },
   {
+   "agency": "Chromosome Entertainment Group",
    "birthDate": "1991-10-07",
    "description": "中国出身のメインダンサー。ソロ・プロデューサーとしても活動。",
    "groupKey": "exo",
@@ -771,11 +876,12 @@
    "nationality": [
     "CN"
    ],
-   "note": "",
+   "note": "2022年にSMとの契約終了",
    "photoKey": "exo-LAY",
    "photoKeysByUnit": {
     "exo": "exo-LAY"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -783,6 +889,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1992-05-06",
    "description": "メインボーカル。ソロでもミリオンセラーを記録する人気。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
@@ -799,6 +906,7 @@
    "photoKeysByUnit": {
     "exo": "exo-BAEKHYUN"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -806,6 +914,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1992-09-21",
    "description": "メインボーカル。高音の美しさで知られる歌唱力。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
@@ -822,6 +931,7 @@
    "photoKeysByUnit": {
     "exo": "exo-CHEN"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -829,6 +939,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1992-11-27",
    "description": "ラッパーで作詞作曲も。ギターやドラムもこなす音楽家。",
    "groupKey": "exo",
@@ -845,6 +956,7 @@
    "photoKeysByUnit": {
     "exo": "exo-CHANYEOL"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -852,6 +964,7 @@
    ]
   },
   {
+   "agency": "Blitzway Entertainment",
    "birthDate": "1993-01-12",
    "description": "メインボーカルで俳優としても高く評価される演技派。",
    "groupKey": "exo",
@@ -863,11 +976,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "ド・ギョンス",
+   "note": "ド・ギョンス。2023年にSMとの契約終了",
    "photoKey": "exo-D.O.",
    "photoKeysByUnit": {
     "exo": "exo-D.O."
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -875,6 +989,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1994-01-14",
    "description": "メインダンサー。圧倒的な表現力で「ダンスの神」と称される。",
    "groupKey": "exo",
@@ -891,6 +1006,7 @@
    "photoKeysByUnit": {
     "exo": "exo-KAI"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -898,6 +1014,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1994-04-12",
    "description": "EXOのマンネ。モデル・俳優としても活躍。",
    "groupKey": "exo",
@@ -914,6 +1031,7 @@
    "photoKeysByUnit": {
     "exo": "exo-SEHUN"
    },
+   "sns": [],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -921,6 +1039,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1991-03-29",
    "description": "Red Velvetのリーダー。圧倒的なビジュアルで知られる。",
    "groupKey": "redvelvet",
@@ -937,6 +1056,7 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-IRENE"
    },
+   "sns": [],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -944,6 +1064,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1994-02-10",
    "description": "メインダンサーでメインボーカル。ソロ活動も。",
    "groupKey": "redvelvet",
@@ -960,6 +1081,7 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-SEULGI"
    },
+   "sns": [],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -967,6 +1089,7 @@
    ]
   },
   {
+   "agency": "ASND",
    "birthDate": "1994-02-21",
    "description": "メインボーカル。カナダ育ちで英語も堪能。",
    "groupKey": "redvelvet",
@@ -978,11 +1101,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2025年にSMとの契約終了",
    "photoKey": "redvelvet-WENDY",
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-WENDY"
    },
+   "sns": [],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -990,6 +1114,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1996-09-03",
    "description": "甘い歌声と明るい笑顔。ドラマ・バラエティでも活躍。",
    "groupKey": "redvelvet",
@@ -1006,6 +1131,7 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-JOY"
    },
+   "sns": [],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -1013,6 +1139,7 @@
    ]
   },
   {
+   "agency": "Blitzway Entertainment",
    "birthDate": "1999-03-05",
    "description": "マンネ。作詞作曲や演技にも挑戦する多才なメンバー。",
    "groupKey": "redvelvet",
@@ -1024,11 +1151,12 @@
    "nationality": [
     "KR"
    ],
-   "note": "",
+   "note": "2025年にSMとの契約終了",
    "photoKey": "redvelvet-YERI",
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-YERI"
    },
+   "sns": [],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -1036,6 +1164,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1995-02-09",
    "description": "アメリカ出身。DJとしても活動するムードメーカー。",
    "groupKey": "nct127",
@@ -1052,6 +1181,7 @@
    "photoKeysByUnit": {
     "nct127": "nct127-JOHNNY"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1059,6 +1189,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1995-07-01",
    "description": "NCT 127のリーダー。作詞作曲・振付まで手がける中心人物。",
    "groupKey": "nct127",
@@ -1075,6 +1206,7 @@
    "photoKeysByUnit": {
     "nct127": "nct127-TAEYONG"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1082,6 +1214,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1995-10-26",
    "description": "大阪出身の日本人メンバー。俳優としても活躍。",
    "groupKey": "nct127",
@@ -1098,6 +1231,7 @@
    "photoKeysByUnit": {
     "nct127": "nct127-YUTA"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1105,6 +1239,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1996-02-01",
    "description": "メインボーカル。ミュージカル主演も務める歌声。",
    "groupKey": "nct127",
@@ -1121,6 +1256,7 @@
    "photoKeysByUnit": {
     "nct127": "nct127-DOYOUNG"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1128,6 +1264,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1997-02-14",
    "description": "メインボーカルでビジュアル担当。俳優としても活躍。",
    "groupKey": "nct127",
@@ -1144,6 +1281,7 @@
    "photoKeysByUnit": {
     "nct127": "nct127-JAEHYUN"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1151,6 +1289,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1998-02-19",
    "description": "甘い歌声と愛嬌たっぷりのキャラクター。",
    "groupKey": "nct127",
@@ -1167,6 +1306,7 @@
    "photoKeysByUnit": {
     "nct127": "nct127-JUNGWOO"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1174,6 +1314,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-06-06",
    "description": "NCT 127とNCT DREAMを兼任。唯一無二の歌声の持ち主。",
    "groupKey": "nct127",
@@ -1191,6 +1332,7 @@
     "nct127": "nct127-HAECHAN",
     "nctdream": "nctdream-HAECHAN"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1199,6 +1341,7 @@
    ]
   },
   {
+   "agency": "Upper Room",
    "birthDate": "1999-08-02",
    "description": "NCT 127とNCT DREAMの元メンバー。カナダ出身のメインラッパーで、作詞も手がける。ソロでも活動する。",
    "groupKey": "nct127",
@@ -1216,6 +1359,7 @@
     "nct127": "nct127-MARK",
     "nctdream": "nctdream-MARK"
    },
+   "sns": [],
    "sourceLabel": "NCT日本公式プロフィール",
    "sourceUrl": "http://www.nct-jp.net/ko/profile/detail.php?id=1001789",
    "units": [
@@ -1224,6 +1368,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-03-23",
    "description": "中国出身。澄んだ歌声と絵の才能でも知られる。",
    "groupKey": "nctdream",
@@ -1240,6 +1385,7 @@
    "photoKeysByUnit": {
     "nctdream": "nctdream-RENJUN"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1247,6 +1393,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-04-23",
    "description": "メインダンサーでラッパー。NCT JNJMとしても活動。",
    "groupKey": "nctdream",
@@ -1263,6 +1410,7 @@
    "photoKeysByUnit": {
     "nctdream": "nctdream-JENO"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1270,6 +1418,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-08-13",
    "description": "センターでビジュアル担当。NCT JNJMとしても活動。",
    "groupKey": "nctdream",
@@ -1286,6 +1435,7 @@
    "photoKeysByUnit": {
     "nctdream": "nctdream-JAEMIN"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1293,6 +1443,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2001-11-22",
    "description": "中国出身のメインボーカル。ピアノも得意。",
    "groupKey": "nctdream",
@@ -1309,6 +1460,7 @@
    "photoKeysByUnit": {
     "nctdream": "nctdream-CHENLE"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1316,6 +1468,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2002-02-05",
    "description": "NCT DREAMのマンネ。ダンスの実力は折り紙付き。",
    "groupKey": "nctdream",
@@ -1332,6 +1485,7 @@
    "photoKeysByUnit": {
     "nctdream": "nctdream-JISUNG"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1339,6 +1493,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1996-01-01",
    "description": "WayVのリーダー。作詞作曲・編曲も手がける音楽家。",
    "groupKey": "wayv",
@@ -1355,6 +1510,7 @@
    "photoKeysByUnit": {
     "wayv": "wayv-KUN"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1362,6 +1518,7 @@
    ]
   },
   {
+   "agency": "ILLIMNT",
    "birthDate": "1996-02-27",
    "description": "タイ出身。ダンスと歌、絵画までこなす芸術家肌。",
    "groupKey": "wayv",
@@ -1378,6 +1535,7 @@
    "photoKeysByUnit": {
     "wayv": "wayv-TEN"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1385,6 +1543,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1999-08-08",
    "description": "メインボーカル。作詞作曲も手がける。",
    "groupKey": "wayv",
@@ -1401,6 +1560,7 @@
    "photoKeysByUnit": {
     "wayv": "wayv-XIAOJUN"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1408,6 +1568,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1999-09-28",
    "description": "マカオ出身のラッパー。明るいキャラクター。",
    "groupKey": "wayv",
@@ -1424,6 +1585,7 @@
    "photoKeysByUnit": {
     "wayv": "wayv-HENDERY"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1431,6 +1593,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-10-10",
    "description": "台湾出身のラッパー。ドイツ語も話せるマルチリンガル。",
    "groupKey": "wayv",
@@ -1447,6 +1610,7 @@
    "photoKeysByUnit": {
     "wayv": "wayv-YANGYANG"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1454,6 +1618,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2002-05-11",
    "description": "NCT WISHのリーダー。安定感のある歌声。",
    "groupKey": "nctwish",
@@ -1470,6 +1635,7 @@
    "photoKeysByUnit": {
     "nctwish": "nctwish-SION"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1477,6 +1643,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2003-06-28",
    "description": "ダンスとアクロバットが得意なパフォーマー。",
    "groupKey": "nctwish",
@@ -1493,6 +1660,7 @@
    "photoKeysByUnit": {
     "nctwish": "nctwish-RIKU"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1500,6 +1668,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2004-04-05",
    "description": "日本人メンバー。澄んだ歌声と爽やかな魅力。",
    "groupKey": "nctwish",
@@ -1516,6 +1685,7 @@
    "photoKeysByUnit": {
     "nctwish": "nctwish-YUSHI"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1523,6 +1693,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2005-06-21",
    "description": "メインボーカル。伸びやかな高音が魅力。",
    "groupKey": "nctwish",
@@ -1539,6 +1710,7 @@
    "photoKeysByUnit": {
     "nctwish": "nctwish-JAEHEE"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1546,6 +1718,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2007-08-04",
    "description": "日本人メンバーでマンネライン。愛嬌たっぷり。",
    "groupKey": "nctwish",
@@ -1562,6 +1735,7 @@
    "photoKeysByUnit": {
     "nctwish": "nctwish-RYO"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1569,6 +1743,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2007-11-18",
    "description": "日本人メンバーでマンネ。ラップも担当。",
    "groupKey": "nctwish",
@@ -1585,6 +1760,7 @@
    "photoKeysByUnit": {
     "nctwish": "nctwish-SAKUYA"
    },
+   "sns": [],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -1592,6 +1768,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-04-11",
    "description": "aespaのリーダー。圧倒的なビジュアルとダンス。",
    "groupKey": "aespa",
@@ -1608,6 +1785,7 @@
    "photoKeysByUnit": {
     "aespa": "aespa-KARINA"
    },
+   "sns": [],
    "sourceLabel": "aespaプロフィール（日本公式PROFILE準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/aespa-members-4-profile-list-2026",
    "units": [
@@ -1615,6 +1793,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-10-30",
    "description": "日本出身のラッパー。英語・韓国語・日本語を操る。",
    "groupKey": "aespa",
@@ -1631,6 +1810,7 @@
    "photoKeysByUnit": {
     "aespa": "aespa-GISELLE"
    },
+   "sns": [],
    "sourceLabel": "aespaプロフィール（日本公式PROFILE準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/aespa-members-4-profile-list-2026",
    "units": [
@@ -1638,6 +1818,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2001-01-01",
    "description": "メインボーカルでダンスもこなす万能型。",
    "groupKey": "aespa",
@@ -1654,6 +1835,7 @@
    "photoKeysByUnit": {
     "aespa": "aespa-WINTER"
    },
+   "sns": [],
    "sourceLabel": "aespaプロフィール（日本公式PROFILE準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/aespa-members-4-profile-list-2026",
    "units": [
@@ -1661,6 +1843,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2002-10-23",
    "description": "中国出身のメインボーカル。パワフルな歌声。",
    "groupKey": "aespa",
@@ -1677,6 +1860,7 @@
    "photoKeysByUnit": {
     "aespa": "aespa-NINGNING"
    },
+   "sns": [],
    "sourceLabel": "aespaプロフィール（日本公式PROFILE準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/aespa-members-4-profile-list-2026",
    "units": [
@@ -1684,6 +1868,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2000-11-25",
    "description": "日本人メンバー。ダンスの実力で知られるパフォーマー。",
    "groupKey": "riize",
@@ -1700,6 +1885,7 @@
    "photoKeysByUnit": {
     "riize": "riize-SHOTARO"
    },
+   "sns": [],
    "sourceLabel": "RIIZE公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/riize/",
    "units": [
@@ -1707,6 +1893,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2001-03-19",
    "description": "端正なビジュアルと落ち着いた佇まい。",
    "groupKey": "riize",
@@ -1723,6 +1910,7 @@
    "photoKeysByUnit": {
     "riize": "riize-EUNSEOK"
    },
+   "sns": [],
    "sourceLabel": "RIIZE公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/riize/",
    "units": [
@@ -1730,6 +1918,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2001-09-13",
    "description": "ラッパー。高身長と爽やかな笑顔が魅力。",
    "groupKey": "riize",
@@ -1746,6 +1935,7 @@
    "photoKeysByUnit": {
     "riize": "riize-SUNGCHAN"
    },
+   "sns": [],
    "sourceLabel": "RIIZE公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/riize/",
    "units": [
@@ -1753,6 +1943,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2002-03-02",
    "description": "センター。ギターも弾けるビジュアル担当。",
    "groupKey": "riize",
@@ -1769,6 +1960,7 @@
    "photoKeysByUnit": {
     "riize": "riize-WONBIN"
    },
+   "sns": [],
    "sourceLabel": "RIIZE公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/riize/",
    "units": [
@@ -1776,6 +1968,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2003-11-21",
    "description": "メインボーカル。伸びやかで力強い歌声。",
    "groupKey": "riize",
@@ -1792,6 +1985,7 @@
    "photoKeysByUnit": {
     "riize": "riize-SOHEE"
    },
+   "sns": [],
    "sourceLabel": "RIIZE公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/riize/",
    "units": [
@@ -1799,6 +1993,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2004-03-21",
    "description": "アメリカ育ちのマンネ。チェロも弾ける音楽家。",
    "groupKey": "riize",
@@ -1815,6 +2010,7 @@
    "photoKeysByUnit": {
     "riize": "riize-ANTON"
    },
+   "sns": [],
    "sourceLabel": "RIIZE公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/riize/",
    "units": [
@@ -1822,6 +2018,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2006-03-28",
    "description": "インドネシア出身。SM初のインドネシア人アーティスト。",
    "groupKey": "hearts2hearts",
@@ -1838,6 +2035,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-CARMEN"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -1845,6 +2043,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2006-09-07",
    "description": "Hearts2Heartsのリーダー。ラップも担当。",
    "groupKey": "hearts2hearts",
@@ -1861,6 +2060,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-JIWOO"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -1868,6 +2068,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2007-04-12",
    "description": "メインボーカル。安定した歌唱力が魅力。",
    "groupKey": "hearts2hearts",
@@ -1884,6 +2085,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-YUHA"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -1891,6 +2093,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2007-06-18",
    "description": "カナダ出身。英語も堪能なボーカリスト。",
    "groupKey": "hearts2hearts",
@@ -1907,6 +2110,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-STELLA"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -1914,6 +2118,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2008-12-03",
    "description": "メインダンサー。キレのあるパフォーマンス。",
    "groupKey": "hearts2hearts",
@@ -1930,6 +2135,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-JUUN"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -1937,6 +2143,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2008-12-20",
    "description": "澄んだ歌声と爽やかな魅力のボーカリスト。",
    "groupKey": "hearts2hearts",
@@ -1953,6 +2160,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-A-NA"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -1960,6 +2168,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2009-10-09",
    "description": "ビジュアル担当。柔らかな雰囲気が魅力。",
    "groupKey": "hearts2hearts",
@@ -1976,6 +2185,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-IAN"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -1983,6 +2193,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2010-04-19",
    "description": "マンネ。愛嬌たっぷりの笑顔が魅力。",
    "groupKey": "hearts2hearts",
@@ -1999,6 +2210,7 @@
    "photoKeysByUnit": {
     "hearts2hearts": "hearts2hearts-YE-ON"
    },
+   "sns": [],
    "sourceLabel": "Hearts2Heartsプロフィール（ABEMA TIMES）",
    "sourceUrl": "https://times.abema.tv/articles/-/10263272",
    "units": [
@@ -2006,6 +2218,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2003-10-02",
    "description": "XngHan&Xoulの中心。ダンサーたちと創る新しい形の活動。",
    "groupKey": "xnghan",
@@ -2022,6 +2235,7 @@
    "photoKeysByUnit": {
     "xnghan": "xnghan-XngHan"
    },
+   "sns": [],
    "sourceLabel": "オリコン プロフィール",
    "sourceUrl": "https://www.oricon.co.jp/prof/945058/",
    "units": [
@@ -2029,6 +2243,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2003-10-24",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2045,6 +2260,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-HANBI"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2052,6 +2268,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2004-04-19",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2068,6 +2285,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-SONGHA"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2075,6 +2293,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2004-12-27",
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
@@ -2091,6 +2310,7 @@
    "photoKeysByUnit": {
     "smtr25": "smtr25-NICHOLAS"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2098,6 +2318,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2005-08-11",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2114,6 +2335,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-DANIEL"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2121,6 +2343,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2006-01-20",
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
@@ -2137,6 +2360,7 @@
    "photoKeysByUnit": {
     "smtr25": "smtr25-KASSHO"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2144,6 +2368,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2006-01-27",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2160,6 +2385,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-JUSTIN"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2167,6 +2393,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2006-02-12",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2183,6 +2410,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-HYUNJUN"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2190,6 +2418,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2006-03-05",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2206,6 +2435,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-HARUTA"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2213,6 +2443,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2006-08-05",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2229,6 +2460,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-HAMIN"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2236,6 +2468,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2007-05-26",
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
@@ -2253,6 +2486,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-CHARLIE"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2260,6 +2494,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2007-08-03",
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
@@ -2276,6 +2511,7 @@
    "photoKeysByUnit": {
     "smtr25": "smtr25-KACHIN"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2283,6 +2519,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2007-09-14",
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
@@ -2299,6 +2536,7 @@
    "photoKeysByUnit": {
     "smtr25": "smtr25-SADAHARU"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2306,6 +2544,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2008-02-16",
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
@@ -2322,6 +2561,7 @@
    "photoKeysByUnit": {
     "smtr25": "smtr25-JAEWON"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2329,6 +2569,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2008-04-01",
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
@@ -2345,6 +2586,7 @@
    "photoKeysByUnit": {
     "smtr25": "smtr25-TATA"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2352,6 +2594,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "2008-11-19",
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
@@ -2368,6 +2611,7 @@
    "photoKeysByUnit": {
     "smtr25": "smtr25-WOOLIN"
    },
+   "sns": [],
    "sourceLabel": "SMTR25 15人プロフィール（オリコン）",
    "sourceUrl": "https://www.oricon.co.jp/special/74120/",
    "units": [
@@ -2375,6 +2619,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "",
    "description": "XTNSの新メンバー。SMTR25の公開メンバーではなく、新メンバーとして合流してデビュー。誕生日と公式写真はまだ公開されていない。",
    "groupKey": "xtns",
@@ -2389,6 +2634,7 @@
    "photoKeysByUnit": {
     "xtns": "xtns-YEOUN"
    },
+   "sns": [],
    "sourceLabel": "SMTOWN公式X「XTNSデビュー発表」投稿",
    "sourceUrl": "https://x.com/smtownglobal/status/2137367146237972979",
    "units": [
@@ -2396,6 +2642,7 @@
    ]
   },
   {
+   "agency": "Beijing Zhaoyao Culture Media Studio",
    "birthDate": "1997-10-28",
    "description": "WayVとNCT 127の元メンバー。中国出身のダンサーで、俳優としても活動する。",
    "groupKey": "wayv",
@@ -2413,6 +2660,7 @@
     "nct127": "nct127-WINWIN",
     "wayv": "wayv-WINWIN"
    },
+   "sns": [],
    "sourceLabel": "ライブドアニュース WayVプロフィール（生年月日）",
    "sourceUrl": "https://news.livedoor.com/article/detail/28151573/",
    "units": [
@@ -2421,6 +2669,7 @@
    ]
   },
   {
+   "agency": "",
    "birthDate": "1996-12-16",
    "description": "SMROOKIES出身の日本人元練習生。ラップとDJが得意で、アート活動も行う。",
    "groupKey": "shohei",
@@ -2437,6 +2686,7 @@
    "photoKeysByUnit": {
     "shohei": "shohei-SHOHEI"
    },
+   "sns": [],
    "sourceLabel": "MyDaily（SM C&C公式発表・誕生日）",
    "sourceUrl": "https://www.mydaily.co.kr/page/view/2026121614174564809",
    "units": [
@@ -22494,7 +22744,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-30T04:22:42.165Z",
+ "generatedAt": "2026-12-30T04:33:31.453Z",
  "groups": [
   {
    "color": "#92400e",
