@@ -152,6 +152,8 @@
   .member-note{font-size:.75rem;color:var(--dim);margin:0}
   .member-group{margin-top:1rem}
   .member-group h3{margin:0;font-weight:900}
+  .group-sns{display:inline-flex;flex-wrap:wrap;gap:.1rem .6rem;margin-left:.6rem;font-size:.75rem;font-weight:700;vertical-align:middle}
+  .group-sns a{color:inherit;text-decoration:underline}
   .member-grid{display:grid;grid-template-columns:1fr;gap:.75rem;margin:.5rem 0 0;padding:0;list-style:none}
   @media (min-width:640px){.member-grid{grid-template-columns:1fr 1fr}}
   .member-card{display:flex;gap:.75rem;border-radius:1rem;background:var(--bg);padding:.75rem;min-width:0}
@@ -337,7 +339,7 @@ const I18N = {
     memberNote: "写真は公式サイト（日本公式プロフィール等）と公式Instagram（本人公式・グループ公式）等で確認できた人だけ掲載しています（XTNSのメンバーは、デビュー発表の新しい公式写真が確認でき次第追加します。それまでは名前の頭文字で表示しています）。各カードの「Instagram」から公式アカウントを開けます（XTNSのカードには公式TikTokへのリンクもあります）。",
     birthdayUnknown: "誕生日は未公開",
     nationality: "国籍",
-    agency: "現在の所属",
+    agency: "現在の所属", birthplace: "出身地", officialSns: "公式SNS",
     photosLoading: "写真を読み込み中…",
     peopleCount: "（{n}人）",
     officialPhotoAlt: "{name}の公式写真",
@@ -433,7 +435,7 @@ const I18N = {
     memberNote: "Photos are shown only for members confirmed on official websites (such as Japanese official profiles) and official Instagram accounts (personal or group). XTNS members will get their new official photos from the debut announcement as soon as they can be confirmed; until then they are shown with their initials. Open the official account from “Instagram” on each card (XTNS cards also link to the official TikTok).",
     birthdayUnknown: "Birthday not yet announced",
     nationality: "Nationality",
-    agency: "Current agency",
+    agency: "Current agency", birthplace: "Birthplace", officialSns: "Official SNS",
     photosLoading: "Loading photos…",
     peopleCount: " ({n} members)",
     officialPhotoAlt: "Official photo of {name}",
@@ -529,7 +531,7 @@ const I18N = {
     memberNote: "사진은 공식 사이트(일본 공식 프로필 등)와 공식 Instagram(본인 공식·그룹 공식) 등에서 확인된 사람만 게재하고 있습니다(XTNS 멤버는 데뷔 발표의 새 공식 사진을 확인하는 대로 추가합니다. 그때까지는 이름 첫 글자로 표시합니다). 각 카드의 「Instagram」에서 공식 계정을 열 수 있습니다(XTNS 카드에는 공식 TikTok 링크도 있습니다).",
     birthdayUnknown: "생일은 미공개",
     nationality: "국적",
-    agency: "현재 소속사",
+    agency: "현재 소속사", birthplace: "출신지", officialSns: "공식 SNS",
     photosLoading: "사진 불러오는 중…",
     peopleCount: " ({n}명)",
     officialPhotoAlt: "{name}의 공식 사진",
@@ -625,7 +627,7 @@ const I18N = {
     memberNote: "照片仅刊登能在官方网站（日本官方简介等）和官方Instagram（本人官方·组合官方）等确认的人（XTNS成员的新官方照片将在确认后追加，在此之前以姓名首字母显示）。可从每张卡片的「Instagram」打开官方账号（XTNS的卡片还附有官方TikTok链接）。",
     birthdayUnknown: "生日未公布",
     nationality: "国籍",
-    agency: "现所属公司",
+    agency: "现所属公司", birthplace: "出身地", officialSns: "官方SNS",
     photosLoading: "照片加载中…",
     peopleCount: "（{n}人）",
     officialPhotoAlt: "{name}的官方照片",
@@ -721,7 +723,7 @@ const I18N = {
     memberNote: "รูปภาพแสดงเฉพาะสมาชิกที่ยืนยันได้จากเว็บไซต์ทางการ (เช่น โปรไฟล์ทางการญี่ปุ่น) และ Instagram ทางการ (ส่วนตัวหรือกลุ่ม) สมาชิก XTNS จะเพิ่มรูปทางการใหม่จากประกาศเดบิวต์ทันทีที่ยืนยันได้ ระหว่างนี้แสดงด้วยอักษรตัวแรกของชื่อ เปิดบัญชีทางการได้จาก “Instagram” ในการ์ดแต่ละใบ (การ์ดของ XTNS มีลิงก์ TikTok ทางการด้วย)",
     birthdayUnknown: "ยังไม่ประกาศวันเกิด",
     nationality: "สัญชาติ",
-    agency: "ต้นสังกัดปัจจุบัน",
+    agency: "ต้นสังกัดปัจจุบัน", birthplace: "สถานที่เกิด", officialSns: "SNS ทางการ",
     photosLoading: "กำลังโหลดรูป…",
     peopleCount: " ({n} คน)",
     officialPhotoAlt: "รูปทางการของ {name}",
@@ -817,7 +819,7 @@ const I18N = {
     memberNote: "Foto hanya ditampilkan untuk anggota yang terkonfirmasi di situs web resmi (seperti profil resmi Jepang) dan akun Instagram resmi (pribadi atau grup). Anggota XTNS akan mendapatkan foto resmi baru dari pengumuman debut segera setelah dapat dikonfirmasi; sampai saat itu mereka ditampilkan dengan inisial nama. Buka akun resmi dari “Instagram” di setiap kartu (kartu XTNS juga memiliki tautan ke TikTok resmi).",
     birthdayUnknown: "Tanggal lahir belum diumumkan",
     nationality: "Kewarganegaraan",
-    agency: "Agensi saat ini",
+    agency: "Agensi saat ini", birthplace: "Tempat lahir", officialSns: "SNS resmi",
     photosLoading: "Memuat foto…",
     peopleCount: " ({n} anggota)",
     officialPhotoAlt: "Foto resmi {name}",
@@ -1492,6 +1494,7 @@ function membersHtml(d) {
           <div class="member-info">
             <button type="button" class="member-name" style="${groupVars(g)};color:${g.color}"${known ? ` data-jump="${dateKey(state.viewY, p.m, p.d)}"` : ""}>${esc(nameOf(a))}${nationalityHtml(a)}${LANG === "ja" ? `<span class="small dim" style="margin-left:.375rem">${esc(a.nameEn)}</span>` : ""}</button>
             ${known ? `<p>${birthdayIcon(a)} ${t("born", { date: fmtDate(p.y, p.m, p.d) })}・${ageText(a, today.getFullYear())}</p>` : `<p>${t("birthdayUnknown")}</p>`}
+            ${a.birthplace ? `<p class="dim">${t("birthplace")}: <span style="font-weight:700;color:var(--text)">${esc(a.birthplace[LANG] || a.birthplace.ja)}</span></p>` : ""}
             ${a.description ? `<p class="desc">${esc(descLoc(a))}</p>` : ""}
             ${a.note ? `<p class="dim">${esc(noteLoc(a.note))}</p>` : ""}
             ${a.agency ? `<p class="dim">${t("agency")}: <span style="font-weight:700;color:var(--text)">${esc(a.agency)}</span></p>` : ""}
@@ -1500,7 +1503,7 @@ function membersHtml(d) {
             ${(a.sns || []).map((s) => `<p class="ig"><a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.label)}</a></p>`).join("")}
           </div></li>`;
       }).join("");
-      return `<div class="member-group"><h3 style="${groupVars(g)};color:${g.color}">${esc(groupLabelLoc(g.label))}${(() => { const n = members.filter((a) => !["MARK", "WINWIN", "SHOHEI"].includes(a.nameEn) && !(g.key === "exo" && ["BAEKHYUN", "CHEN", "XIUMIN"].includes(a.nameEn))).length; return n > 0 ? t("peopleCount", { n }) : ""; })()}</h3><ul class="member-grid">${cards}</ul></div>`;
+      return `<div class="member-group"><h3 style="${groupVars(g)};color:${g.color}">${esc(groupLabelLoc(g.label))}${(() => { const n = members.filter((a) => !["MARK", "WINWIN", "SHOHEI"].includes(a.nameEn) && !(g.key === "exo" && ["BAEKHYUN", "CHEN", "XIUMIN"].includes(a.nameEn))).length; return n > 0 ? t("peopleCount", { n }) : ""; })()}${(g.sns || []).length ? `<span class="group-sns">${t("officialSns")}: ${g.sns.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noreferrer">${esc(x.label)}</a>`).join(" ")}</span>` : ""}</h3><ul class="member-grid">${cards}</ul></div>`;
     }).join("");
     body = `<p class="member-note">${t("memberNote")}</p>${groups}`;
   }
