@@ -20754,6 +20754,17 @@
    "url": "https://www.nct-jp.net/news/detail.php?id=1137553"
   },
   {
+   "category": "broadcast",
+   "date": "2027-01-15",
+   "groupLabel": "NCT WISH",
+   "id": 1954,
+   "note": "はるやま「2027年フレッシャーズフェア」コラボTVCM／着用コーデ: シオン＝PREMIUM3ピース（ネイビー）、リク＝万能BLACK、ユウシ＝COOLシャドー（ネイビー）、ジェヒ＝万能BLACK、リョウ＝COOLシャドー（ブラック）、サクヤ＝COOLシャドー（ブラック）／出典: はるやま公式ページ https://haruyama.jp/contents/haruyama/2027freshers/mens/",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT WISH出演 はるやま TVCM「メンズ編」公開",
+   "url": "https://haruyama.jp/contents/haruyama/2027freshers/mens/"
+  },
+  {
    "category": "concert",
    "date": "2027-01-16",
    "groupLabel": "少女時代",
@@ -21038,6 +21049,17 @@
    "timeText": "予定",
    "title": "XIAOJUN『Hey, Somebody』リリースイベント当選発表",
    "url": "https://shop.mu-mo.net/avx/sv/list1?jsiteid=mumo&artist_id=XIAOJ"
+  },
+  {
+   "category": "broadcast",
+   "date": "2027-01-22",
+   "groupLabel": "NCT WISH",
+   "id": 1955,
+   "note": "はるやま「2027年フレッシャーズフェア」コラボTVCM／着用コーデ: シオン＝PREMIUM3ピース（ネイビー）、リク＝万能BLACK、ユウシ＝COOLシャドー（ネイビー）、ジェヒ＝万能BLACK、リョウ＝COOLシャドー（ブラック）、サクヤ＝COOLシャドー（ブラック）／出典: はるやま公式ページ https://haruyama.jp/contents/haruyama/2027freshers/mens/",
+   "origin": "official",
+   "timeText": "",
+   "title": "NCT WISH出演 はるやま TVCM「ニクキュー編」公開",
+   "url": "https://haruyama.jp/contents/haruyama/2027freshers/mens/"
   },
   {
    "category": "concert",
@@ -23053,7 +23075,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-30T05:39:54.998Z",
+ "generatedAt": "2026-12-30T09:54:41.342Z",
  "groups": [
   {
    "color": "#92400e",
