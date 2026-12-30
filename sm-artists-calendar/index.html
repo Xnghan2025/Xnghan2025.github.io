@@ -1500,7 +1500,7 @@ function membersHtml(d) {
             ${(a.sns || []).map((s) => `<p class="ig"><a href="${esc(s.url)}" target="_blank" rel="noreferrer">${esc(s.label)}</a></p>`).join("")}
           </div></li>`;
       }).join("");
-      return `<div class="member-group"><h3 style="${groupVars(g)};color:${g.color}">${esc(groupLabelLoc(g.label))}${(() => { const n = members.filter((a) => !["MARK", "WINWIN", "SHOHEI"].includes(a.nameEn)).length; return n > 0 ? t("peopleCount", { n }) : ""; })()}</h3><ul class="member-grid">${cards}</ul></div>`;
+      return `<div class="member-group"><h3 style="${groupVars(g)};color:${g.color}">${esc(groupLabelLoc(g.label))}${(() => { const n = members.filter((a) => !["MARK", "WINWIN", "SHOHEI"].includes(a.nameEn) && !(g.key === "exo" && ["BAEKHYUN", "CHEN", "XIUMIN"].includes(a.nameEn))).length; return n > 0 ? t("peopleCount", { n }) : ""; })()}</h3><ul class="member-grid">${cards}</ul></div>`;
     }).join("");
     body = `<p class="member-note">${t("memberNote")}</p>${groups}`;
   }
