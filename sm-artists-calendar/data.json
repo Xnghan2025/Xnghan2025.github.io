@@ -134,7 +134,13 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-LEETEUK"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @special1004",
+     "platform": "X",
+     "url": "https://twitter.com/special1004"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -184,7 +190,23 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-YESUNG"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @shfly3424",
+     "platform": "X",
+     "url": "https://twitter.com/shfly3424"
+    },
+    {
+     "label": "TikTok @yesung003",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@yesung003"
+    },
+    {
+     "label": "YouTube @yessay_",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@yessay_"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -209,7 +231,23 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-SHINDONG"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @ShinsFriends",
+     "platform": "X",
+     "url": "https://twitter.com/ShinsFriends"
+    },
+    {
+     "label": "TikTok @shindonggg",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@shindonggg"
+    },
+    {
+     "label": "YouTube Shindong",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/user/siasiagay"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -229,12 +267,23 @@
    "nationality": [
     "KR"
    ],
-   "note": "2023年にSMとの契約終了",
+   "note": "2023年にSMとの契約終了。SUPER JUNIORとしての活動はSMで継続中",
    "photoKey": "superjunior-EUNHYUK",
    "photoKeysByUnit": {
     "superjunior": "superjunior-EUNHYUK"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @AllRiseSilver",
+     "platform": "X",
+     "url": "https://twitter.com/AllRiseSilver"
+    },
+    {
+     "label": "YouTube 일단은혁이 1LDAN EUNHYUKEE",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/c/eunhyuk"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -254,12 +303,18 @@
    "nationality": [
     "KR"
    ],
-   "note": "2023年にSMとの契約終了",
+   "note": "2023年にSMとの契約終了。SUPER JUNIORとしての活動はSMで継続中",
    "photoKey": "superjunior-DONGHAE",
    "photoKeysByUnit": {
     "superjunior": "superjunior-DONGHAE"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @donghae861015",
+     "platform": "X",
+     "url": "https://twitter.com/donghae861015"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -284,7 +339,23 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-SIWON"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @siwonchoi",
+     "platform": "X",
+     "url": "https://twitter.com/siwonchoi"
+    },
+    {
+     "label": "TikTok @davidsiwonchoi",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@davidsiwonchoi"
+    },
+    {
+     "label": "YouTube @siwonchoi",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/siwonchoi"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -309,7 +380,13 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-RYEOWOOK"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @9ryeong9",
+     "platform": "X",
+     "url": "https://twitter.com/9ryeong9"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -329,12 +406,28 @@
    "nationality": [
     "KR"
    ],
-   "note": "2023年にSMとの契約終了",
+   "note": "2023年にSMとの契約終了。SUPER JUNIORとしての活動はSMで継続中",
    "photoKey": "superjunior-KYUHYUN",
    "photoKeysByUnit": {
     "superjunior": "superjunior-KYUHYUN"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @GaemGyu",
+     "platform": "X",
+     "url": "https://twitter.com/GaemGyu"
+    },
+    {
+     "label": "TikTok @vzeros8",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@vzeros8"
+    },
+    {
+     "label": "YouTube @kyuhyuntv",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@kyuhyuntv/"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -379,7 +472,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "2023年にSMとの契約終了",
+   "note": "2023年にSMとの契約終了。少女時代としての活動はSMで継続中",
    "photoKey": "snsd-SUNNY",
    "photoKeysByUnit": {
     "snsd": "snsd-SUNNY"
@@ -404,7 +497,7 @@
    "nationality": [
     "US"
    ],
-   "note": "2017年にSMとの契約終了",
+   "note": "2017年にSMとの契約終了。少女時代としての活動はSMで継続中",
    "photoKey": "snsd-TIFFANY",
    "photoKeysByUnit": {
     "snsd": "snsd-TIFFANY"
@@ -454,12 +547,18 @@
    "nationality": [
     "KR"
    ],
-   "note": "2026年にSMとの契約終了",
+   "note": "2026年にSMとの契約終了。少女時代としての活動はSMで継続中",
    "photoKey": "snsd-YURI",
    "photoKeysByUnit": {
     "snsd": "snsd-YURI"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "YouTube 유리한TV",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UCeUXR_8AOMCji1OEaVne9aQ"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -479,7 +578,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "2017年にSMとの契約終了",
+   "note": "2017年にSMとの契約終了。少女時代としての活動はSMで継続中",
    "photoKey": "snsd-SOOYOUNG",
    "photoKeysByUnit": {
     "snsd": "snsd-SOOYOUNG"
@@ -529,7 +628,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "2017年にSMとの契約終了",
+   "note": "2017年にSMとの契約終了。少女時代としての活動はSMで継続中",
    "photoKey": "snsd-SEOHYUN",
    "photoKeysByUnit": {
     "snsd": "snsd-SEOHYUN"
@@ -554,12 +653,18 @@
    "nationality": [
     "KR"
    ],
-   "note": "2024年にSMとの契約終了",
+   "note": "2024年にSMとの契約終了。SHINeeとしての活動はSMで継続中",
    "photoKey": "shinee-ONEW",
    "photoKeysByUnit": {
     "shinee": "shinee-ONEW"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @skehehdanfdldi",
+     "platform": "X",
+     "url": "https://twitter.com/skehehdanfdldi"
+    }
+   ],
    "sourceLabel": "SHINeeプロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/shinee-members-profile-2026",
    "units": [
@@ -594,7 +699,7 @@
   {
    "agency": "",
    "birthDate": "1990-04-08",
-   "description": "SHINeeのメインボーカル。作詞作曲も手がけた、永遠のメンバー。",
+   "description": "SHINeeのメインボーカル。作詞作曲も手がけた。",
    "groupKey": "shinee",
    "groupLabel": "SHINee",
    "id": 97,
@@ -604,7 +709,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "永遠のSHINeeメンバー。2017年12月18日に27歳で旅立ちました",
+   "note": "2017年12月18日に27歳で旅立ちました",
    "photoKey": "shinee-JONGHYUN",
    "photoKeysByUnit": {
     "shinee": "shinee-JONGHYUN"
@@ -654,7 +759,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "2024年にSMとの契約終了",
+   "note": "2024年にSMとの契約終了。SHINeeとしての活動はSMで継続中",
    "photoKey": "shinee-TAEMIN",
    "photoKeysByUnit": {
     "shinee": "shinee-TAEMIN"
@@ -684,7 +789,13 @@
    "photoKeysByUnit": {
     "exo": "exo-XIUMIN"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @XIUMIN_INB100",
+     "platform": "X",
+     "url": "https://twitter.com/XIUMIN_INB100"
+    }
+   ],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -816,7 +927,7 @@
   {
    "agency": "",
    "birthDate": "1994-03-29",
-   "description": "f(x)のビジュアル担当。子役出身で女優としても活躍した、永遠のメンバー。",
+   "description": "f(x)のビジュアル担当。子役出身で女優としても活躍した。",
    "groupKey": "fx",
    "groupLabel": "f(x)",
    "id": 101,
@@ -826,7 +937,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "永遠のf(x)メンバー。2015年に脱退し、2019年10月14日に25歳で旅立ちました",
+   "note": "2015年に脱退し、2019年10月14日に25歳で旅立ちました",
    "photoKey": "fx-SULLI",
    "photoKeysByUnit": {
     "fx": "fx-SULLI"
@@ -876,12 +987,23 @@
    "nationality": [
     "CN"
    ],
-   "note": "2022年にSMとの契約終了",
+   "note": "2022年にSMとの契約終了。EXOとしての活動はSMで継続中",
    "photoKey": "exo-LAY",
    "photoKeysByUnit": {
     "exo": "exo-LAY"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @layzhang",
+     "platform": "X",
+     "url": "https://twitter.com/layzhang"
+    },
+    {
+     "label": "YouTube @layzhang",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@layzhang"
+    }
+   ],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -906,7 +1028,18 @@
    "photoKeysByUnit": {
     "exo": "exo-BAEKHYUN"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @B_hundred_Hyun",
+     "platform": "X",
+     "url": "https://twitter.com/b_hundred_hyun?lang=en"
+    },
+    {
+     "label": "YouTube Baekhyun",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UCUyr5000laFgF79tWJB3rXQ"
+    }
+   ],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -931,7 +1064,18 @@
    "photoKeysByUnit": {
     "exo": "exo-CHEN"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @CHEN_INB100",
+     "platform": "X",
+     "url": "https://twitter.com/CHEN_INB100"
+    },
+    {
+     "label": "YouTube CHEN",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UC5vXjgHeenPq0lTSokouxdA"
+    }
+   ],
    "sourceLabel": "EXOプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/exo-members-profile-2026",
    "units": [
@@ -976,7 +1120,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "ド・ギョンス。2023年にSMとの契約終了",
+   "note": "ド・ギョンス。2023年にSMとの契約終了。EXOとしての活動はSMで継続中",
    "photoKey": "exo-D.O.",
    "photoKeysByUnit": {
     "exo": "exo-D.O."
@@ -1101,7 +1245,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "2025年にSMとの契約終了",
+   "note": "2025年にSMとの契約終了。Red Velvetとしての活動はSMで継続中",
    "photoKey": "redvelvet-WENDY",
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-WENDY"
@@ -1151,7 +1295,7 @@
    "nationality": [
     "KR"
    ],
-   "note": "2025年にSMとの契約終了",
+   "note": "2025年にSMとの契約終了。Red Velvetとしての活動はSMで継続中",
    "photoKey": "redvelvet-YERI",
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-YERI"
@@ -22744,7 +22888,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-30T04:33:31.453Z",
+ "generatedAt": "2026-12-30T04:52:49.822Z",
  "groups": [
   {
    "color": "#92400e",
