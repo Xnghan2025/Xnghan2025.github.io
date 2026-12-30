@@ -3,6 +3,14 @@
   {
    "agency": "",
    "birthDate": "1979-10-10",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "H.O.T.出身のソロシンガー。SMの理事も務める大先輩。",
    "groupKey": "kangta",
    "groupLabel": "KANGTA",
@@ -28,6 +36,14 @@
   {
    "agency": "",
    "birthDate": "1986-02-06",
+   "birthplace": {
+    "en": "Gwangju, South Korea",
+    "id": "Gwangju, Korea Selatan",
+    "ja": "韓国・光州広域市",
+    "ko": "한국 광주광역시",
+    "th": "ควังจู, เกาหลีใต้",
+    "zh": "韩国光州广域市"
+   },
    "description": "東方神起のリーダー。キレのあるダンスと情熱的なステージが魅力。",
    "groupKey": "tvxq",
    "groupLabel": "東方神起",
@@ -53,6 +69,14 @@
   {
    "agency": "BApal Entertainment",
    "birthDate": "1986-11-05",
+   "birthplace": {
+    "en": "Guri, Gyeonggi-do, South Korea",
+    "id": "Guri, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道九里市",
+    "ko": "한국 경기도 구리시",
+    "th": "คูรี, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道九里市"
+   },
    "description": "アジアの歌姫。2000年デビュー、日本でも長年トップを走るソロアーティスト。",
    "groupKey": "boa",
    "groupLabel": "BoA",
@@ -94,6 +118,14 @@
   {
    "agency": "",
    "birthDate": "1988-02-18",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "東方神起のメインボーカル。高音の伸びと知的なトークが魅力。",
    "groupKey": "tvxq",
    "groupLabel": "東方神起",
@@ -119,6 +151,14 @@
   {
    "agency": "",
    "birthDate": "1983-07-01",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "SUPER JUNIORのリーダー。MCとしても活躍する「特様」。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -160,6 +200,14 @@
   {
    "agency": "",
    "birthDate": "1983-07-10",
+   "birthplace": {
+    "en": "Hoengseong, Gangwon-do, South Korea",
+    "id": "Hoengseong, Gangwon-do, Korea Selatan",
+    "ja": "韓国・江原道横城郡",
+    "ko": "한국 강원도 횡성군",
+    "th": "ฮเวงซอง, คังวอนโด, เกาหลีใต้",
+    "zh": "韩国江原道横城郡"
+   },
    "description": "宇宙大スター。バラエティでも大活躍のムードメーカー。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -196,6 +244,14 @@
   {
    "agency": "",
    "birthDate": "1984-08-24",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "SUPER JUNIORのメインボーカル。情感豊かな歌声でソロ活動も。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -237,6 +293,14 @@
   {
    "agency": "",
    "birthDate": "1985-09-28",
+   "birthplace": {
+    "en": "Mungyeong, North Gyeongsang, South Korea",
+    "id": "Mungyeong, Gyeongsang Utara, Korea Selatan",
+    "ja": "韓国・慶尚北道聞慶市",
+    "ko": "한국 경상북도 문경시",
+    "th": "มุนกยอง, คยองซังบุกโด, เกาหลีใต้",
+    "zh": "韩国庆尚北道闻庆市"
+   },
    "description": "ダンスとバラエティの達人。演出・映像制作も手がける。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -278,6 +342,14 @@
   {
    "agency": "ODE Entertainment",
    "birthDate": "1986-04-04",
+   "birthplace": {
+    "en": "Goyang, Gyeonggi-do, South Korea",
+    "id": "Goyang, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道高陽市",
+    "ko": "한국 경기도 고양시",
+    "th": "โคยัง, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道高阳市"
+   },
    "description": "メインダンサー。SUPER JUNIOR-D&Eとしても活動。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -319,6 +391,14 @@
   {
    "agency": "ODE Entertainment",
    "birthDate": "1986-10-15",
+   "birthplace": {
+    "en": "Mokpo, South Jeolla, South Korea",
+    "id": "Mokpo, Jeolla Selatan, Korea Selatan",
+    "ja": "韓国・全羅南道木浦市",
+    "ko": "한국 전라남도 목포시",
+    "th": "มกโพ, ชอลลานัมโด, เกาหลีใต้",
+    "zh": "韩国全罗南道木浦市"
+   },
    "description": "作詞作曲も手がけるビジュアル担当。D&Eとしても活動。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -360,6 +440,14 @@
   {
    "agency": "",
    "birthDate": "1987-02-10",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "俳優としても活躍。端正なルックスと紳士的な佇まい。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -401,6 +489,14 @@
   {
    "agency": "",
    "birthDate": "1987-06-21",
+   "birthplace": {
+    "en": "Incheon, South Korea",
+    "id": "Incheon, Korea Selatan",
+    "ja": "韓国・仁川広域市",
+    "ko": "한국 인천광역시",
+    "th": "อินชอน, เกาหลีใต้",
+    "zh": "韩国仁川广域市"
+   },
    "description": "メインボーカル。ミュージカルでも活躍する歌声の持ち主。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -437,6 +533,14 @@
   {
    "agency": "Antenna",
    "birthDate": "1988-02-03",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "メインボーカルでマンネ。バラードの貴公子、ソロ活動も活発。",
    "groupKey": "superjunior",
    "groupLabel": "SUPER JUNIOR",
@@ -478,6 +582,14 @@
   {
    "agency": "",
    "birthDate": "1989-03-09",
+   "birthplace": {
+    "en": "Jeonju, North Jeolla, South Korea",
+    "id": "Jeonju, Jeolla Utara, Korea Selatan",
+    "ja": "韓国・全羅北道全州市",
+    "ko": "한국 전라북도 전주시",
+    "th": "ชอนจู, ชอลลาบุกโด, เกาหลีใต้",
+    "zh": "韩国全罗北道全州市"
+   },
    "description": "少女時代のリーダーでメインボーカル。ソロでも絶大な人気。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -509,6 +621,14 @@
   {
    "agency": "A2O Entertainment",
    "birthDate": "1989-05-15",
+   "birthplace": {
+    "en": "Los Angeles, California, USA",
+    "id": "Los Angeles, California, AS",
+    "ja": "アメリカ・カリフォルニア州ロサンゼルス",
+    "ko": "미국 캘리포니아주 로스앤젤레스",
+    "th": "ลอสแอนเจลิส, แคลิฟอร์เนีย, สหรัฐอเมริกา",
+    "zh": "美国加利福尼亚州洛杉矶"
+   },
    "description": "明るい笑顔と安定した歌声。バラエティでも人気。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -540,6 +660,14 @@
   {
    "agency": "Pacific Music Group",
    "birthDate": "1989-08-01",
+   "birthplace": {
+    "en": "San Francisco, California, USA",
+    "id": "San Francisco, California, AS",
+    "ja": "アメリカ・カリフォルニア州サンフランシスコ",
+    "ko": "미국 캘리포니아주 샌프란시스코",
+    "th": "ซานฟรานซิสโก, แคลิฟอร์เนีย, สหรัฐอเมริกา",
+    "zh": "美国加利福尼亚州旧金山"
+   },
    "description": "アメリカ出身。パワフルな歌声と明るいキャラクター。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -576,6 +704,14 @@
   {
    "agency": "",
    "birthDate": "1989-09-22",
+   "birthplace": {
+    "en": "Incheon, South Korea",
+    "id": "Incheon, Korea Selatan",
+    "ja": "韓国・仁川広域市",
+    "ko": "한국 인천광역시",
+    "th": "อินชอน, เกาหลีใต้",
+    "zh": "韩国仁川广域市"
+   },
    "description": "少女時代のダンスクイーン。DJ HYOとしても活動。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -612,6 +748,14 @@
   {
    "agency": "",
    "birthDate": "1989-12-05",
+   "birthplace": {
+    "en": "Goyang, Gyeonggi-do, South Korea",
+    "id": "Goyang, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道高陽市",
+    "ko": "한국 경기도 고양시",
+    "th": "โคยัง, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道高阳市"
+   },
    "description": "女優としても活躍。健康的な魅力とダンスが持ち味。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -643,6 +787,14 @@
   {
    "agency": "Saram Entertainment",
    "birthDate": "1990-02-10",
+   "birthplace": {
+    "en": "Gwangju, Gyeonggi-do, South Korea",
+    "id": "Gwangju, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道広州市",
+    "ko": "한국 경기도 광주시",
+    "th": "ควังจู, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道广州市"
+   },
    "description": "日本語も堪能な女優。モデルとしても活躍。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -679,6 +831,14 @@
   {
    "agency": "",
    "birthDate": "1990-05-30",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "少女時代のセンター。女優として数々の主演作を持つ。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -710,6 +870,14 @@
   {
    "agency": "KKUM ENT",
    "birthDate": "1991-06-28",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "マンネでメインボーカル。ミュージカル・ドラマでも活躍。",
    "groupKey": "snsd",
    "groupLabel": "少女時代",
@@ -746,6 +914,14 @@
   {
    "agency": "Griffin Entertainment",
    "birthDate": "1989-12-14",
+   "birthplace": {
+    "en": "Gwangmyeong, Gyeonggi-do, South Korea",
+    "id": "Gwangmyeong, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道光明市",
+    "ko": "한국 경기도 광명시",
+    "th": "ควังมยอง, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道光明市"
+   },
    "description": "SHINeeのリーダー。温かく柔らかい歌声の持ち主。",
    "groupKey": "shinee",
    "groupLabel": "SHINee",
@@ -777,6 +953,14 @@
   {
    "agency": "",
    "birthDate": "1991-09-23",
+   "birthplace": {
+    "en": "Daegu, South Korea",
+    "id": "Daegu, Korea Selatan",
+    "ja": "韓国・大邱広域市",
+    "ko": "한국 대구광역시",
+    "th": "แทกู, เกาหลีใต้",
+    "zh": "韩国大邱广域市"
+   },
    "description": "ラップ・ダンス・ファッションまでこなす万能型。日本語も堪能。",
    "groupKey": "shinee",
    "groupLabel": "SHINee",
@@ -802,6 +986,14 @@
   {
    "agency": "",
    "birthDate": "1990-04-08",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "SHINeeのメインボーカル。作詞作曲も手がけた。",
    "groupKey": "shinee",
    "groupLabel": "SHINee",
@@ -827,6 +1019,14 @@
   {
    "agency": "",
    "birthDate": "1991-12-09",
+   "birthplace": {
+    "en": "Incheon, South Korea",
+    "id": "Incheon, Korea Selatan",
+    "ja": "韓国・仁川広域市",
+    "ko": "한국 인천광역시",
+    "th": "อินชอน, เกาหลีใต้",
+    "zh": "韩国仁川广域市"
+   },
    "description": "スポーツ万能で俳優としても活躍。情熱的な「炎のカリスマ」。",
    "groupKey": "shinee",
    "groupLabel": "SHINee",
@@ -852,6 +1052,14 @@
   {
    "agency": "Galaxy Corporation",
    "birthDate": "1993-07-18",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "マンネでメインダンサー。ソロでも唯一無二の世界観を築く。",
    "groupKey": "shinee",
    "groupLabel": "SHINee",
@@ -888,6 +1096,14 @@
   {
    "agency": "",
    "birthDate": "1990-03-26",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "EXOの最年長。童顔とパワフルなダンスのギャップが魅力。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -919,6 +1135,14 @@
   {
    "agency": "",
    "birthDate": "1991-05-22",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "EXOのリーダー。ミュージカル・ドラマでも活躍。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -944,6 +1168,14 @@
   {
    "agency": "Victoria Studio",
    "birthDate": "1987-02-02",
+   "birthplace": {
+    "en": "Qingdao, Shandong, China",
+    "id": "Qingdao, Shandong, Tiongkok",
+    "ja": "中国・山東省青島市",
+    "ko": "중국 산둥성 칭다오시",
+    "th": "ชิงเต่า, ชานตง, จีน",
+    "zh": "中国山东省青岛市"
+   },
    "description": "f(x)のリーダーでメインダンサー。中国出身、女優としても活躍。",
    "groupKey": "fx",
    "groupLabel": "f(x)",
@@ -969,6 +1201,14 @@
   {
    "agency": "Steel Wool Entertainment",
    "birthDate": "1992-09-18",
+   "birthplace": {
+    "en": "Los Angeles, California, USA",
+    "id": "Los Angeles, California, AS",
+    "ja": "アメリカ・カリフォルニア州ロサンゼルス",
+    "ko": "미국 캘리포니아주 로스앤젤레스",
+    "th": "ลอสแอนเจลิส, แคลิฟอร์เนีย, สหรัฐอเมริกา",
+    "zh": "美国加利福尼亚州洛杉矶"
+   },
    "description": "アメリカ出身のメインラッパー。ボーイッシュな魅力と明るい性格。",
    "groupKey": "fx",
    "groupLabel": "f(x)",
@@ -1010,6 +1250,14 @@
   {
    "agency": "Grida Entertainment",
    "birthDate": "1993-08-12",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "f(x)のメインボーカル。ミュージカルでも活躍する歌唱力。",
    "groupKey": "fx",
    "groupLabel": "f(x)",
@@ -1041,6 +1289,14 @@
   {
    "agency": "",
    "birthDate": "1994-03-29",
+   "birthplace": {
+    "en": "Yangsan, South Gyeongsang, South Korea",
+    "id": "Yangsan, Gyeongsang Selatan, Korea Selatan",
+    "ja": "韓国・慶尚南道梁山市",
+    "ko": "한국 경상남도 양산시",
+    "th": "ยังซาน, คยองซังนัมโด, เกาหลีใต้",
+    "zh": "韩国庆尚南道梁山市"
+   },
    "description": "f(x)のビジュアル担当。子役出身で女優としても活躍した。",
    "groupKey": "fx",
    "groupLabel": "f(x)",
@@ -1066,6 +1322,14 @@
   {
    "agency": "BANA (Beasts And Natives Alike)",
    "birthDate": "1994-10-24",
+   "birthplace": {
+    "en": "San Francisco, California, USA",
+    "id": "San Francisco, California, AS",
+    "ja": "アメリカ・カリフォルニア州サンフランシスコ",
+    "ko": "미국 캘리포니아주 샌프란시스코",
+    "th": "ซานฟรานซิสโก, แคลิฟอร์เนีย, สหรัฐอเมริกา",
+    "zh": "美国加利福尼亚州旧金山"
+   },
    "description": "アメリカ出身でセンター。少女時代ジェシカの妹、女優としても活躍。",
    "groupKey": "fx",
    "groupLabel": "f(x)",
@@ -1091,6 +1355,14 @@
   {
    "agency": "Chromosome Entertainment Group",
    "birthDate": "1991-10-07",
+   "birthplace": {
+    "en": "Changsha, Hunan, China",
+    "id": "Changsha, Hunan, Tiongkok",
+    "ja": "中国・湖南省長沙市",
+    "ko": "중국 후난성 창사시",
+    "th": "ฉางซา, หูหนาน, จีน",
+    "zh": "中国湖南省长沙市"
+   },
    "description": "中国出身のメインダンサー。ソロ・プロデューサーとしても活動。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -1127,6 +1399,14 @@
   {
    "agency": "",
    "birthDate": "1992-05-06",
+   "birthplace": {
+    "en": "Bucheon, Gyeonggi-do, South Korea",
+    "id": "Bucheon, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道富川市",
+    "ko": "한국 경기도 부천시",
+    "th": "พูชอน, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道富川市"
+   },
    "description": "メインボーカル。ソロでもミリオンセラーを記録する人気。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -1163,6 +1443,14 @@
   {
    "agency": "",
    "birthDate": "1992-09-21",
+   "birthplace": {
+    "en": "Daejeon, South Korea",
+    "id": "Daejeon, Korea Selatan",
+    "ja": "韓国・大田広域市",
+    "ko": "한국 대전광역시",
+    "th": "แทจอน, เกาหลีใต้",
+    "zh": "韩国大田广域市"
+   },
    "description": "メインボーカル。高音の美しさで知られる歌唱力。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -1199,6 +1487,14 @@
   {
    "agency": "",
    "birthDate": "1992-11-27",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "ラッパーで作詞作曲も。ギターやドラムもこなす音楽家。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -1224,6 +1520,14 @@
   {
    "agency": "Blitzway Entertainment",
    "birthDate": "1993-01-12",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "メインボーカルで俳優としても高く評価される演技派。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -1249,6 +1553,14 @@
   {
    "agency": "",
    "birthDate": "1994-01-14",
+   "birthplace": {
+    "en": "Suncheon, South Jeolla, South Korea",
+    "id": "Suncheon, Jeolla Selatan, Korea Selatan",
+    "ja": "韓国・全羅南道順天市",
+    "ko": "한국 전라남도 순천시",
+    "th": "ซุนชอน, ชอลลานัมโด, เกาหลีใต้",
+    "zh": "韩国全罗南道顺天市"
+   },
    "description": "メインダンサー。圧倒的な表現力で「ダンスの神」と称される。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -1274,6 +1586,14 @@
   {
    "agency": "",
    "birthDate": "1994-04-12",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "EXOのマンネ。モデル・俳優としても活躍。",
    "groupKey": "exo",
    "groupLabel": "EXO",
@@ -1299,6 +1619,14 @@
   {
    "agency": "",
    "birthDate": "1991-03-29",
+   "birthplace": {
+    "en": "Daegu, South Korea",
+    "id": "Daegu, Korea Selatan",
+    "ja": "韓国・大邱広域市",
+    "ko": "한국 대구광역시",
+    "th": "แทกู, เกาหลีใต้",
+    "zh": "韩国大邱广域市"
+   },
    "description": "Red Velvetのリーダー。圧倒的なビジュアルで知られる。",
    "groupKey": "redvelvet",
    "groupLabel": "Red Velvet",
@@ -1330,6 +1658,14 @@
   {
    "agency": "",
    "birthDate": "1994-02-10",
+   "birthplace": {
+    "en": "Ansan, Gyeonggi-do, South Korea",
+    "id": "Ansan, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道安山市",
+    "ko": "한국 경기도 안산시",
+    "th": "อันซาน, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道安山市"
+   },
    "description": "メインダンサーでメインボーカル。ソロ活動も。",
    "groupKey": "redvelvet",
    "groupLabel": "Red Velvet",
@@ -1361,6 +1697,14 @@
   {
    "agency": "ASND",
    "birthDate": "1994-02-21",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "メインボーカル。カナダ育ちで英語も堪能。",
    "groupKey": "redvelvet",
    "groupLabel": "Red Velvet",
@@ -1397,6 +1741,14 @@
   {
    "agency": "",
    "birthDate": "1996-09-03",
+   "birthplace": {
+    "en": "Jeju City, Jeju-do, South Korea",
+    "id": "Kota Jeju, Jeju-do, Korea Selatan",
+    "ja": "韓国・済州特別自治道済州市",
+    "ko": "한국 제주특별자치도 제주시",
+    "th": "นครเชจู, เชจูโด, เกาหลีใต้",
+    "zh": "韩国济州特别自治道济州市"
+   },
    "description": "甘い歌声と明るい笑顔。ドラマ・バラエティでも活躍。",
    "groupKey": "redvelvet",
    "groupLabel": "Red Velvet",
@@ -1428,6 +1780,14 @@
   {
    "agency": "Blitzway Entertainment",
    "birthDate": "1999-03-05",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "マンネ。作詞作曲や演技にも挑戦する多才なメンバー。",
    "groupKey": "redvelvet",
    "groupLabel": "Red Velvet",
@@ -1459,6 +1819,14 @@
   {
    "agency": "",
    "birthDate": "1995-02-09",
+   "birthplace": {
+    "en": "Chicago, Illinois, USA",
+    "id": "Chicago, Illinois, AS",
+    "ja": "アメリカ・イリノイ州シカゴ",
+    "ko": "미국 일리노이주 시카고",
+    "th": "ชิคาโก, อิลลินอยส์, สหรัฐอเมริกา",
+    "zh": "美国伊利诺伊州芝加哥"
+   },
    "description": "アメリカ出身。DJとしても活動するムードメーカー。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127",
@@ -1484,6 +1852,14 @@
   {
    "agency": "",
    "birthDate": "1995-07-01",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "NCT 127のリーダー。作詞作曲・振付まで手がける中心人物。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127",
@@ -1509,6 +1885,14 @@
   {
    "agency": "",
    "birthDate": "1995-10-26",
+   "birthplace": {
+    "en": "Kadoma, Osaka, Japan",
+    "id": "Kadoma, Osaka, Jepang",
+    "ja": "日本・大阪府門真市",
+    "ko": "일본 오사카부 가도마시",
+    "th": "คาโดมะ, โอซากะ, ญี่ปุ่น",
+    "zh": "日本大阪府门真市"
+   },
    "description": "大阪出身の日本人メンバー。俳優としても活躍。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127",
@@ -1534,6 +1918,14 @@
   {
    "agency": "",
    "birthDate": "1996-02-01",
+   "birthplace": {
+    "en": "Guri, Gyeonggi-do, South Korea",
+    "id": "Guri, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道九里市",
+    "ko": "한국 경기도 구리시",
+    "th": "คูรี, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道九里市"
+   },
    "description": "メインボーカル。ミュージカル主演も務める歌声。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127",
@@ -1559,6 +1951,14 @@
   {
    "agency": "",
    "birthDate": "1997-02-14",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "メインボーカルでビジュアル担当。俳優としても活躍。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127",
@@ -1584,6 +1984,14 @@
   {
    "agency": "",
    "birthDate": "1998-02-19",
+   "birthplace": {
+    "en": "Gunpo, Gyeonggi-do, South Korea",
+    "id": "Gunpo, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道軍浦市",
+    "ko": "한국 경기도 군포시",
+    "th": "คุนโพ, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道军浦市"
+   },
    "description": "甘い歌声と愛嬌たっぷりのキャラクター。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127",
@@ -1609,6 +2017,14 @@
   {
    "agency": "",
    "birthDate": "2000-06-06",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "NCT 127とNCT DREAMを兼任。唯一無二の歌声の持ち主。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127 / NCT DREAM",
@@ -1636,6 +2052,14 @@
   {
    "agency": "Upper Room",
    "birthDate": "1999-08-02",
+   "birthplace": {
+    "en": "Toronto, Ontario, Canada",
+    "id": "Toronto, Ontario, Kanada",
+    "ja": "カナダ・オンタリオ州トロント",
+    "ko": "캐나다 온타리오주 토론토",
+    "th": "โทรอนโต, ออนแทรีโอ, แคนาดา",
+    "zh": "加拿大安大略省多伦多"
+   },
    "description": "NCT 127とNCT DREAMの元メンバー。カナダ出身のメインラッパーで、作詞も手がける。ソロでも活動する。",
    "groupKey": "nct127",
    "groupLabel": "NCT 127 / NCT DREAM（元メンバー）",
@@ -1663,6 +2087,14 @@
   {
    "agency": "",
    "birthDate": "2000-03-23",
+   "birthplace": {
+    "en": "Jilin City, Jilin, China",
+    "id": "Kota Jilin, Jilin, Tiongkok",
+    "ja": "中国・吉林省吉林市",
+    "ko": "중국 지린성 지린시",
+    "th": "นครจี๋หลิน, มณฑลจี๋หลิน, จีน",
+    "zh": "中国吉林省吉林市"
+   },
    "description": "中国出身。澄んだ歌声と絵の才能でも知られる。",
    "groupKey": "nctdream",
    "groupLabel": "NCT DREAM",
@@ -1688,6 +2120,14 @@
   {
    "agency": "",
    "birthDate": "2000-04-23",
+   "birthplace": {
+    "en": "Incheon, South Korea",
+    "id": "Incheon, Korea Selatan",
+    "ja": "韓国・仁川広域市",
+    "ko": "한국 인천광역시",
+    "th": "อินชอน, เกาหลีใต้",
+    "zh": "韩国仁川广域市"
+   },
    "description": "メインダンサーでラッパー。NCT JNJMとしても活動。",
    "groupKey": "nctdream",
    "groupLabel": "NCT DREAM",
@@ -1713,6 +2153,7 @@
   {
    "agency": "",
    "birthDate": "2000-08-13",
+   "birthplace": null,
    "description": "センターでビジュアル担当。NCT JNJMとしても活動。",
    "groupKey": "nctdream",
    "groupLabel": "NCT DREAM",
@@ -1738,6 +2179,14 @@
   {
    "agency": "",
    "birthDate": "2001-11-22",
+   "birthplace": {
+    "en": "Shanghai, China",
+    "id": "Shanghai, Tiongkok",
+    "ja": "中国・上海市",
+    "ko": "중국 상하이시",
+    "th": "เซี่ยงไฮ้, จีน",
+    "zh": "中国上海市"
+   },
    "description": "中国出身のメインボーカル。ピアノも得意。",
    "groupKey": "nctdream",
    "groupLabel": "NCT DREAM",
@@ -1763,6 +2212,14 @@
   {
    "agency": "",
    "birthDate": "2002-02-05",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "NCT DREAMのマンネ。ダンスの実力は折り紙付き。",
    "groupKey": "nctdream",
    "groupLabel": "NCT DREAM",
@@ -1788,6 +2245,14 @@
   {
    "agency": "",
    "birthDate": "1996-01-01",
+   "birthplace": {
+    "en": "Sanming, Fujian, China",
+    "id": "Sanming, Fujian, Tiongkok",
+    "ja": "中国・福建省三明市",
+    "ko": "중국 푸젠성 싼밍시",
+    "th": "ซานหมิง, ฝูเจี้ยน, จีน",
+    "zh": "中国福建省三明市"
+   },
    "description": "WayVのリーダー。作詞作曲・編曲も手がける音楽家。",
    "groupKey": "wayv",
    "groupLabel": "WayV",
@@ -1813,6 +2278,14 @@
   {
    "agency": "ILLIMNT",
    "birthDate": "1996-02-27",
+   "birthplace": {
+    "en": "Bangkok, Thailand",
+    "id": "Bangkok, Thailand",
+    "ja": "タイ・バンコク",
+    "ko": "태국 방콕",
+    "th": "กรุงเทพฯ, ไทย",
+    "zh": "泰国曼谷"
+   },
    "description": "タイ出身。ダンスと歌、絵画までこなす芸術家肌。",
    "groupKey": "wayv",
    "groupLabel": "WayV",
@@ -1854,6 +2327,14 @@
   {
    "agency": "",
    "birthDate": "1999-08-08",
+   "birthplace": {
+    "en": "Dongguan, Guangdong, China",
+    "id": "Dongguan, Guangdong, Tiongkok",
+    "ja": "中国・広東省東莞市",
+    "ko": "중국 광둥성 둥관시",
+    "th": "ตงกว่าน, กวางตุ้ง, จีน",
+    "zh": "中国广东省东莞市"
+   },
    "description": "メインボーカル。作詞作曲も手がける。",
    "groupKey": "wayv",
    "groupLabel": "WayV",
@@ -1879,6 +2360,14 @@
   {
    "agency": "",
    "birthDate": "1999-09-28",
+   "birthplace": {
+    "en": "Macau, China",
+    "id": "Makau",
+    "ja": "マカオ",
+    "ko": "마카오",
+    "th": "มาเก๊า",
+    "zh": "澳门"
+   },
    "description": "マカオ出身のラッパー。明るいキャラクター。",
    "groupKey": "wayv",
    "groupLabel": "WayV",
@@ -1904,6 +2393,14 @@
   {
    "agency": "",
    "birthDate": "2000-10-10",
+   "birthplace": {
+    "en": "New Taipei City, Taiwan",
+    "id": "Kota New Taipei, Taiwan",
+    "ja": "台湾・新北市",
+    "ko": "대만 신베이시",
+    "th": "นครซินเป่ย์, ไต้หวัน",
+    "zh": "台湾新北市"
+   },
    "description": "台湾出身のラッパー。ドイツ語も話せるマルチリンガル。",
    "groupKey": "wayv",
    "groupLabel": "WayV",
@@ -1929,6 +2426,14 @@
   {
    "agency": "",
    "birthDate": "2002-05-11",
+   "birthplace": {
+    "en": "Mokpo, South Jeolla, South Korea",
+    "id": "Mokpo, Jeolla Selatan, Korea Selatan",
+    "ja": "韓国・全羅南道木浦市",
+    "ko": "한국 전라남도 목포시",
+    "th": "มกโพ, ชอลลานัมโด, เกาหลีใต้",
+    "zh": "韩国全罗南道木浦市"
+   },
    "description": "NCT WISHのリーダー。安定感のある歌声。",
    "groupKey": "nctwish",
    "groupLabel": "NCT WISH",
@@ -1954,6 +2459,14 @@
   {
    "agency": "",
    "birthDate": "2003-06-28",
+   "birthplace": {
+    "en": "Fukui Prefecture, Japan",
+    "id": "Prefektur Fukui, Jepang",
+    "ja": "日本・福井県",
+    "ko": "일본 후쿠이현",
+    "th": "จังหวัดฟูกูอิ, ญี่ปุ่น",
+    "zh": "日本福井县"
+   },
    "description": "ダンスとアクロバットが得意なパフォーマー。",
    "groupKey": "nctwish",
    "groupLabel": "NCT WISH",
@@ -1979,6 +2492,14 @@
   {
    "agency": "",
    "birthDate": "2004-04-05",
+   "birthplace": {
+    "en": "Tokyo, Japan",
+    "id": "Tokyo, Jepang",
+    "ja": "日本・東京都",
+    "ko": "일본 도쿄도",
+    "th": "โตเกียว, ญี่ปุ่น",
+    "zh": "日本东京都"
+   },
    "description": "日本人メンバー。澄んだ歌声と爽やかな魅力。",
    "groupKey": "nctwish",
    "groupLabel": "NCT WISH",
@@ -2004,6 +2525,14 @@
   {
    "agency": "",
    "birthDate": "2005-06-21",
+   "birthplace": {
+    "en": "Daegu, South Korea",
+    "id": "Daegu, Korea Selatan",
+    "ja": "韓国・大邱広域市",
+    "ko": "한국 대구광역시",
+    "th": "แทกู, เกาหลีใต้",
+    "zh": "韩国大邱广域市"
+   },
    "description": "メインボーカル。伸びやかな高音が魅力。",
    "groupKey": "nctwish",
    "groupLabel": "NCT WISH",
@@ -2029,6 +2558,14 @@
   {
    "agency": "",
    "birthDate": "2007-08-04",
+   "birthplace": {
+    "en": "Kyoto Prefecture, Japan",
+    "id": "Prefektur Kyoto, Jepang",
+    "ja": "日本・京都府",
+    "ko": "일본 교토부",
+    "th": "จังหวัดเกียวโต, ญี่ปุ่น",
+    "zh": "日本京都府"
+   },
    "description": "日本人メンバーでマンネライン。愛嬌たっぷり。",
    "groupKey": "nctwish",
    "groupLabel": "NCT WISH",
@@ -2054,6 +2591,14 @@
   {
    "agency": "",
    "birthDate": "2007-11-18",
+   "birthplace": {
+    "en": "Ishikawa Prefecture, Japan",
+    "id": "Prefektur Ishikawa, Jepang",
+    "ja": "日本・石川県",
+    "ko": "일본 이시카와현",
+    "th": "จังหวัดอิชิกาวะ, ญี่ปุ่น",
+    "zh": "日本石川县"
+   },
    "description": "日本人メンバーでマンネ。ラップも担当。",
    "groupKey": "nctwish",
    "groupLabel": "NCT WISH",
@@ -2079,6 +2624,14 @@
   {
    "agency": "",
    "birthDate": "2000-04-11",
+   "birthplace": {
+    "en": "Suwon, Gyeonggi-do, South Korea",
+    "id": "Suwon, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道水原市",
+    "ko": "한국 경기도 수원시",
+    "th": "ซูวอน, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道水原市"
+   },
    "description": "aespaのリーダー。圧倒的なビジュアルとダンス。",
    "groupKey": "aespa",
    "groupLabel": "aespa",
@@ -2104,6 +2657,14 @@
   {
    "agency": "",
    "birthDate": "2000-10-30",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "日本出身のラッパー。英語・韓国語・日本語を操る。",
    "groupKey": "aespa",
    "groupLabel": "aespa",
@@ -2129,6 +2690,14 @@
   {
    "agency": "",
    "birthDate": "2001-01-01",
+   "birthplace": {
+    "en": "Busan, South Korea",
+    "id": "Busan, Korea Selatan",
+    "ja": "韓国・釜山広域市",
+    "ko": "한국 부산광역시",
+    "th": "ปูซาน, เกาหลีใต้",
+    "zh": "韩国釜山广域市"
+   },
    "description": "メインボーカルでダンスもこなす万能型。",
    "groupKey": "aespa",
    "groupLabel": "aespa",
@@ -2154,6 +2723,14 @@
   {
    "agency": "",
    "birthDate": "2002-10-23",
+   "birthplace": {
+    "en": "Harbin, Heilongjiang, China",
+    "id": "Harbin, Heilongjiang, Tiongkok",
+    "ja": "中国・黒竜江省ハルビン市",
+    "ko": "중국 헤이룽장성 하얼빈시",
+    "th": "ฮาร์บิน, เฮย์หลงเจียง, จีน",
+    "zh": "中国黑龙江省哈尔滨市"
+   },
    "description": "中国出身のメインボーカル。パワフルな歌声。",
    "groupKey": "aespa",
    "groupLabel": "aespa",
@@ -2179,6 +2756,14 @@
   {
    "agency": "",
    "birthDate": "2000-11-25",
+   "birthplace": {
+    "en": "Zama, Kanagawa, Japan",
+    "id": "Zama, Kanagawa, Jepang",
+    "ja": "日本・神奈川県座間市",
+    "ko": "일본 가나가와현 자마시",
+    "th": "ซามะ, คานางาวะ, ญี่ปุ่น",
+    "zh": "日本神奈川县座间市"
+   },
    "description": "日本人メンバー。ダンスの実力で知られるパフォーマー。",
    "groupKey": "riize",
    "groupLabel": "RIIZE",
@@ -2204,6 +2789,14 @@
   {
    "agency": "",
    "birthDate": "2001-03-19",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "端正なビジュアルと落ち着いた佇まい。",
    "groupKey": "riize",
    "groupLabel": "RIIZE",
@@ -2229,6 +2822,14 @@
   {
    "agency": "",
    "birthDate": "2001-09-13",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "ラッパー。高身長と爽やかな笑顔が魅力。",
    "groupKey": "riize",
    "groupLabel": "RIIZE",
@@ -2254,6 +2855,14 @@
   {
    "agency": "",
    "birthDate": "2002-03-02",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "センター。ギターも弾けるビジュアル担当。",
    "groupKey": "riize",
    "groupLabel": "RIIZE",
@@ -2279,6 +2888,14 @@
   {
    "agency": "",
    "birthDate": "2003-11-21",
+   "birthplace": {
+    "en": "Siheung, Gyeonggi-do, South Korea",
+    "id": "Siheung, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道始興市",
+    "ko": "한국 경기도 시흥시",
+    "th": "ชีฮึง, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道始兴市"
+   },
    "description": "メインボーカル。伸びやかで力強い歌声。",
    "groupKey": "riize",
    "groupLabel": "RIIZE",
@@ -2304,6 +2921,14 @@
   {
    "agency": "",
    "birthDate": "2004-03-21",
+   "birthplace": {
+    "en": "Boston, Massachusetts, USA",
+    "id": "Boston, Massachusetts, AS",
+    "ja": "アメリカ・マサチューセッツ州ボストン",
+    "ko": "미국 매사추세츠주 보스턴",
+    "th": "บอสตัน, แมสซาชูเซตส์, สหรัฐอเมริกา",
+    "zh": "美国马萨诸塞州波士顿"
+   },
    "description": "アメリカ育ちのマンネ。チェロも弾ける音楽家。",
    "groupKey": "riize",
    "groupLabel": "RIIZE",
@@ -2329,6 +2954,14 @@
   {
    "agency": "",
    "birthDate": "2006-03-28",
+   "birthplace": {
+    "en": "Denpasar, Bali, Indonesia",
+    "id": "Denpasar, Bali, Indonesia",
+    "ja": "インドネシア・バリ州デンパサール",
+    "ko": "인도네시아 발리주 덴파사르",
+    "th": "เด็นปาซาร์, บาหลี, อินโดนีเซีย",
+    "zh": "印度尼西亚巴厘省登巴萨"
+   },
    "description": "インドネシア出身。SM初のインドネシア人アーティスト。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2354,6 +2987,14 @@
   {
    "agency": "",
    "birthDate": "2006-09-07",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "Hearts2Heartsのリーダー。ラップも担当。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2379,6 +3020,14 @@
   {
    "agency": "",
    "birthDate": "2007-04-12",
+   "birthplace": {
+    "en": "Wonju, Gangwon-do, South Korea",
+    "id": "Wonju, Gangwon-do, Korea Selatan",
+    "ja": "韓国・江原道原州市",
+    "ko": "한국 강원도 원주시",
+    "th": "วอนจู, คังวอนโด, เกาหลีใต้",
+    "zh": "韩国江原道原州市"
+   },
    "description": "メインボーカル。安定した歌唱力が魅力。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2404,6 +3053,14 @@
   {
    "agency": "",
    "birthDate": "2007-06-18",
+   "birthplace": {
+    "en": "Ulsan, South Korea",
+    "id": "Ulsan, Korea Selatan",
+    "ja": "韓国・蔚山広域市",
+    "ko": "한국 울산광역시",
+    "th": "อุลซาน, เกาหลีใต้",
+    "zh": "韩国蔚山广域市"
+   },
    "description": "カナダ出身。英語も堪能なボーカリスト。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2429,6 +3086,14 @@
   {
    "agency": "",
    "birthDate": "2008-12-03",
+   "birthplace": {
+    "en": "Goyang, Gyeonggi-do, South Korea",
+    "id": "Goyang, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道高陽市",
+    "ko": "한국 경기도 고양시",
+    "th": "โคยัง, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道高阳市"
+   },
    "description": "メインダンサー。キレのあるパフォーマンス。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2454,6 +3119,14 @@
   {
    "agency": "",
    "birthDate": "2008-12-20",
+   "birthplace": {
+    "en": "Suwon, Gyeonggi-do, South Korea",
+    "id": "Suwon, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道水原市",
+    "ko": "한국 경기도 수원시",
+    "th": "ซูวอน, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道水原市"
+   },
    "description": "澄んだ歌声と爽やかな魅力のボーカリスト。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2479,6 +3152,14 @@
   {
    "agency": "",
    "birthDate": "2009-10-09",
+   "birthplace": {
+    "en": "Seoul, South Korea",
+    "id": "Seoul, Korea Selatan",
+    "ja": "韓国・ソウル特別市",
+    "ko": "한국 서울특별시",
+    "th": "โซล, เกาหลีใต้",
+    "zh": "韩国首尔"
+   },
    "description": "ビジュアル担当。柔らかな雰囲気が魅力。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2504,6 +3185,14 @@
   {
    "agency": "",
    "birthDate": "2010-04-19",
+   "birthplace": {
+    "en": "Yangsan, South Gyeongsang, South Korea",
+    "id": "Yangsan, Gyeongsang Selatan, Korea Selatan",
+    "ja": "韓国・慶尚南道梁山市",
+    "ko": "한국 경상남도 양산시",
+    "th": "ยังซาน, คยองซังนัมโด, เกาหลีใต้",
+    "zh": "韩国庆尚南道梁山市"
+   },
    "description": "マンネ。愛嬌たっぷりの笑顔が魅力。",
    "groupKey": "hearts2hearts",
    "groupLabel": "Hearts2Hearts",
@@ -2529,6 +3218,14 @@
   {
    "agency": "",
    "birthDate": "2003-10-02",
+   "birthplace": {
+    "en": "Goyang, Gyeonggi-do, South Korea",
+    "id": "Goyang, Gyeonggi-do, Korea Selatan",
+    "ja": "韓国・京畿道高陽市",
+    "ko": "한국 경기도 고양시",
+    "th": "โคยัง, คยองกีโด, เกาหลีใต้",
+    "zh": "韩国京畿道高阳市"
+   },
    "description": "XngHan&Xoulの中心。ダンサーたちと創る新しい形の活動。",
    "groupKey": "xnghan",
    "groupLabel": "XngHan&Xoul",
@@ -2554,6 +3251,14 @@
   {
    "agency": "",
    "birthDate": "2003-10-24",
+   "birthplace": {
+    "en": "South Korea",
+    "id": "Korea Selatan",
+    "ja": "韓国",
+    "ko": "한국",
+    "th": "เกาหลีใต้",
+    "zh": "韩国"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2579,6 +3284,14 @@
   {
    "agency": "",
    "birthDate": "2004-04-19",
+   "birthplace": {
+    "en": "South Korea",
+    "id": "Korea Selatan",
+    "ja": "韓国",
+    "ko": "한국",
+    "th": "เกาหลีใต้",
+    "zh": "韩国"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2604,6 +3317,14 @@
   {
    "agency": "",
    "birthDate": "2004-12-27",
+   "birthplace": {
+    "en": "USA",
+    "id": "AS",
+    "ja": "アメリカ",
+    "ko": "미국",
+    "th": "สหรัฐอเมริกา",
+    "zh": "美国"
+   },
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
@@ -2629,6 +3350,14 @@
   {
    "agency": "",
    "birthDate": "2005-08-11",
+   "birthplace": {
+    "en": "South Korea",
+    "id": "Korea Selatan",
+    "ja": "韓国",
+    "ko": "한국",
+    "th": "เกาหลีใต้",
+    "zh": "韩国"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2654,6 +3383,14 @@
   {
    "agency": "",
    "birthDate": "2006-01-20",
+   "birthplace": {
+    "en": "Japan",
+    "id": "Jepang",
+    "ja": "日本",
+    "ko": "일본",
+    "th": "ญี่ปุ่น",
+    "zh": "日本"
+   },
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
@@ -2679,6 +3416,14 @@
   {
    "agency": "",
    "birthDate": "2006-01-27",
+   "birthplace": {
+    "en": "Japan",
+    "id": "Jepang",
+    "ja": "日本",
+    "ko": "일본",
+    "th": "ญี่ปุ่น",
+    "zh": "日本"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2704,6 +3449,14 @@
   {
    "agency": "",
    "birthDate": "2006-02-12",
+   "birthplace": {
+    "en": "South Korea",
+    "id": "Korea Selatan",
+    "ja": "韓国",
+    "ko": "한국",
+    "th": "เกาหลีใต้",
+    "zh": "韩国"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2729,6 +3482,14 @@
   {
    "agency": "",
    "birthDate": "2006-03-05",
+   "birthplace": {
+    "en": "Japan",
+    "id": "Jepang",
+    "ja": "日本",
+    "ko": "일본",
+    "th": "ญี่ปุ่น",
+    "zh": "日本"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2754,6 +3515,14 @@
   {
    "agency": "",
    "birthDate": "2006-08-05",
+   "birthplace": {
+    "en": "South Korea",
+    "id": "Korea Selatan",
+    "ja": "韓国",
+    "ko": "한국",
+    "th": "เกาหลีใต้",
+    "zh": "韩国"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2779,6 +3548,14 @@
   {
    "agency": "",
    "birthDate": "2007-05-26",
+   "birthplace": {
+    "en": "Thailand / United Kingdom",
+    "id": "Thailand·Britania Raya",
+    "ja": "タイ・イギリス",
+    "ko": "태국·영국",
+    "th": "ไทย·สหราชอาณาจักร",
+    "zh": "泰国·英国"
+   },
    "description": "XTNSのメンバー。SMTR25出身で、2027年1月11日にデビュー。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2805,6 +3582,14 @@
   {
    "agency": "",
    "birthDate": "2007-08-03",
+   "birthplace": {
+    "en": "Thailand",
+    "id": "Thailand",
+    "ja": "タイ",
+    "ko": "태국",
+    "th": "ไทย",
+    "zh": "泰国"
+   },
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
@@ -2830,6 +3615,14 @@
   {
    "agency": "",
    "birthDate": "2007-09-14",
+   "birthplace": {
+    "en": "Japan",
+    "id": "Jepang",
+    "ja": "日本",
+    "ko": "일본",
+    "th": "ญี่ปุ่น",
+    "zh": "日本"
+   },
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
@@ -2855,6 +3648,14 @@
   {
    "agency": "",
    "birthDate": "2008-02-16",
+   "birthplace": {
+    "en": "South Korea",
+    "id": "Korea Selatan",
+    "ja": "韓国",
+    "ko": "한국",
+    "th": "เกาหลีใต้",
+    "zh": "韩国"
+   },
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
@@ -2880,6 +3681,14 @@
   {
    "agency": "",
    "birthDate": "2008-04-01",
+   "birthplace": {
+    "en": "Thailand",
+    "id": "Thailand",
+    "ja": "タイ",
+    "ko": "태국",
+    "th": "ไทย",
+    "zh": "泰国"
+   },
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
@@ -2905,6 +3714,14 @@
   {
    "agency": "",
    "birthDate": "2008-11-19",
+   "birthplace": {
+    "en": "South Korea",
+    "id": "Korea Selatan",
+    "ja": "韓国",
+    "ko": "한국",
+    "th": "เกาหลีใต้",
+    "zh": "韩国"
+   },
    "description": "SMTR25として公式に公開されている練習生。",
    "groupKey": "smtr25",
    "groupLabel": "SMTR25",
@@ -2930,6 +3747,7 @@
   {
    "agency": "",
    "birthDate": "",
+   "birthplace": null,
    "description": "XTNSの新メンバー。SMTR25の公開メンバーではなく、新メンバーとして合流してデビュー。誕生日と公式写真はまだ公開されていない。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
@@ -2953,6 +3771,14 @@
   {
    "agency": "Beijing Zhaoyao Culture Media Studio",
    "birthDate": "1997-10-28",
+   "birthplace": {
+    "en": "Wenzhou, Zhejiang, China",
+    "id": "Wenzhou, Zhejiang, Tiongkok",
+    "ja": "中国・浙江省温州市",
+    "ko": "중국 저장성 원저우시",
+    "th": "เวินโจว, เจ้อเจียง, จีน",
+    "zh": "中国浙江省温州市"
+   },
    "description": "WayVとNCT 127の元メンバー。中国出身のダンサーで、俳優としても活動する。",
    "groupKey": "wayv",
    "groupLabel": "WayV / NCT 127（元メンバー）",
@@ -2980,6 +3806,14 @@
   {
    "agency": "",
    "birthDate": "1996-12-16",
+   "birthplace": {
+    "en": "Fukuoka Prefecture, Japan",
+    "id": "Prefektur Fukuoka, Jepang",
+    "ja": "日本・福岡県",
+    "ko": "일본 후쿠오카현",
+    "th": "จังหวัดฟูกูโอกะ, ญี่ปุ่น",
+    "zh": "日本福冈县"
+   },
    "description": "SMROOKIES出身の日本人元練習生。ラップとDJが得意で、アート活動も行う。",
    "groupKey": "shohei",
    "groupLabel": "SMROOKIES出身（元練習生）",
@@ -23075,13 +23909,35 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-30T09:54:41.342Z",
+ "generatedAt": "2026-12-30T10:54:09.474Z",
  "groups": [
   {
    "color": "#92400e",
    "colorDark": "#fcd34d",
    "key": "kangta",
-   "label": "KANGTA"
+   "label": "KANGTA",
+   "sns": [
+    {
+     "label": "X @kangta",
+     "platform": "X",
+     "url": "https://x.com/kangta"
+    },
+    {
+     "label": "Instagram @an_chil_hyun",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/an_chil_hyun"
+    },
+    {
+     "label": "YouTube @kangtaofficial",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@kangtaofficial"
+    },
+    {
+     "label": "TikTok @kangta.official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@kangta.official"
+    }
+   ]
   },
   {
    "accent": "#facc15",
@@ -23090,25 +23946,113 @@
    "colorDark": "#fde047",
    "key": "boa",
    "label": "BoA",
-   "onColor": "#422006"
+   "onColor": "#422006",
+   "sns": [
+    {
+     "label": "X @BoAkwon",
+     "platform": "X",
+     "url": "https://x.com/BoAkwon"
+    },
+    {
+     "label": "Instagram @boasmtown",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/boasmtown"
+    },
+    {
+     "label": "YouTube @BoA",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@BoA"
+    },
+    {
+     "label": "TikTok @boa_kwon",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@boa_kwon"
+    }
+   ]
   },
   {
    "color": "#b91c1c",
    "colorDark": "#fca5a5",
    "key": "tvxq",
-   "label": "東方神起"
+   "label": "東方神起",
+   "sns": [
+    {
+     "label": "X @TVXQ",
+     "platform": "X",
+     "url": "https://x.com/TVXQ"
+    },
+    {
+     "label": "Instagram @tvxq.official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/tvxq.official"
+    },
+    {
+     "label": "YouTube @TVXQ",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@TVXQ"
+    },
+    {
+     "label": "TikTok @tvxq_official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@tvxq_official"
+    }
+   ]
   },
   {
    "color": "#1d4ed8",
    "colorDark": "#93c5fd",
    "key": "superjunior",
-   "label": "SUPER JUNIOR"
+   "label": "SUPER JUNIOR",
+   "sns": [
+    {
+     "label": "X @SJofficial",
+     "platform": "X",
+     "url": "https://x.com/SJofficial"
+    },
+    {
+     "label": "Instagram @superjunior",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/superjunior"
+    },
+    {
+     "label": "YouTube @SUPERJUNIOR",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@SUPERJUNIOR"
+    },
+    {
+     "label": "TikTok @superjunior_smtown",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@superjunior_smtown"
+    }
+   ]
   },
   {
    "color": "#be185d",
    "colorDark": "#f9a8d4",
    "key": "snsd",
-   "label": "少女時代"
+   "label": "少女時代",
+   "sns": [
+    {
+     "label": "X @girlsgeneration",
+     "platform": "X",
+     "url": "https://x.com/girlsgeneration"
+    },
+    {
+     "label": "Instagram @girlsgeneration",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/girlsgeneration"
+    },
+    {
+     "label": "YouTube @GIRLSGENERATION",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@GIRLSGENERATION"
+    },
+    {
+     "label": "TikTok @girlsgeneration.official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@girlsgeneration.official"
+    }
+   ]
   },
   {
    "accent": "#6fe3d4",
@@ -23117,19 +24061,75 @@
    "colorDark": "#99f6e4",
    "key": "shinee",
    "label": "SHINee",
-   "onColor": "#042f2e"
+   "onColor": "#042f2e",
+   "sns": [
+    {
+     "label": "X @SHINee",
+     "platform": "X",
+     "url": "https://x.com/SHINee"
+    },
+    {
+     "label": "Instagram @shinee",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/shinee"
+    },
+    {
+     "label": "YouTube @SHINee",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@SHINee"
+    },
+    {
+     "label": "TikTok @shinee_official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@shinee_official"
+    }
+   ]
   },
   {
    "color": "#4f46e5",
    "colorDark": "#a5b4fc",
    "key": "fx",
-   "label": "f(x)"
+   "label": "f(x)",
+   "sns": [
+    {
+     "label": "Instagram @fx.official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/fx.official"
+    },
+    {
+     "label": "YouTube f(x)",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/user/fxsmtown"
+    }
+   ]
   },
   {
    "color": "#475569",
    "colorDark": "#cbd5e1",
    "key": "exo",
-   "label": "EXO"
+   "label": "EXO",
+   "sns": [
+    {
+     "label": "X @weareoneEXO",
+     "platform": "X",
+     "url": "https://x.com/weareoneEXO"
+    },
+    {
+     "label": "Instagram @weareone.exo",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/weareone.exo"
+    },
+    {
+     "label": "YouTube @weareoneEXO",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@weareoneEXO"
+    },
+    {
+     "label": "TikTok @weareone.exo_official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@weareone.exo_official"
+    }
+   ]
   },
   {
    "accent": "#ff7a5a",
@@ -23138,7 +24138,29 @@
    "colorDark": "#ffa08f",
    "key": "redvelvet",
    "label": "Red Velvet",
-   "onColor": "#431407"
+   "onColor": "#431407",
+   "sns": [
+    {
+     "label": "X @RVsmtown",
+     "platform": "X",
+     "url": "https://x.com/RVsmtown"
+    },
+    {
+     "label": "Instagram @redvelvet.smtown",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/redvelvet.smtown"
+    },
+    {
+     "label": "YouTube @RedVelvet",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@RedVelvet"
+    },
+    {
+     "label": "TikTok @redvelvet_smtown",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@redvelvet_smtown"
+    }
+   ]
   },
   {
    "accent": "#00e639",
@@ -23147,7 +24169,29 @@
    "colorDark": "#57ff8a",
    "key": "nct127",
    "label": "NCT 127",
-   "onColor": "#042b12"
+   "onColor": "#042b12",
+   "sns": [
+    {
+     "label": "X @NCTsmtown_127",
+     "platform": "X",
+     "url": "https://x.com/NCTsmtown_127"
+    },
+    {
+     "label": "Instagram @nct127",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/nct127"
+    },
+    {
+     "label": "YouTube @NCT127",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@NCT127"
+    },
+    {
+     "label": "TikTok @official_nct",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@official_nct"
+    }
+   ]
   },
   {
    "accent": "#aef200",
@@ -23156,7 +24200,29 @@
    "colorDark": "#d8ff5c",
    "key": "nctdream",
    "label": "NCT DREAM",
-   "onColor": "#2a3d00"
+   "onColor": "#2a3d00",
+   "sns": [
+    {
+     "label": "X @NCTsmtown_DREAM",
+     "platform": "X",
+     "url": "https://x.com/NCTsmtown_DREAM"
+    },
+    {
+     "label": "Instagram @nct_dream",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/nct_dream"
+    },
+    {
+     "label": "YouTube @NCTDREAM",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@NCTDREAM"
+    },
+    {
+     "label": "TikTok @official_nct",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@official_nct"
+    }
+   ]
   },
   {
    "accent": "#00cc66",
@@ -23165,7 +24231,29 @@
    "colorDark": "#3dff9e",
    "key": "wayv",
    "label": "WayV",
-   "onColor": "#002914"
+   "onColor": "#002914",
+   "sns": [
+    {
+     "label": "X @WayV_official",
+     "platform": "X",
+     "url": "https://x.com/WayV_official"
+    },
+    {
+     "label": "Instagram @wayvofficial",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/wayvofficial"
+    },
+    {
+     "label": "YouTube @WayV",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@WayV"
+    },
+    {
+     "label": "TikTok @official_wayv",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@official_wayv"
+    }
+   ]
   },
   {
    "accent": "#4dffd2",
@@ -23174,13 +24262,57 @@
    "colorDark": "#7dffdc",
    "key": "nctwish",
    "label": "NCT WISH",
-   "onColor": "#00332a"
+   "onColor": "#00332a",
+   "sns": [
+    {
+     "label": "X @nctwishofficial",
+     "platform": "X",
+     "url": "https://x.com/nctwishofficial"
+    },
+    {
+     "label": "Instagram @nctwish_official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/nctwish_official"
+    },
+    {
+     "label": "YouTube @NCTWISH",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@NCTWISH"
+    },
+    {
+     "label": "TikTok @official_nct",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@official_nct"
+    }
+   ]
   },
   {
    "color": "#6d28d9",
    "colorDark": "#c4b5fd",
    "key": "aespa",
-   "label": "aespa"
+   "label": "aespa",
+   "sns": [
+    {
+     "label": "X @aespa_official",
+     "platform": "X",
+     "url": "https://x.com/aespa_official"
+    },
+    {
+     "label": "Instagram @aespa_official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/aespa_official"
+    },
+    {
+     "label": "YouTube @aespa",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@aespa"
+    },
+    {
+     "label": "TikTok @aespa_official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@aespa_official"
+    }
+   ]
   },
   {
    "accent": "#ff8a00",
@@ -23189,7 +24321,29 @@
    "colorDark": "#ffb26b",
    "key": "riize",
    "label": "RIIZE",
-   "onColor": "#431407"
+   "onColor": "#431407",
+   "sns": [
+    {
+     "label": "X @RIIZE_official",
+     "platform": "X",
+     "url": "https://x.com/RIIZE_official"
+    },
+    {
+     "label": "Instagram @riize_official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/riize_official"
+    },
+    {
+     "label": "YouTube @RIIZE_official",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@RIIZE_official"
+    },
+    {
+     "label": "TikTok @riize_official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@riize_official"
+    }
+   ]
   },
   {
    "accent": "#7dd3fc",
@@ -23198,7 +24352,29 @@
    "colorDark": "#bae6fd",
    "key": "hearts2hearts",
    "label": "Hearts2Hearts",
-   "onColor": "#082f49"
+   "onColor": "#082f49",
+   "sns": [
+    {
+     "label": "X @Hearts2Hearts",
+     "platform": "X",
+     "url": "https://x.com/Hearts2Hearts"
+    },
+    {
+     "label": "Instagram @hearts2hearts",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/hearts2hearts"
+    },
+    {
+     "label": "YouTube @hearts2hearts.official",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@hearts2hearts.official"
+    },
+    {
+     "label": "TikTok @hearts2hearts",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@hearts2hearts"
+    }
+   ]
   },
   {
    "accent": "#027ab8",
@@ -23207,7 +24383,29 @@
    "colorDark": "#38bdf8",
    "key": "xnghan",
    "label": "XngHan&Xoul",
-   "onColor": "#ffffff"
+   "onColor": "#ffffff",
+   "sns": [
+    {
+     "label": "X @XngHan_official",
+     "platform": "X",
+     "url": "https://x.com/XngHan_official"
+    },
+    {
+     "label": "Instagram @xnghan.xoul",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/xnghan.xoul"
+    },
+    {
+     "label": "YouTube @XngHan",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@XngHan"
+    },
+    {
+     "label": "TikTok @xnghan.official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@xnghan.official"
+    }
+   ]
   },
   {
    "accent": "#06b6d4",
@@ -23216,19 +24414,65 @@
    "colorDark": "#67e8f9",
    "key": "xtns",
    "label": "XTNS",
-   "onColor": "#ffffff"
+   "onColor": "#ffffff",
+   "sns": [
+    {
+     "label": "TikTok @xtns_official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@xtns_official"
+    }
+   ]
   },
   {
    "color": "#111827",
    "colorDark": "#e5e7eb",
    "key": "shohei",
-   "label": "SHOHEI"
+   "label": "SHOHEI",
+   "sns": [
+    {
+     "label": "X @artistshohei",
+     "platform": "X",
+     "url": "https://x.com/artistshohei"
+    },
+    {
+     "label": "Instagram @_shohei_official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/_shohei_official"
+    },
+    {
+     "label": "YouTube @shoheiofficial",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@shoheiofficial"
+    }
+   ]
   },
   {
    "color": "#86198f",
    "colorDark": "#f5d0fe",
    "key": "smtr25",
-   "label": "SMTR25"
+   "label": "SMTR25",
+   "sns": [
+    {
+     "label": "X @SMTR25_official",
+     "platform": "X",
+     "url": "https://x.com/SMTR25_official"
+    },
+    {
+     "label": "Instagram @smtr25_official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/smtr25_official"
+    },
+    {
+     "label": "YouTube @SMTR25",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@SMTR25"
+    },
+    {
+     "label": "TikTok @smtr25official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@smtr25official"
+    }
+   ]
   }
  ],
  "youtubeOfficial": {
