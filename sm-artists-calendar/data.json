@@ -23053,7 +23053,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-30T05:13:51.045Z",
+ "generatedAt": "2026-12-30T05:39:54.998Z",
  "groups": [
   {
    "color": "#92400e",
@@ -23188,12 +23188,6 @@
    "onColor": "#ffffff"
   },
   {
-   "color": "#86198f",
-   "colorDark": "#f5d0fe",
-   "key": "smtr25",
-   "label": "SMTR25"
-  },
-  {
    "accent": "#06b6d4",
    "accentDark": "#22d3ee",
    "color": "#155e75",
@@ -23207,6 +23201,12 @@
    "colorDark": "#e5e7eb",
    "key": "shohei",
    "label": "SHOHEI"
+  },
+  {
+   "color": "#86198f",
+   "colorDark": "#f5d0fe",
+   "key": "smtr25",
+   "label": "SMTR25"
   }
  ],
  "youtubeOfficial": {
