@@ -600,7 +600,7 @@
   },
   {
    "birthDate": "1990-03-26",
-   "description": "EXOの最年長。童顔とパワフルなダンスのギャップが魅力。",
+   "description": "EXOの最年長。童顔とパワフルなダンスのギャップが魅力。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
    "groupLabel": "EXO",
    "id": 25,
@@ -784,7 +784,7 @@
   },
   {
    "birthDate": "1992-05-06",
-   "description": "メインボーカル。ソロでもミリオンセラーを記録する人気。",
+   "description": "メインボーカル。ソロでもミリオンセラーを記録する人気。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
    "groupLabel": "EXO",
    "id": 28,
@@ -807,7 +807,7 @@
   },
   {
    "birthDate": "1992-09-21",
-   "description": "メインボーカル。高音の美しさで知られる歌唱力。",
+   "description": "メインボーカル。高音の美しさで知られる歌唱力。SMとの専属契約（2023年6月18日付の合意を含む）は期間満了で2027年1月7日に終了。翌8日からEXOのメンバーではなくなり、EXO／EXO-CBXの名称・ロゴやSMが権利を持つ音源・映像も使用できなくなる（SMTOWN公式発表）。",
    "groupKey": "exo",
    "groupLabel": "EXO",
    "id": 29,
@@ -19470,6 +19470,39 @@
   },
   {
    "category": "broadcast",
+   "date": "2026-12-30",
+   "groupLabel": "NCT DREAM",
+   "id": 1950,
+   "note": "12月28日放送『10th Anniversary NCT DREAM CLOSE TO YOU : LIVE supported by スカパー! 30周年』の収録時の様子をNCTzen DREAM-JAPAN（ファンクラブ）サイト【BLOG】に公開",
+   "origin": "official",
+   "timeText": "",
+   "title": "『CLOSE TO YOU : LIVE』収録時の様子をFCサイト【BLOG】で公開",
+   "url": "https://nctzendream-japan.smtown-fc.jp/"
+  },
+  {
+   "category": "broadcast",
+   "date": "2026-12-30",
+   "groupLabel": "Hearts2Hearts",
+   "id": 1951,
+   "note": "S2U JAPAN（ファンクラブ）サイト【SPECIAL】ページで公開",
+   "origin": "official",
+   "timeText": "",
+   "title": "「秘密のプレゼント交換会」ムービーをFCサイト【SPECIAL】で公開",
+   "url": "https://s2u-japan.smtown-fc.jp/special/70"
+  },
+  {
+   "category": "other",
+   "date": "2026-12-30",
+   "groupLabel": "aespa",
+   "id": 1952,
+   "note": "未公開カット使用フォトカードセット／受付期間はメールに記載なし、詳細はMY-Jニュースページ",
+   "origin": "official",
+   "timeText": "",
+   "title": "『MY-J SPECIAL KIT 2026』発行記念 会員限定グッズ受注販売決定",
+   "url": "https://my-j.smtown-fc.jp/contents/news/article/1364"
+  },
+  {
+   "category": "broadcast",
    "date": "2026-12-31",
    "groupLabel": "SHINee／aespa／RIIZE／NCT WISH／Hearts2Hearts",
    "id": 1548,
@@ -20338,6 +20371,17 @@
    "url": "https://link.weverse.io/yy3tsbp"
   },
   {
+   "category": "deadline",
+   "date": "2027-01-17",
+   "groupLabel": "WayV",
+   "id": 1949,
+   "note": "mu-mo SHOP限定抽選応募特典（Event-1 サイン会／Event-2 8秒チャレンジ／Event-3 直筆サイン入りチェキ）／イベント2/1関東近郊／Event-1・2当選発表1/22予定・Event-3は発送をもって発表に代える",
+   "origin": "official",
+   "timeText": "23:59まで",
+   "title": "XIAOJUN『Hey, Somebody』リリースイベント応募締切",
+   "url": "https://shop.mu-mo.net/avx/sv/list1?jsiteid=mumo&artist_id=XIAOJ"
+  },
+  {
    "category": "broadcast",
    "date": "2027-01-18",
    "groupLabel": "",
@@ -20424,6 +20468,17 @@
    "timeText": "5:25〜9:00",
    "title": "SHOTARO『めざましテレビ』マンスリーエンタメプレゼンター生出演",
    "url": "https://riizeofficial.jp/news/20261224/"
+  },
+  {
+   "category": "lottery",
+   "date": "2027-01-22",
+   "groupLabel": "WayV",
+   "id": 1953,
+   "note": "Event-1（サイン会）・Event-2（8秒チャレンジ）分／イベント2/1関東近郊で開催",
+   "origin": "official",
+   "timeText": "予定",
+   "title": "XIAOJUN『Hey, Somebody』リリースイベント当選発表",
+   "url": "https://shop.mu-mo.net/avx/sv/list1?jsiteid=mumo&artist_id=XIAOJ"
   },
   {
    "category": "concert",
@@ -20760,11 +20815,11 @@
    "date": "2027-02-01",
    "groupLabel": "WayV",
    "id": 1754,
-   "note": "mu-mo購入者対象の抽選招待／会場・内容・応募方法の詳細は後日案内",
+   "note": "関東近郊・当選者のみ／Event-1 サイン会（88名）・Event-2 8秒チャレンジ（88名）／mu-mo SHOP限定抽選応募特典／応募締切1/17 23:59・Event-1/2当選発表1/22予定",
    "origin": "official",
    "timeText": "",
    "title": "XIAOJUN『Hey, Somebody』リリースイベント",
-   "url": "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=421852&categ_id="
+   "url": "https://shop.mu-mo.net/avx/sv/list1?jsiteid=mumo&artist_id=XIAOJ"
   },
   {
    "category": "deadline",
@@ -22439,7 +22494,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-29T23:41:17.266Z",
+ "generatedAt": "2026-12-30T04:22:42.165Z",
  "groups": [
   {
    "color": "#92400e",
