@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Cache-Control" content="no-cache">
-<meta name="build-version" content="20261230-1400">
+<meta name="build-version" content="20261230-1505">
 <title>SM Artists Calendar</title>
 <meta name="description" content="SMアーティストの誕生日・公演・リリース・リリイベ・締切・当落・除隊と、過去CD・過去公演のカレンダー。非公式ファンカレンダーです。">
 <meta property="og:title" content="SM Artists Calendar">
@@ -96,6 +96,8 @@
   .lottery .when{color:var(--accent-deep)}
   .lottery .note{display:block;margin-top:.125rem;font-size:.75rem;font-weight:400;color:var(--dim)}
   .search{margin-top:1.25rem}
+  .search-count{margin:.5rem 0 0;font-size:.875rem;font-weight:700;color:var(--accent-deep)}
+  .search-results .search-more{display:block;text-align:center;font-weight:700;color:var(--accent-deep)}
   .search label{font-size:.875rem;font-weight:700}
   .search input{margin-top:.25rem;width:100%;border-radius:1rem;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:.625rem 1rem;font:inherit}
   .search-results{margin:.5rem 0 0;padding:0;list-style:none;border:1px solid var(--border);border-radius:1rem;background:var(--surface);overflow:hidden}
@@ -210,12 +212,12 @@
   <footer id="footer" hidden>
     <p id="footer-note">このページはファンが作った非公式カレンダーです。予定は変更されることがあるので、参加・申込の前に必ず公式情報を確認してください。</p>
     <p id="updated"></p>
-      <p style="opacity:.65">ver. 20261230-1400</p>
+      <p style="opacity:.65">ver. 20261230-1505</p>
   </footer>
 </div>
 
 <script>
-const BUILD_VERSION = "20261230-1400";
+const BUILD_VERSION = "20261230-1505";
 (function checkForUpdate() {
   try {
     const params = new URLSearchParams(location.search);
@@ -296,7 +298,7 @@ const I18N = {
     announceToday: "今日発表！",
     announceTomorrow: "明日発表！",
     daysLeft: "D-{n}（あと{n}日）",
-    searchLabel: "検索（アーティスト・CD・公演・予定）",
+    searchLabel: "検索（アーティスト・CD・公演・予定）", searchFound: "{n}件ヒット", searchShowMore: "さらに表示（残り{n}件）",
     searchPlaceholder: "名前・作品名・公演名で検索（例: スンハン、Waste No Time、SMTOWN）",
     notFound: "見つかりませんでした",
     all: "すべて",
@@ -392,7 +394,7 @@ const I18N = {
     announceToday: "Announced today!",
     announceTomorrow: "Announced tomorrow!",
     daysLeft: "D-{n} ({n} days left)",
-    searchLabel: "Search (artists, CDs, concerts, events)",
+    searchLabel: "Search (artists, CDs, concerts, events)", searchFound: "{n} results", searchShowMore: "Show more ({n} remaining)",
     searchPlaceholder: "Search by name, title or concert (e.g. XngHan, Waste No Time, SMTOWN)",
     notFound: "No results found",
     all: "All",
@@ -488,7 +490,7 @@ const I18N = {
     announceToday: "오늘 발표!",
     announceTomorrow: "내일 발표!",
     daysLeft: "D-{n} ({n}일 남음)",
-    searchLabel: "검색 (아티스트·CD·공연·일정)",
+    searchLabel: "검색 (아티스트·CD·공연·일정)", searchFound: "{n}건 검색됨", searchShowMore: "더 보기 ({n}건 남음)",
     searchPlaceholder: "이름·작품명·공연명으로 검색 (예: 승한, Waste No Time, SMTOWN)",
     notFound: "찾지 못했습니다",
     all: "전체",
@@ -584,7 +586,7 @@ const I18N = {
     announceToday: "今天公布！",
     announceTomorrow: "明天公布！",
     daysLeft: "D-{n}（还剩{n}天）",
-    searchLabel: "搜索（艺人·CD·演唱会·日程）",
+    searchLabel: "搜索（艺人·CD·演唱会·日程）", searchFound: "找到 {n} 条结果", searchShowMore: "显示更多（还剩{n}条）",
     searchPlaceholder: "按姓名·作品名·演唱会名搜索（例：承汉、Waste No Time、SMTOWN）",
     notFound: "未找到",
     all: "全部",
@@ -680,7 +682,7 @@ const I18N = {
     announceToday: "ประกาศวันนี้!",
     announceTomorrow: "ประกาศพรุ่งนี้!",
     daysLeft: "D-{n} (เหลืออีก {n} วัน)",
-    searchLabel: "ค้นหา (ศิลปิน CD คอนเสิร์ต กำหนดการ)",
+    searchLabel: "ค้นหา (ศิลปิน CD คอนเสิร์ต กำหนดการ)", searchFound: "พบ {n} รายการ", searchShowMore: "แสดงเพิ่มเติม (เหลือ {n} รายการ)",
     searchPlaceholder: "ค้นหาด้วยชื่อ ชื่อผลงาน หรือชื่อคอนเสิร์ต (เช่น XngHan, Waste No Time, SMTOWN)",
     notFound: "ไม่พบผลลัพธ์",
     all: "ทั้งหมด",
@@ -776,7 +778,7 @@ const I18N = {
     announceToday: "Diumumkan hari ini!",
     announceTomorrow: "Diumumkan besok!",
     daysLeft: "D-{n} ({n} hari lagi)",
-    searchLabel: "Cari (artis, CD, konser, jadwal)",
+    searchLabel: "Cari (artis, CD, konser, jadwal)", searchFound: "{n} hasil ditemukan", searchShowMore: "Tampilkan lagi ({n} tersisa)",
     searchPlaceholder: "Cari berdasarkan nama, judul, atau konser (mis. XngHan, Waste No Time, SMTOWN)",
     notFound: "Tidak ditemukan",
     all: "Semua",
@@ -942,6 +944,8 @@ const state = {
   groupFilter: "all",
   catFilter: "all",
   search: "",
+  searchShownA: 20,
+  searchShownE: 20,
   open: { todayIsWhat: false, lottery: false, upcomingBirthdays: false, upcomingEvents: false, members: false, about: false },
   photosLoaded: false,
   photosLoading: false,
@@ -1255,11 +1259,21 @@ function searchHtml(d) {
   const q = state.search.trim().toLowerCase();
   let results = "";
   if (q) {
-    const artistHits = d.artists.filter((a) =>
-      a.nameJa.toLowerCase().includes(q) || a.nameEn.toLowerCase().includes(q) ||
-      a.groupLabel.toLowerCase().includes(q)).slice(0, 20);
-    const eventHits = d.events.filter((e) =>
-      e.title.toLowerCase().includes(q) || e.groupLabel.toLowerCase().includes(q)).slice(0, 20);
+    // 検索対象: 原文（日本語）に加え、全言語の翻訳文も含める。表示言語で検索しても
+    // 日本語の元データにヒットする（Space版と同じ仕様）。
+    const trHay = (str) => {
+      const entry = TEXT_I18N[str];
+      return entry ? Object.values(entry).join("\n") : "";
+    };
+    const artistMatches = d.artists.filter((a) =>
+      [a.nameJa, a.nameEn, a.groupLabel, groupLabelLoc(a.groupLabel), nameOf(a)]
+        .join("\n").toLowerCase().includes(q));
+    const eventMatches = d.events.filter((e) =>
+      [e.title, e.note, e.groupLabel, e.timeText || "", textLoc(e.title), textLoc(e.note),
+       groupLabelLoc(e.groupLabel || ""), trHay(e.title), trHay(e.note)]
+        .join("\n").toLowerCase().includes(q));
+    const artistHits = artistMatches.slice(0, state.searchShownA);
+    const eventHits = eventMatches.slice(0, state.searchShownE);
     const items = [];
     if (artistHits.length === 0 && eventHits.length === 0) {
       items.push(`<li class="none">${t("notFound")}</li>`);
@@ -1267,7 +1281,7 @@ function searchHtml(d) {
     for (const a of artistHits) {
       const p = birthParts(a);
       if (!a.birthDate) {
-        items.push(`<li><button type="button">
+        items.push(`<li><button type="button" data-member="${a.id}">
         <span class="dot" style="background:${groupAccent(a.groupKey)}" aria-hidden="true"></span>
         <span class="bold">${esc(nameOf(a))}</span><span class="small glabel" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
         <span class="ml-auto">${t("birthdayUnknown")}</span></button></li>`);
@@ -1278,6 +1292,9 @@ function searchHtml(d) {
         <span class="bold">${esc(nameOf(a))}</span><span class="small glabel" style="${groupVarsByKey(a.groupKey)};color:${groupColor(a.groupKey)}">${esc(groupLabelLoc(a.groupLabel))}</span>
         <span class="ml-auto">${fmtMonthDayLoc(p.m, p.d)}・${ageText(a, state.viewY)}</span></button></li>`);
     }
+    if (artistMatches.length > artistHits.length) {
+      items.push(`<li><button type="button" class="search-more" data-more="artists">${esc(t("searchShowMore", { n: artistMatches.length - artistHits.length }))}</button></li>`);
+    }
     for (const e of eventHits) {
       const [y, m, dd] = e.date.split("-").map(Number);
       items.push(`<li><button type="button" data-jump="${e.date}">
@@ -1287,7 +1304,10 @@ function searchHtml(d) {
         <span class="bold truncate">${esc(titleNoGroup(e))}</span>
         <span class="ml-auto" style="flex:none">${fmtDate(y, m, dd)}</span></button></li>`);
     }
-    results = `<ul class="search-results">${items.join("")}</ul>`;
+    if (eventMatches.length > eventHits.length) {
+      items.push(`<li><button type="button" class="search-more" data-more="events">${esc(t("searchShowMore", { n: eventMatches.length - eventHits.length }))}</button></li>`);
+    }
+    results = `<p class="search-count">${esc(t("searchFound", { n: artistMatches.length + eventMatches.length }))}</p><ul class="search-results">${items.join("")}</ul>`;
   }
   return `
   <div class="search">
@@ -1468,7 +1488,7 @@ function membersHtml(d) {
         const img = photo
           ? `<img src="${photo}" alt="${esc(t("memberPhotoAlt", { name: nameOf(a) }))}" loading="lazy">`
           : `<div class="member-initial" style="background:${g.accent || g.color};color:${g.onColor || "#ffffff"}" aria-hidden="true">${esc(nameOf(a).slice(0, 1))}</div>`;
-        return `<li class="member-card" style="${groupVars(g)}">${img}
+        return `<li class="member-card" id="member-card-${a.id}" style="${groupVars(g)};scroll-margin-top:1rem">${img}
           <div class="member-info">
             <button type="button" class="member-name" style="${groupVars(g)};color:${g.color}"${known ? ` data-jump="${dateKey(state.viewY, p.m, p.d)}"` : ""}>${esc(nameOf(a))}${nationalityHtml(a)}${LANG === "ja" ? `<span class="small dim" style="margin-left:.375rem">${esc(a.nameEn)}</span>` : ""}</button>
             ${known ? `<p>${birthdayIcon(a)} ${t("born", { date: fmtDate(p.y, p.m, p.d) })}・${ageText(a, today.getFullYear())}</p>` : `<p>${t("birthdayUnknown")}</p>`}
@@ -1511,8 +1531,8 @@ function render() {
   const searchFocused = document.activeElement && document.activeElement.id === "search";
   const selStart = searchFocused ? document.activeElement.selectionStart : null;
   let appHtml =
-    heroHtml(d) + alarmHtml(d) + todayHtml(d) + lotteryHtml(d) +
-    searchHtml(d) + filtersHtml() + calendarHtml(d) + detailHtml(d) +
+    searchHtml(d) + heroHtml(d) + alarmHtml(d) + todayHtml(d) + lotteryHtml(d) +
+    filtersHtml() + calendarHtml(d) + detailHtml(d) +
     upcomingBirthdaysHtml(d) + upcomingEventsHtml(d) + membersHtml(d) + aboutHtml(d);
   if (LANG !== "ja") appHtml = appHtml.split("・").join(" · ");
   document.getElementById("app").innerHTML = appHtml;
@@ -1552,6 +1572,26 @@ document.getElementById("app").addEventListener("click", (ev) => {
   const btn = ev.target.closest("button");
   if (!btn) return;
   if (btn.dataset.jump) { jumpKey(btn.dataset.jump); return; }
+  if (btn.dataset.more) {
+    if (btn.dataset.more === "artists") state.searchShownA += 50; else state.searchShownE += 50;
+    render();
+    return;
+  }
+  if (btn.dataset.member) {
+    state.open.members = true;
+    loadPhotos();
+    render();
+    // メンバーカードは写真読み込み完了後に描画されるため、現れるまでリトライする
+    const targetId = `member-card-${btn.dataset.member}`;
+    let tries = 0;
+    const tryScroll = () => {
+      const el = document.getElementById(targetId);
+      if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+      if (++tries < 20) setTimeout(tryScroll, 300);
+    };
+    requestAnimationFrame(tryScroll);
+    return;
+  }
   if (btn.dataset.day) {
     state.selected = btn.dataset.day;
     const [y, m] = btn.dataset.day.split("-").map(Number);
@@ -1581,7 +1621,7 @@ document.getElementById("app").addEventListener("click", (ev) => {
   }
 });
 document.getElementById("app").addEventListener("input", (ev) => {
-  if (ev.target.id === "search") { state.search = ev.target.value; render(); }
+  if (ev.target.id === "search") { state.search = ev.target.value; state.searchShownA = 20; state.searchShownE = 20; render(); }
 });
 document.getElementById("app").addEventListener("change", (ev) => {
   if (ev.target.id === "year-select") { state.viewY = Number(ev.target.value); render(); }
