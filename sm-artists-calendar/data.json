@@ -139,6 +139,16 @@
      "label": "X @special1004",
      "platform": "X",
      "url": "https://twitter.com/special1004"
+    },
+    {
+     "label": "TikTok @sj.leeteuk",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@sj.leeteuk"
+    },
+    {
+     "label": "YouTube 이특 LEETEUK",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UCTphzdoK4JCjmkWBFEoIeeA"
     }
    ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
@@ -165,7 +175,18 @@
    "photoKeysByUnit": {
     "superjunior": "superjunior-HEECHUL"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @heezzinpang",
+     "platform": "X",
+     "url": "https://twitter.com/heezzinpang?lang=en"
+    },
+    {
+     "label": "YouTube 김희철 KimHeeChul",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/c/HEEtube/featured"
+    }
+   ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
    "sourceUrl": "https://fansupport.joelin.cc/ja/group/super-junior/",
    "units": [
@@ -279,6 +300,11 @@
      "url": "https://twitter.com/AllRiseSilver"
     },
     {
+     "label": "TikTok @sj_eunhyukofficial",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@sj_eunhyukofficial"
+    },
+    {
      "label": "YouTube 일단은혁이 1LDAN EUNHYUKEE",
      "platform": "YouTube",
      "url": "https://www.youtube.com/c/eunhyuk"
@@ -313,6 +339,16 @@
      "label": "X @donghae861015",
      "platform": "X",
      "url": "https://twitter.com/donghae861015"
+    },
+    {
+     "label": "TikTok @donghaelee1015",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@donghaelee1015"
+    },
+    {
+     "label": "YouTube 이동해 Super Junior Donghae LEE",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UCnxbO5NL6FOaPFh-B2PSo_g"
     }
    ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
@@ -385,6 +421,11 @@
      "label": "X @9ryeong9",
      "platform": "X",
      "url": "https://twitter.com/9ryeong9"
+    },
+    {
+     "label": "YouTube 려욱이의 아지트",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UC78EgjVM1G7HucXypfB94Fw"
     }
    ],
    "sourceLabel": "SUPER JUNIOR公式名簿（日本公式PROFILE出典）",
@@ -452,7 +493,13 @@
    "photoKeysByUnit": {
     "snsd": "snsd-TAEYEON"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "YouTube 탱구TV",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UC5z2fxN6rs69cSyXur6X6Mg?app=desktop"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -477,7 +524,13 @@
    "photoKeysByUnit": {
     "snsd": "snsd-SUNNY"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @sunnyday515",
+     "platform": "X",
+     "url": "https://twitter.com/sunnyday515"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -502,7 +555,18 @@
    "photoKeysByUnit": {
     "snsd": "snsd-TIFFANY"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @tiffanyyoung",
+     "platform": "X",
+     "url": "https://twitter.com/tiffanyyoung"
+    },
+    {
+     "label": "YouTube Tiffany Young Official",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UCSskZ5Xy7KIqauRYG_s-rLQ/featured"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -527,7 +591,18 @@
    "photoKeysByUnit": {
     "snsd": "snsd-HYOYEON"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @hyoyeon_djhyo",
+     "platform": "X",
+     "url": "https://twitter.com/hyoyeon_djhyo?lang=en"
+    },
+    {
+     "label": "YouTube Hyo's Level Up",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@Hyo_LevelUp/videos"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -583,7 +658,18 @@
    "photoKeysByUnit": {
     "snsd": "snsd-SOOYOUNG"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @sychoiofficial",
+     "platform": "X",
+     "url": "https://twitter.com/sychoiofficial"
+    },
+    {
+     "label": "YouTube the sootory",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@thesootory/videos"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -608,7 +694,13 @@
    "photoKeysByUnit": {
     "snsd": "snsd-YOONA"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "YouTube Yoona's So Wonderful Day",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@limyoona__official/videos"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -633,7 +725,18 @@
    "photoKeysByUnit": {
     "snsd": "snsd-SEOHYUN"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @sjhsjh0628",
+     "platform": "X",
+     "url": "https://twitter.com/sjhsjh0628"
+    },
+    {
+     "label": "YouTube 서현 SeoHyun Official",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@SEOHYUN_OFFICIAL/videos"
+    }
+   ],
    "sourceLabel": "少女時代プロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/girls-generation-members-profile-2026",
    "units": [
@@ -764,7 +867,18 @@
    "photoKeysByUnit": {
     "shinee": "shinee-TAEMIN"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @Taemin_Xoalsox_",
+     "platform": "X",
+     "url": "https://twitter.com/Taemin_Xoalsox_"
+    },
+    {
+     "label": "YouTube @taemin_xoalsox",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@taemin_xoalsox"
+    }
+   ],
    "sourceLabel": "SHINeeプロフィール（日本公式準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/shinee-members-profile-2026",
    "units": [
@@ -1200,7 +1314,13 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-IRENE"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "YouTube IRENE",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@IRENEsmtown"
+    }
+   ],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -1225,7 +1345,13 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-SEULGI"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "YouTube 하이슬기 Hi Seulgi",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@hi_sseulgi_"
+    }
+   ],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -1250,7 +1376,18 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-WENDY"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @wendy_offcl",
+     "platform": "X",
+     "url": "https://x.com/wendy_offcl"
+    },
+    {
+     "label": "YouTube 웬디 WENDY",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@WENDY_offcl"
+    }
+   ],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -1275,7 +1412,13 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-JOY"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "TikTok @__imyour_joy",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@__imyour_joy"
+    }
+   ],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -1300,7 +1443,13 @@
    "photoKeysByUnit": {
     "redvelvet": "redvelvet-YERI"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "YouTube yerimiese",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/channel/UCT03F6XD-QiSZ_7BY8uLvBA"
+    }
+   ],
    "sourceLabel": "Red Velvetプロフィール",
    "sourceUrl": "https://thepath.tokyo/blog/red-velvet-members-5-profile-2026",
    "units": [
@@ -1674,12 +1823,28 @@
    "nationality": [
     "TH"
    ],
-   "note": "SMとの契約終了後もWayV・NCTメンバーとして活動",
+   "note": "SMとの契約終了後もWayV・NCTメンバーとして活動。WayVとしての活動はSMで継続中",
    "photoKey": "wayv-TEN",
    "photoKeysByUnit": {
     "wayv": "wayv-TEN"
    },
-   "sns": [],
+   "sns": [
+    {
+     "label": "X @TEN_offcl",
+     "platform": "X",
+     "url": "https://x.com/ten_offcl"
+    },
+    {
+     "label": "YouTube @TENOFFCL",
+     "platform": "YouTube",
+     "url": "https://youtube.com/@tenoffcl"
+    },
+    {
+     "label": "TikTok @tenlee_1001.official",
+     "platform": "TikTok",
+     "url": "https://www.tiktok.com/@tenlee_1001.official"
+    }
+   ],
    "sourceLabel": "NCTプロフィール（SMTOWN OFFICIAL JAPAN準拠）",
    "sourceUrl": "https://thepath.tokyo/blog/nct-members-units-profile-2026",
    "units": [
@@ -22888,7 +23053,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-30T04:52:49.822Z",
+ "generatedAt": "2026-12-30T05:13:51.045Z",
  "groups": [
   {
    "color": "#92400e",
