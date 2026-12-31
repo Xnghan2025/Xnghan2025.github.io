@@ -20918,6 +20918,61 @@
   },
   {
    "category": "concert",
+   "date": "2026-12-31",
+   "groupLabel": "SHINee",
+   "id": 1956,
+   "note": "花蓮市・東大門廣場（台湾）。無料入場。花蓮縣政府発表",
+   "origin": "official",
+   "timeText": "19:00〜翌0:30",
+   "title": "ONEW『2027花蓮太平洋觀光節 跨年演唱會』出演",
+   "url": "https://news.ebc.net.tw/news/living/587313"
+  },
+  {
+   "category": "concert",
+   "date": "2026-12-31",
+   "groupLabel": "SUPER JUNIOR",
+   "id": 1957,
+   "note": "台東市・台東海濱公園 国際地標（台湾）。無料入場。KYUHYUNはカウントダウン後0:10〜出演予定",
+   "origin": "official",
+   "timeText": "17:30〜翌1:00",
+   "title": "KYUHYUN『2027台東跨年晚會「東漂去旅行」』出演",
+   "url": "https://www.businessweekly.com.tw/style/blog/3023890"
+  },
+  {
+   "category": "concert",
+   "date": "2026-12-31",
+   "groupLabel": "SHINee",
+   "id": 1958,
+   "note": "シンガポール・セントーサ島 Siloso Beach。無料入場（島への入島料は別途）。22:00〜mewatch・Mediacorp公式YouTubeで生配信",
+   "origin": "official",
+   "timeText": "16:00開場",
+   "title": "TAEMIN『Mediacorp Let's Celebrate 2027』出演",
+   "url": "https://www.mediacorp.sg/letscelebrate"
+  },
+  {
+   "category": "concert",
+   "date": "2026-12-31",
+   "groupLabel": "WayV",
+   "id": 1959,
+   "note": "バンコク・One Bangkok Park（タイ）。TENは23:20〜出演予定。One Bangkok公式Facebook・YouTubeで17:00〜生配信",
+   "origin": "official",
+   "timeText": "17:00〜",
+   "title": "TEN『ONE BANGKOK COUNTDOWN CELEBRATION 2027』出演",
+   "url": "https://www.onebangkok.com/en/whats-happening/one-bangkok-countdown-celebration-2027/"
+  },
+  {
+   "category": "other",
+   "date": "2026-12-31",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1960,
+   "note": "オンライン（Whosfan・Mnet Plus・coogoong）。Emerging Artist部門にノミネート。2次投票はスコアの60％で1次とは別集計。締切は2027年1月14日23:59",
+   "origin": "official",
+   "timeText": "11:00開始",
+   "title": "Hanteo Music Awards 2026 2次投票開始",
+   "url": "https://www.hanteonews.com/en/article/94298"
+  },
+  {
+   "category": "concert",
    "date": "2027-01-02",
    "groupLabel": "SHINee",
    "id": 27,
@@ -21500,6 +21555,17 @@
    "url": "https://l-tike.com/nctwish-faceourwish-lv/"
   },
   {
+   "category": "deadline",
+   "date": "2027-01-14",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1961,
+   "note": "オンライン（Whosfan・Mnet Plus・coogoong）。Emerging Artist部門にノミネート。2次投票はスコアの60％で1次とは別集計",
+   "origin": "official",
+   "timeText": "23:59締切",
+   "title": "Hanteo Music Awards 2026 2次投票締切",
+   "url": "https://www.hanteonews.com/en/article/94298"
+  },
+  {
    "category": "concert",
    "date": "2027-01-15",
    "groupLabel": "SHINee",
@@ -22048,6 +22114,17 @@
    "timeText": "予定",
    "title": "EXO-KASE『Waking Up The City』リリースイベント当選発表",
    "url": "https://shop.mu-mo.net/st/special/exo_kase2612/"
+  },
+  {
+   "category": "other",
+   "date": "2027-01-25",
+   "groupLabel": "XngHan&Xoul",
+   "id": 1962,
+   "note": "オンライン。Emerging Artist部門にノミネート",
+   "origin": "official",
+   "timeText": "12:00",
+   "title": "第34回 Hanteo Music Awards 2026 受賞者発表",
+   "url": "https://whosfan.com/contents/6b17528405539e4a363dfd7c"
   },
   {
    "category": "concert",
@@ -23909,7 +23986,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-30T10:54:09.474Z",
+ "generatedAt": "2026-12-30T23:41:21.458Z",
  "groups": [
   {
    "color": "#92400e",
