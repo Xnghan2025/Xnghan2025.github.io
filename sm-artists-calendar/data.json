@@ -3883,6 +3883,10 @@
    "label": "🎤 公演（過去）"
   },
   {
+   "key": "pastBroadcast",
+   "label": "📺 放送・出演（過去）"
+  },
+  {
    "key": "other",
    "label": "📌 その他"
   }
@@ -4043,6 +4047,17 @@
    "url": "https://ja.wikipedia.org/wiki/BoA%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2002-12-31",
+   "groupLabel": "BoA",
+   "id": 1964,
+   "note": "歌唱曲「VALENTI」。SMアーティスト初の紅白出場",
+   "origin": "official",
+   "timeText": "",
+   "title": "第53回NHK紅白歌合戦",
+   "url": "https://soilzoology.jp/kouhaku-korea-idol/"
+  },
+  {
    "category": "pastRelease",
    "date": "2003-01-29",
    "groupLabel": "BoA",
@@ -4162,6 +4177,17 @@
    "timeText": "",
    "title": "BoA「Rock With You」",
    "url": "https://ja.wikipedia.org/wiki/BoA%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2003-12-31",
+   "groupLabel": "BoA",
+   "id": 1965,
+   "note": "歌唱曲「DOUBLE」（2回目）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第54回NHK紅白歌合戦",
+   "url": "https://soilzoology.jp/kouhaku-korea-idol/"
   },
   {
    "category": "pastRelease",
@@ -4382,6 +4408,17 @@
    "timeText": "",
    "title": "東方神起『The Christmas Gift from TVXQ』",
    "url": "https://en.wikipedia.org/wiki/TVXQ_albums_discography"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2004-12-31",
+   "groupLabel": "BoA",
+   "id": 1966,
+   "note": "歌唱曲「QUINCY」（3回目）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第55回NHK紅白歌合戦",
+   "url": "https://soilzoology.jp/kouhaku-korea-idol/"
   },
   {
    "category": "pastRelease",
@@ -4613,6 +4650,17 @@
    "timeText": "",
    "title": "東方神起「Show Me Your Love」",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2005-12-31",
+   "groupLabel": "BoA",
+   "id": 1967,
+   "note": "歌唱曲「抱きしめる」（4回目）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第56回NHK紅白歌合戦",
+   "url": "https://haryu-korea.net/nhk-kouhaku"
   },
   {
    "category": "pastRelease",
@@ -5055,6 +5103,17 @@
    "url": "https://en.wikipedia.org/wiki/List_of_BoA_concert_tours"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2006-12-31",
+   "groupLabel": "BoA",
+   "id": 1968,
+   "note": "歌唱曲「七色の明日 〜brand new beat〜」（5回目）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第57回NHK紅白歌合戦",
+   "url": "https://haryu-korea.net/nhk-kouhaku"
+  },
+  {
    "category": "pastRelease",
    "date": "2007-01-11",
    "groupLabel": "BoA",
@@ -5493,6 +5552,17 @@
    "timeText": "",
    "title": "東方神起「Together」",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2007-12-31",
+   "groupLabel": "BoA",
+   "id": 1969,
+   "note": "歌唱曲「BoAウィンター・バラード・スペシャル」（LOVE LETTER、メリクリ）（6回目・6年連続出場）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第58回NHK紅白歌合戦",
+   "url": "https://haryu-korea.net/nhk-kouhaku"
   },
   {
    "category": "pastRelease",
@@ -6144,6 +6214,17 @@
    "url": "https://ja.wikipedia.org/wiki/SUPER_JUNIOR%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2008-12-31",
+   "groupLabel": "東方神起",
+   "id": 1970,
+   "note": "歌唱曲「Purple Line〜どうして君を好きになってしまったんだろう？」。東方神起は初出場（当時5人）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第59回NHK紅白歌合戦",
+   "url": "https://www.excite.co.jp/news/article/CrankinTrend_E118030/"
+  },
+  {
    "category": "pastRelease",
    "date": "2009-01-07",
    "groupLabel": "少女時代",
@@ -6604,6 +6685,17 @@
    "timeText": "",
    "title": "BoA「まもりたい 〜White Wishes〜」",
    "url": "https://ja.wikipedia.org/wiki/BoA%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2009-12-31",
+   "groupLabel": "東方神起",
+   "id": 1971,
+   "note": "歌唱曲「Stand by U」（2回目）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第60回NHK紅白歌合戦",
+   "url": "https://soilzoology.jp/kouhaku-korea-idol/"
   },
   {
    "category": "pastRelease",
@@ -7506,6 +7598,17 @@
    "timeText": "",
    "title": "少女時代『Re:package Album \"Girls' Generation\" ~The Boys~』",
    "url": "https://en.wikipedia.org/wiki/Girls'_Generation_discography"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2011-12-31",
+   "groupLabel": "東方神起／少女時代",
+   "id": 1972,
+   "note": "東方神起「Why?（Keep Your Head Down）」（3回目・2人体制）、少女時代「GENIE」（初出場）",
+   "origin": "official",
+   "timeText": "",
+   "title": "第62回NHK紅白歌合戦",
+   "url": "https://mdpr.jp/music/detail/1162467"
   },
   {
    "category": "pastConcert",
@@ -11160,6 +11263,39 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%91%E5%A5%B3%E6%99%82%E4%BB%A3"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2015-12-27",
+   "groupLabel": "EXO／SHINee／少女時代／Red Velvet／f(x)",
+   "id": 1974,
+   "note": "会場：COEX。ジョンヒョン（SHINee）のソロステージ、ルナ（f(x)）のコラボステージ参加あり。MC: IU、シン・ドンヨプ",
+   "origin": "official",
+   "timeText": "",
+   "title": "2015 SBS歌謡大典",
+   "url": "https://kntv.jp/program/KN210809/"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2015-12-30",
+   "groupLabel": "EXO／少女時代／SHINee／Red Velvet",
+   "id": 1998,
+   "note": "会場：高尺スカイドーム。MC: イ・フィジェ、テギョン（2PM）、ハニ（EXID）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2015 KBS歌謡大祝祭",
+   "url": "https://en.wikipedia.org/wiki/KBS_Song_Festival"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2015-12-31",
+   "groupLabel": "EXO／少女時代／SHINee／Red Velvet",
+   "id": 1987,
+   "note": "MC: キム・ソンジュ、ユナ（少女時代）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2015 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
+  },
+  {
    "category": "pastRelease",
    "date": "2016-01-01",
    "groupLabel": "SHINee",
@@ -11842,6 +11978,39 @@
    "url": "https://en.wikipedia.org/wiki/Winter_Wonderland_(Shinee_song)"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2016-12-26",
+   "groupLabel": "EXO／SHINee／Red Velvet／NCT 127／NCT DREAM／少女時代／SUPER JUNIOR",
+   "id": 1975,
+   "note": "会場：COEX。NCT Uも出演。少女時代はグループ出演なし（テヨンのソロステージのみ、ユリはMC）。SUPER JUNIORはグループ出演なし（キュヒョンがソロコラボ）。MC: ユ・ヒヨル、ユリ（少女時代）、ベクヒョン（EXO）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2016 SBS歌謡大典",
+   "url": "https://kntv.jp/program/KN210809/"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2016-12-29",
+   "groupLabel": "EXO／SHINee／Red Velvet／少女時代／NCT DREAM",
+   "id": 1999,
+   "note": "会場：汝矣島KBSホール。テヨン（少女時代）のソロステージ。MC: パク・ボゴム、ソリョン（AOA）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2016 KBS歌謡大祝祭",
+   "url": "https://kstyle.com/article.ksn?articleNo=2060247"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2016-12-31",
+   "groupLabel": "EXO／SHINee／Red Velvet／少女時代",
+   "id": 1988,
+   "note": "少女時代はグループ出演なし（テヨンのソロステージのみ）。MC: キム・ソンジュ、ユナ（少女時代）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2016 MBC歌謡大祭典",
+   "url": "https://kstyle.com/topicNews.ksn?topicNo=9976"
+  },
+  {
    "category": "pastRelease",
    "date": "2017-01-06",
    "groupLabel": "NCT 127",
@@ -12513,6 +12682,17 @@
    "url": "https://ja.wikipedia.org/wiki/EXO"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2017-12-25",
+   "groupLabel": "EXO／Red Velvet／NCT 127",
+   "id": 1976,
+   "note": "会場：高尺スカイドーム。テーマ「Number One」。MC: ユ・ヒヨル、IU",
+   "origin": "official",
+   "timeText": "",
+   "title": "2017 SBS歌謡大典",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
    "category": "pastRelease",
    "date": "2017-12-26",
    "groupLabel": "EXO",
@@ -12555,6 +12735,28 @@
    "timeText": "",
    "title": "TOHOSHINKI LIVE TOUR 2017 〜Begin Again〜",
    "url": "https://en.wikipedia.org/wiki/Begin_Again%3A_Live_Tour"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2017-12-29",
+   "groupLabel": "EXO／Red Velvet",
+   "id": 2000,
+   "note": "会場：汝矣島KBSホール。KBS労組ストライキの影響で8組のみの縮小開催。テミン（SHINee）は『The Unit』メンターとして参加。MC: チャンヨル（EXO）、アイリーン（Red Velvet）ほか",
+   "origin": "official",
+   "timeText": "",
+   "title": "2017 KBS歌謡大祝祭",
+   "url": "https://en.wikipedia.org/wiki/2017_KBS_Song_Festival"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2017-12-31",
+   "groupLabel": "EXO／Red Velvet／NCT 127",
+   "id": 1989,
+   "note": "MC: スホ（EXO）、ユナ（少女時代）、チャ・ウヌ",
+   "origin": "official",
+   "timeText": "",
+   "title": "2017 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
   },
   {
    "category": "pastConcert",
@@ -13624,6 +13826,17 @@
    "url": "https://en.wikipedia.org/wiki/List_of_BoA_concert_tours"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2018-12-25",
+   "groupLabel": "EXO／Red Velvet／NCT全体",
+   "id": 1977,
+   "note": "会場：高尺スカイドーム。EXOはメンバー（ベクヒョン、チェン、チャンヨル、D.O.）名義のステージもあり",
+   "origin": "official",
+   "timeText": "",
+   "title": "2018 SBS歌謡大典",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
    "category": "pastRelease",
    "date": "2018-12-26",
    "groupLabel": "東方神起",
@@ -13633,6 +13846,28 @@
    "timeText": "",
    "title": "東方神起『New Chapter #2: The Truth of Love』",
    "url": "https://en.wikipedia.org/wiki/TVXQ_albums_discography"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2018-12-28",
+   "groupLabel": "EXO／NCT全体／Red Velvet／少女時代",
+   "id": 2001,
+   "note": "会場：汝矣島KBSホール。ヒョヨン（少女時代）も出演。MC: チャンヨル（EXO）、ジン（BTS）、ダヒョン（TWICE）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2018 KBS歌謡大祝祭",
+   "url": "https://en.wikipedia.org/wiki/KBS_Song_Festival"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2018-12-31",
+   "groupLabel": "EXO／東方神起／Red Velvet／NCT DREAM",
+   "id": 1990,
+   "note": "MC: ノ・ホンチョル、ユナ（少女時代）、ミンホ（SHINee）、チャ・ウヌ",
+   "origin": "official",
+   "timeText": "",
+   "title": "2018 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
   },
   {
    "category": "pastConcert",
@@ -14383,6 +14618,39 @@
    "url": "https://en.wikipedia.org/wiki/Red_Velvet_discography"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2019-12-25",
+   "groupLabel": "NCT 127／NCT DREAM",
+   "id": 1978,
+   "note": "会場：高尺スカイドーム。Red Velvetは出演予定だったが、ウェンディのリハーサル中の負傷により出演取りやめ",
+   "origin": "official",
+   "timeText": "",
+   "title": "2019 SBS歌謡大典",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2019-12-27",
+   "groupLabel": "NCT 127／NCT DREAM／Red Velvet",
+   "id": 2002,
+   "note": "会場：一山KINTEX。MC: シン・ドンヨプ、アイリーン（Red Velvet）、ジニョン（GOT7）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2019 KBS歌謡大祝祭",
+   "url": "https://en.wikipedia.org/wiki/KBS_Song_Festival"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2019-12-31",
+   "groupLabel": "NCT 127／NCT DREAM／Red Velvet／SUPER JUNIOR／SHINee",
+   "id": 1991,
+   "note": "キュヒョン（SUPER JUNIOR）、テミン（SHINee）のソロステージ。Red Velvetはウェンディ負傷のため一部ステージ欠場（ソン・シギョンとのコラボはウェンディ不在）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2019 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
+  },
+  {
    "category": "pastConcert",
    "date": "2020-01-11",
    "groupLabel": "Red Velvet",
@@ -14790,6 +15058,39 @@
    "url": "https://en.wikipedia.org/wiki/BoA_albums_discography"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2020-12-18",
+   "groupLabel": "NCT全体／SHINee／aespa",
+   "id": 2003,
+   "note": "会場：汝矣島KBSホール（無観客）。テミン（SHINee）のソロステージ。MC: ユンホ（東方神起）、チャ・ウヌ、シン・イェウン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2020 KBS歌謡大祝祭",
+   "url": "https://en.wikipedia.org/wiki/2020_KBS_Song_Festival"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2020-12-25",
+   "groupLabel": "aespa",
+   "id": 1979,
+   "note": "大邱で事前収録。SMからの出演はaespaのみ。MC: BOOM、ヒチョル（SUPER JUNIOR）、ナウン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2020 SBS歌謡大典",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2020-12-31",
+   "groupLabel": "NCT全体／aespa",
+   "id": 1992,
+   "note": "NCT（NCT 127、NCT DREAM、WayV含む）が出演。MC: チャン・ソンギュ、ユナ（少女時代）、キム・ソンホ",
+   "origin": "official",
+   "timeText": "",
+   "title": "2020 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
+  },
+  {
    "category": "pastRelease",
    "date": "2021-01-27",
    "groupLabel": "SUPER JUNIOR",
@@ -14997,6 +15298,39 @@
    "timeText": "",
    "title": "NCT全体『Universe』",
    "url": "https://en.wikipedia.org/wiki/NCT_discography"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2021-12-17",
+   "groupLabel": "Red Velvet／NCT全体／aespa",
+   "id": 2004,
+   "note": "会場：汝矣島KBSホール。NCT Uが出演。MC: チャ・ウヌ、ソリョン、ロウン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2021 KBS歌謡大祝祭",
+   "url": "https://en.wikipedia.org/wiki/KBS_Song_Festival"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2021-12-25",
+   "groupLabel": "Red Velvet／NCT 127／NCT DREAM／NCT全体／aespa／SHINee",
+   "id": 1980,
+   "note": "会場：仁川・南洞体育館。NCT Uも出演。キー（SHINee）のソロステージ、ウェンディ、ジョイ（Red Velvet）のソロステージもあり。MC: BOOM、キー（SHINee）、ユナ（ITZY）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2021 SBS歌謡大典",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2021-12-31",
+   "groupLabel": "Red Velvet／NCT 127／NCT DREAM／NCT全体／aespa",
+   "id": 1993,
+   "note": "NCT Uも出演。MC: チャン・ソンギュ、ユナ（少女時代）、ジュノ（2PM）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2021 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
   },
   {
    "category": "pastConcert",
@@ -15384,6 +15718,17 @@
    "url": "https://en.wikipedia.org/wiki/Super_Junior_discography"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2022-12-16",
+   "groupLabel": "BoA／NCT 127／NCT DREAM／aespa",
+   "id": 2005,
+   "note": "会場：蚕室室内体育館。MC: キム・シンヨン、チャン・ウォニョン、ナ・インウ",
+   "origin": "official",
+   "timeText": "",
+   "title": "2022 KBS歌謡大祝祭",
+   "url": "https://en.wikipedia.org/wiki/2022_KBS_Song_Festival"
+  },
+  {
    "category": "pastRelease",
    "date": "2022-12-19",
    "groupLabel": "NCT DREAM",
@@ -15395,6 +15740,17 @@
    "url": "https://en.wikipedia.org/wiki/NCT_Dream_discography"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2022-12-24",
+   "groupLabel": "aespa／NCT 127／NCT DREAM",
+   "id": 1981,
+   "note": "会場：高尺スカイドーム。ドヨン（NCT）×ニンニン（aespa）のコラボステージあり。MC: キー（SHINee）、チャ・ウヌ、アン・ユジン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2022 SBS歌謡大典",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
    "category": "pastRelease",
    "date": "2022-12-28",
    "groupLabel": "WayV",
@@ -15404,6 +15760,17 @@
    "timeText": "",
    "title": "WayV『Phantom』",
    "url": "https://en.wikipedia.org/wiki/WayV_discography"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2022-12-31",
+   "groupLabel": "aespa／NCT 127／NCT DREAM／SUPER JUNIOR",
+   "id": 1994,
+   "note": "リョウク（SUPER JUNIOR）のソロステージ。ドヨン、ジェヒョン、ジョンウ（NCT）、テイル、ヘチャン（NCT）のコラボステージあり。MC: チャン・ソンギュ、ユナ（少女時代）、ジュノ（2PM）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2022 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
   },
   {
    "category": "pastRelease",
@@ -16187,6 +16554,28 @@
    "url": "https://en.wikipedia.org/wiki/Shinee_World_VI%3A_Perfect_Illumination"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2023-12-09",
+   "groupLabel": "SHINee",
+   "id": 2006,
+   "note": "会場：埼玉・ベルーナドーム。2023年はKBS歌謡大祝祭が「MUSIC BANK GLOBAL FESTIVAL」として日韓2カ国開催に拡大。日本公演のSM出演はSHINeeのみ",
+   "origin": "official",
+   "timeText": "",
+   "title": "MUSIC BANK GLOBAL FESTIVAL 2023 日本公演",
+   "url": "https://prtimes.jp/main/html/rd/p/000000046.000058351.html"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2023-12-15",
+   "groupLabel": "NCT 127／NCT DREAM／aespa／RIIZE",
+   "id": 2007,
+   "note": "会場：汝矣島KBSホール（生放送）。MC: ロウン、チャン・ウォニョン、コ・ミンシ、イ・ヨンジ",
+   "origin": "official",
+   "timeText": "",
+   "title": "MUSIC BANK GLOBAL FESTIVAL 2023 韓国公演",
+   "url": "https://en.wikipedia.org/wiki/KBS_Song_Festival"
+  },
+  {
    "category": "pastRelease",
    "date": "2023-12-22",
    "groupLabel": "NCT 127",
@@ -16198,6 +16587,17 @@
    "url": "https://en.wikipedia.org/wiki/NCT_127_discography"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2023-12-25",
+   "groupLabel": "東方神起／SHINee／aespa／NCT 127／NCT DREAM／NCT全体／RIIZE",
+   "id": 1982,
+   "note": "会場：仁川・インスパイアアリーナ。NCT Uも出演。MC: キー（SHINee）、アン・ユジン、ヨンジュン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2023 SBS歌謡大典",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
    "category": "pastRelease",
    "date": "2023-12-26",
    "groupLabel": "東方神起",
@@ -16207,6 +16607,17 @@
    "timeText": "",
    "title": "東方神起『20&2』",
    "url": "https://en.wikipedia.org/wiki/TVXQ_albums_discography"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2023-12-31",
+   "groupLabel": "SHINee／aespa／NCT 127／NCT DREAM／NCT全体／RIIZE／少女時代",
+   "id": 1995,
+   "note": "NCT U、ヒョヨン（少女時代）のソロステージもあり。MC: ユナ（少女時代）、ミンホ（SHINee）、ファン・ミンヒョン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2023 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
   },
   {
    "category": "pastConcert",
@@ -16570,6 +16981,17 @@
    "timeText": "",
    "title": "2024 aespa LIVE TOUR – SYNK : PARALLEL LINE - in JAPAN",
    "url": "https://ja.wikipedia.org/wiki/aespa"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2024-07-21",
+   "groupLabel": "NCT 127／NCT WISH",
+   "id": 1983,
+   "note": "会場：仁川・インスパイアアリーナ。2024年は夏・冬の2回開催で、こちらは夏編（年末祭ではないが同番組の特別編として記録）。MC: ドヨン（NCT）、ヨンジュン、アン・ユジン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2024 SBS歌謡大典 Summer",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
   },
   {
    "category": "pastConcert",
@@ -17122,6 +17544,17 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%96%E4%B8%80%E8%A6%A7"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2024-12-14",
+   "groupLabel": "WayV／RIIZE／NCT WISH",
+   "id": 2008,
+   "note": "会場：福岡・みずほPayPayドーム。12月14日・15日の2日間開催（14日: WayV、RIIZE／15日: NCT WISH）。放送は12月19日",
+   "origin": "official",
+   "timeText": "",
+   "title": "2024 MUSIC BANK GLOBAL FESTIVAL in JAPAN",
+   "url": "https://www.soompi.com/article/1706781wpp/2024-music-bank-global-festival-in-japan-announces-mcs-and-star-studded-lineup"
+  },
+  {
    "category": "pastConcert",
    "date": "2024-12-15",
    "groupLabel": "東方神起",
@@ -17131,6 +17564,17 @@
    "timeText": "",
    "title": "東方神起 20th Anniversary LIVE TOUR ～ZONE～",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%96%E4%B8%80%E8%A6%A7"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2024-12-20",
+   "groupLabel": "NCT 127／NCT DREAM／aespa",
+   "id": 2009,
+   "note": "会場：一山KINTEX。MC: Zico、チャン・ウォニョン、キム・ヨンデ",
+   "origin": "official",
+   "timeText": "",
+   "title": "2024 KBS歌謡大祝祭 GLOBAL FESTIVAL 韓国公演",
+   "url": "https://en.wikipedia.org/wiki/KBS_Song_Festival"
   },
   {
    "category": "pastConcert",
@@ -17164,6 +17608,28 @@
    "timeText": "",
    "title": "東方神起 20th Anniversary LIVE TOUR ～ZONE～",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E7%A5%9E%E8%B5%B7%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%96%E4%B8%80%E8%A6%A7"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2024-12-25",
+   "groupLabel": "aespa／NCT 127／NCT DREAM／NCT WISH／WayV／RIIZE／SHINee",
+   "id": 1984,
+   "note": "会場：仁川・インスパイアアリーナ。キー（SHINee）、ドヨン（NCT）のソロステージもあり。MC: ドヨン（NCT）、ヨンジュン、アン・ユジン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2024 SBS歌謡大典 Winter",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2024-12-31",
+   "groupLabel": "aespa／NCT 127／NCT DREAM／NCT WISH／RIIZE／SHINee",
+   "id": 1996,
+   "note": "テミン（SHINee）、マーク（NCT）、ドヨン（NCT）のソロステージもあり。当初12月31日生放送予定だったが、済州航空事故を受け生放送中止・事前収録に変更され、放送は2025年1月29日・30日。MC: ユナ（少女時代）、ミンホ（SHINee）、ドフン（TWS）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2024 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
   },
   {
    "category": "pastConcert",
@@ -17659,6 +18125,17 @@
    "timeText": "",
    "title": "2025 RIIZE CONCERT TOUR [RIIZING LOUD] IN JAPAN",
    "url": "https://ja.wikipedia.org/wiki/RIIZE"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2025-07-26",
+   "groupLabel": "NCT 127／NCT WISH／NCT DREAM／Hearts2Hearts",
+   "id": 1985,
+   "note": "会場：高陽・KINTEX（NOL Festival）。2日間開催: Day1（7/26）はNCT 127、NCT WISH、ドヨン（NCT・ソロ）／Day2（7/27）はNCT DREAM、Hearts2Hearts、マーク（NCT・ソロ）。年末祭ではないが同番組の特別編として記録。MC: ドヨン（NCT）、ヨンジュン、アン・ユジン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2025 SBS歌謡大典 Summer",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
   },
   {
    "category": "pastConcert",
@@ -18244,6 +18721,17 @@
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
   },
   {
+   "category": "pastBroadcast",
+   "date": "2025-12-19",
+   "groupLabel": "NCT DREAM／aespa",
+   "id": 2010,
+   "note": "会場：仁川・松島コンベンシア。マーク（NCT）、ヘチャン（NCT）のソロステージもあり。MC: チャン・ドヨン、ムン・サンミン、ミンジュ（ILLIT）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2025 KBS歌謡大祝祭 GLOBAL FESTIVAL",
+   "url": "https://www.soompi.com/article/1797546wpp/guide-to-2025-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more"
+  },
+  {
    "category": "pastConcert",
    "date": "2025-12-21",
    "groupLabel": "NCT WISH",
@@ -18275,6 +18763,39 @@
    "timeText": "",
    "title": "NCT WISH 1st CONCERT TOUR 'INTO THE WISH : Our WISH'",
    "url": "https://ja.wikipedia.org/wiki/NCT_WISH"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2025-12-25",
+   "groupLabel": "aespa／NCT DREAM／NCT WISH／RIIZE／Hearts2Hearts／東方神起",
+   "id": 1986,
+   "note": "会場：仁川・インスパイアアリーナ。テヨン（NCT）、ユンホ（東方神起）のソロステージもあり。MC: Young K、ジェミン（NCT）、アン・ユジン",
+   "origin": "official",
+   "timeText": "",
+   "title": "2025 SBS歌謡大典 Winter「Golden Loop」",
+   "url": "https://en.wikipedia.org/wiki/SBS_Gayo_Daejeon"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2025-12-31",
+   "groupLabel": "aespa",
+   "id": 1973,
+   "note": "歌唱曲「Whiplash」（初出場）。SMアーティストとしては2011年以来14年ぶりの紅白出場。NINGNINGはインフルエンザによる体調不良で欠席し、3人で出演",
+   "origin": "official",
+   "timeText": "",
+   "title": "第76回NHK紅白歌合戦",
+   "url": "https://www.oricon.co.jp/news/2428453/full/"
+  },
+  {
+   "category": "pastBroadcast",
+   "date": "2025-12-31",
+   "groupLabel": "aespa／NCT DREAM／NCT WISH／RIIZE／Hearts2Hearts／SHINee",
+   "id": 1997,
+   "note": "ミンホ（SHINee）のソロステージもあり。MC: ミンホ（SHINee）、ファン・ミンヒョン、アニー（ALLDAY PROJECT）",
+   "origin": "official",
+   "timeText": "",
+   "title": "2025 MBC歌謡大祭典",
+   "url": "https://en.wikipedia.org/wiki/MBC_Gayo_Daejejeon"
   },
   {
    "category": "pastConcert",
@@ -23997,7 +24518,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2026-12-31T04:16:02.443Z",
+ "generatedAt": "2026-12-31T04:33:26.449Z",
  "groups": [
   {
    "color": "#92400e",
