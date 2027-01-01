@@ -21515,6 +21515,17 @@
    "url": "https://x.com/xtns_jp/status/2138653331631542613"
   },
   {
+   "category": "broadcast",
+   "date": "2027-01-01",
+   "groupLabel": "XTNS",
+   "id": 2016,
+   "note": "公式X @xtns_official 投稿。『Bungee』のコンセプトフォト（図書館を背景にした制服風衣装の個人写真18枚）を公開。本文は📚とハッシュタグのみ。",
+   "origin": "user",
+   "timeText": "15:00",
+   "title": "XTNS『Bungee』コンセプトフォト公開",
+   "url": "https://x.com/xtns_official/status/2138877942298185971"
+  },
+  {
    "category": "concert",
    "date": "2027-01-02",
    "groupLabel": "SHINee",
@@ -24540,7 +24551,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2027-01-01T17:56:32.428Z",
+ "generatedAt": "2027-01-01T17:59:53.259Z",
  "groups": [
   {
    "color": "#92400e",
