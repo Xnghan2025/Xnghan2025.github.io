@@ -3263,7 +3263,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 81,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "HANBI",
    "nameJa": "ハンビ",
    "nationality": [
@@ -3296,7 +3296,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 82,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "SONGHA",
    "nameJa": "ソンハ",
    "nationality": [
@@ -3362,7 +3362,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 84,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "DANIEL",
    "nameJa": "ダニエル",
    "nationality": [
@@ -3428,7 +3428,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 86,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "JUSTIN",
    "nameJa": "ジャスティン",
    "nationality": [
@@ -3461,7 +3461,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 87,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "HYUNJUN",
    "nameJa": "ヒョンジュン",
    "nationality": [
@@ -3494,7 +3494,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 88,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "HARUTA",
    "nameJa": "ハルタ",
    "nationality": [
@@ -3527,7 +3527,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 89,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "HAMIN",
    "nameJa": "ハミン",
    "nationality": [
@@ -3560,7 +3560,7 @@
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 90,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "CHARLIE",
    "nameJa": "チャーリー",
    "nationality": [
@@ -3748,15 +3748,15 @@
    "agency": "",
    "birthDate": "",
    "birthplace": null,
-   "description": "XTNSの新メンバー。SMTR25の公開メンバーではなく、新メンバーとして合流してデビュー。誕生日と公式写真はまだ公開されていない。",
+   "description": "XTNSの新メンバー。SMTR25の公開メンバーではなく、新メンバーとして合流してデビュー。誕生日はまだ公開されていない。",
    "groupKey": "xtns",
    "groupLabel": "XTNS",
    "id": 106,
-   "instagram": "",
+   "instagram": "xtns_official",
    "nameEn": "YEOUN",
    "nameJa": "ヨウン",
    "nationality": [],
-   "note": "XTNSの新メンバー。誕生日と公式写真は未公開。英語表記の綴りは公式未確認",
+   "note": "XTNSの新メンバー。誕生日は未公開。英語表記の綴りは公式未確認",
    "photoKey": "xtns-YEOUN",
    "photoKeysByUnit": {
     "xtns": "xtns-YEOUN"
@@ -24562,7 +24562,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2027-01-01T18:11:09.571Z",
+ "generatedAt": "2027-01-01T18:21:30.144Z",
  "groups": [
   {
    "color": "#92400e",
@@ -25070,9 +25070,44 @@
    "onColor": "#ffffff",
    "sns": [
     {
+     "label": "X @xtns_jp（日本公式）",
+     "platform": "X（日本公式）",
+     "url": "https://x.com/xtns_jp"
+    },
+    {
+     "label": "X @xtns_official",
+     "platform": "X",
+     "url": "https://x.com/xtns_official"
+    },
+    {
+     "label": "Instagram @xtns_official",
+     "platform": "Instagram",
+     "url": "https://www.instagram.com/xtns_official"
+    },
+    {
+     "label": "YouTube @xtns_official",
+     "platform": "YouTube",
+     "url": "https://www.youtube.com/@xtns_official"
+    },
+    {
      "label": "TikTok @xtns_official",
      "platform": "TikTok",
      "url": "https://www.tiktok.com/@xtns_official"
+    },
+    {
+     "label": "Facebook @xtns.official",
+     "platform": "Facebook",
+     "url": "https://www.facebook.com/xtns.official"
+    },
+    {
+     "label": "Weibo @xtnsofficial",
+     "platform": "Weibo",
+     "url": "https://weibo.com/xtnsofficial"
+    },
+    {
+     "label": "公式サイト xtnsofficial.com",
+     "platform": "公式サイト",
+     "url": "https://www.xtnsofficial.com"
     }
    ]
   },
