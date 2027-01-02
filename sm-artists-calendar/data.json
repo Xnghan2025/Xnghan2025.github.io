@@ -21552,11 +21552,22 @@
    "date": "2027-01-02",
    "groupLabel": "XTNS",
    "id": 2017,
-   "note": "公式X @xtns_official 投稿。『Bungee』Manifesto Photographyとして、メンバー9人それぞれの個人写真投稿（各12〜14枚、計120枚）と集合投稿（18枚）を公開。メンバー紹介の写真はこの個人写真を使用。／@xtns_official 2027年1月2日10:39投稿。1月11日デジタルシングル『Bungee』でデビューすることと、公式ホームページのオープンを告知。写真2枚（メンバー9人の個人写真コラージュと集合写真）。リンク先はNaverエンタメ記事 https://m.entertain.naver.com/home/article/421/0009377342／時刻は出典により10:39",
+   "note": "公式X @xtns_official 投稿。『Bungee』Manifesto Photographyとして、メンバー9人それぞれの個人写真投稿（各12〜14枚、計120枚）と集合投稿（18枚）を公開。メンバー紹介の写真はこの個人写真を使用。",
    "origin": "user",
    "timeText": "0:00",
    "title": "XTNS『Bungee』Manifesto Photography公開",
    "url": "https://x.com/xtns_official/status/2139017830750363868"
+  },
+  {
+   "category": "other",
+   "date": "2027-01-02",
+   "groupLabel": "XTNS",
+   "id": 2018,
+   "note": "@xtns_official 2027年1月2日10:39投稿。1月11日デジタルシングル『Bungee』でデビューすることと、公式ホームページのオープンを告知。写真2枚（メンバー9人の個人写真コラージュと集合写真）。リンク先はNaverエンタメ記事 https://m.entertain.naver.com/home/article/421/0009377342",
+   "origin": "user",
+   "timeText": "10:39",
+   "title": "XTNS 公式ホームページオープン・デビュー告知（公式X投稿）",
+   "url": "https://x.com/xtns_official/status/2139174795833147796"
   },
   {
    "category": "deadline",
@@ -24562,7 +24573,7 @@
    "url": "https://www.superjunior-jp.net/news/detail.php?id=1137958"
   }
  ],
- "generatedAt": "2027-01-02T03:16:55.147Z",
+ "generatedAt": "2027-01-02T03:22:05.720Z",
  "groups": [
   {
    "color": "#92400e",
